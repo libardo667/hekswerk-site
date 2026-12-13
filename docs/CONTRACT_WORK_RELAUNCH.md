@@ -140,23 +140,31 @@ The site may connect the discipline visible in WorldWeaver to the care used in c
 
 ## Relocation planning
 
-The August decision kept relocation out of the primary homepage and navigation. On 2026-11-22, Levi approved
-`move.hekswerk.com` as a separate, by-inquiry page for people seeking help with an international move. The page
-describes the work and gives visitors Levi’s existing email address. Timing, scope and any offer are discussed
-individually. The existing relocation topic remains available on the main site’s contact form.
+The August decision kept relocation out of the primary homepage and navigation. Levi approved
+`move.hekswerk.com` as a separate page on 2026-11-22. On 2026-12-13, Levi requested a full service
+page there, following the Aura style guide and showing the working method through conversation
+and action across destinations. The draft now describes a free initial 28-day pilot, agreed
+priorities and working rhythm, written continuity, AI assistance, and the inquiry route. The
+old eight-hour estimate and preset meeting, source, question, message and update allowances
+are retired; measure actual effort. The unsigned client-operations offer and version 1.4 letter
+hold the corresponding service definition. See `docs/RELOCATION_PILOT.md` for the migration.
+
+The main site retains its operations-automation positioning and adds a footer link to the
+separate relocation service. August exclusions below are historical to that launch and do not
+prohibit this December relocation-page revision. Levi approved publication of this version on 2026-12-13; deploy it through the existing checked workflow.
 
 ## Required public route structure
 
 The relaunch uses the existing site rather than creating a microsite or parallel application.
 
-| Route | Required role |
-| --- | --- |
-| `/` | Hekswerk homepage and commercial front door. Lead with the Operations Automation Sprint, its audience, its concrete outcome, restrained pricing context, and one primary inquiry action. Introduce Hekswerk as a one-person practice with contract and research lanes. Give WorldWeaver a visible but secondary research section. |
-| `/work` | Complete Operations Automation Sprint page. State the workflow problem, audience, promise, process, scope boundaries, the sequence from free inquiry through optional paid scoping to implementation, client ownership, defect-correction boundary, and inquiry action. This is a service page, not an app or product dashboard. |
-| `/work/selected-work` | Claims-ledger-controlled evidence page. Separate professional work, independent engineering, and open research. Give paid employer automation visual primacy, identify provenance and limits for every case, and do not present independent projects as commercial deployments. |
-| `/research` | Orientation page for independent engineering and open research. Present EvoGen and Kenshi Agent Environment as the current active agent-system work, with their source, verification paths, maturity, and explicit limits. Present WorldWeaver as established open research through the same project-source pattern, without a dedicated Hekswerk documentation subtree. Keep all three separate from the commercial offer. |
-| `/about` | Explain the one-person practice, its two lanes, the working method, and the client-ownership posture without inflating credentials or experience. Link to the primary offer and contact route. |
-| `/contact` | Contact page using the existing private submission endpoint. Make automation the primary commercial topic and support `/contact?topic=automation` from offer calls to action. Keep research, relocation, and general-contact paths available without presenting them as equal commercial offers. |
+| Route                 | Required role                                                                                                                                                                                                                                                                                                                                                                                                               |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`                   | Hekswerk homepage and commercial front door. Lead with the Operations Automation Sprint, its audience, its concrete outcome, restrained pricing context, and one primary inquiry action. Introduce Hekswerk as a one-person practice with contract and research lanes. Give WorldWeaver a visible but secondary research section.                                                                                           |
+| `/work`               | Complete Operations Automation Sprint page. State the workflow problem, audience, promise, process, scope boundaries, the sequence from free inquiry through optional paid scoping to implementation, client ownership, defect-correction boundary, and inquiry action. This is a service page, not an app or product dashboard.                                                                                            |
+| `/work/selected-work` | Claims-ledger-controlled evidence page. Separate professional work, independent engineering, and open research. Give paid employer automation visual primacy, identify provenance and limits for every case, and do not present independent projects as commercial deployments.                                                                                                                                             |
+| `/research`           | Orientation page for independent engineering and open research. Present EvoGen and Kenshi Agent Environment as the current active agent-system work, with their source, verification paths, maturity, and explicit limits. Present WorldWeaver as established open research through the same project-source pattern, without a dedicated Hekswerk documentation subtree. Keep all three separate from the commercial offer. |
+| `/about`              | Explain the one-person practice, its two lanes, the working method, and the client-ownership posture without inflating credentials or experience. Link to the primary offer and contact route.                                                                                                                                                                                                                              |
+| `/contact`            | Contact page using the existing private submission endpoint. Make automation the primary commercial topic and support `/contact?topic=automation` from offer calls to action. Keep research, relocation, and general-contact paths available without presenting them as equal commercial offers.                                                                                                                            |
 
 The primary navigation should reflect the two lanes rather than elevating one project: **Contract Work**, **Selected Work**, **Engineering & Research**, **About**. A prominent **Start a conversation** action appears separately. Individual projects do not appear in primary navigation. Their repositories belong in Selected Work, Engineering & Research, relevant project sections, and the footer. The general GitHub profile belongs in the footer rather than displacing the commercial action.
 
