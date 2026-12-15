@@ -7,6 +7,7 @@ const dutch = (route) => `/nl${route === '/' ? '' : route}`;
 test('every public page has a complete Dutch counterpart and a matching English switch', async ({page}) => {
   for (const route of english) {
     await page.goto(dutch(route));
+    await page.evaluate(() => document.fonts.ready);
     await expect(page.locator('html')).toHaveAttribute('lang', 'nl');
     await expect(page.locator('a[data-language="nl"]')).toBeVisible();
     await expect(page.locator('a[data-language="nl"]')).toHaveAttribute('aria-current', 'true');
@@ -151,6 +152,7 @@ test('language selection and navigation fit intermediate screens without clipped
   for (const width of [320, 768, 1024, 1200, 1280]) {
     await page.setViewportSize({width, height: 900});
     await page.goto('/nl/tech-help');
+    await page.evaluate(() => document.fonts.ready);
     const navbar = page.locator('.navbar');
     const controls = navbar.locator(
       '.navbar__desktop-links a:visible, .language-switch a, .navbar__cta:visible, .navbar__toggle:visible',

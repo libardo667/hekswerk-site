@@ -131,6 +131,14 @@ textarea {
   font: inherit;
 }
 
+h1,
+h2,
+h3,
+.eyebrow {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
 .skip-to-content a {
   position: fixed;
   z-index: 1000;

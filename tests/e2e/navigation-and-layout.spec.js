@@ -243,6 +243,7 @@ test('work page states the AI scoping and legal-advice boundaries', async ({page
 for (const route of publicRoutes) {
   test(`${route} has a stable responsive document`, async ({page}) => {
     await page.goto(route);
+    await page.evaluate(() => document.fonts.ready);
     await expect(page.locator('h1')).toHaveCount(1);
     const layout = await page.evaluate(() => {
       const selectors = ['html', 'body', '#site-root', '.main-wrapper'];
