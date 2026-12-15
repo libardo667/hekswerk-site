@@ -579,7 +579,7 @@ export default {
   "Hekswerk's independent engineering and open research, including EvoGen, Kenshi Agent Environment, and WorldWeaver.":
     'Zelfstandige softwareontwikkeling en open onderzoek van Hekswerk, waaronder EvoGen, Kenshi Agent Environment en WorldWeaver.',
   'Independent engineering and open research': 'Zelfstandige softwareontwikkeling en open onderzoek',
-  'Public systems work, with its limits attached.': 'Openbare systeemontwikkeling, met de beperkingen erbij.',
+  'Public systems work, with its limits attached.': 'Open werk aan systemen, met duidelijke grenzen.',
   "EvoGen and Kenshi Agent Environment are the agent-system projects I am actively working on. WorldWeaver remains part of Hekswerk's open research lane. These are public repositories, not products included in the Operations Automation Sprint.":
     'EvoGen en Kenshi Agent Environment zijn de projecten voor agentsystemen waar ik actief aan werk. WorldWeaver blijft onderdeel van het open onderzoek van Hekswerk. Dit zijn openbare repositories, geen producten die bij de Automatiseringssprint zijn inbegrepen.',
   'Browse my GitHub profile': 'Bekijk mijn GitHub-profiel',
@@ -625,7 +625,7 @@ export default {
   'Levi Banks': 'Levi Banks',
   Founder: 'Oprichter',
   'About Levi Banks': 'Over Levi Banks',
-  'Careful systems work, with a clear handoff.': 'Zorgvuldige systeemontwikkeling, met een duidelijke overdracht.',
+  'Careful systems work, with a clear handoff.': 'Zorgvuldig gebouwde systemen, met een duidelijke overdracht.',
   "Hekswerk is Levi Banks's one-person systems practice. My professional background spans operations, data analysis, automation, AI evaluation, and software systems.":
     'Hekswerk is de eenpersoonspraktijk van Levi Banks voor systeemontwikkeling. Mijn professionele achtergrond omvat uitvoerend werk, data-analyse, automatisering, AI-evaluatie en softwaresystemen.',
   'Discuss a workflow': 'Bespreek een werkproces',

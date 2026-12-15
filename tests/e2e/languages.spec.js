@@ -46,7 +46,7 @@ test('language switching keeps the page, query and anchor and navigation stays D
   await nav.getByRole('link', {name: 'Over mij', exact: true}).click();
   await expect(page).toHaveURL(/\/nl\/about$/);
   await expect(page.getByRole('heading', {level: 1})).toHaveText(
-    'Zorgvuldige systeemontwikkeling, met een duidelijke overdracht.',
+    'Zorgvuldig gebouwde systemen, met een duidelijke overdracht.',
   );
 });
 
