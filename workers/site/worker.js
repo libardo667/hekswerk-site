@@ -25,6 +25,15 @@ const PAYLOAD_KEYS = ['event', 'page', 'source', 'topic'];
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname.startsWith('/nl/')) {
+      const response = await env.ASSETS.fetch(request);
+      if (response.status !== 404) return response;
+      const localizedError = await env.ASSETS.fetch(new Request(new URL('/nl/404', url), {headers: request.headers}));
+      return new Response(request.method === 'HEAD' ? null : localizedError.body, {
+        status: 404,
+        headers: localizedError.headers,
+      });
+    }
     if (url.pathname !== '/_metrics') return env.ASSETS.fetch(request);
     return recordMetric(request, env, url);
   },

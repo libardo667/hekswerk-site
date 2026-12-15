@@ -1,5 +1,6 @@
 import {readdirSync, readFileSync, statSync} from 'node:fs';
 import path from 'node:path';
+import {englishPath, localizedPath, translate} from '../src/data/language.js';
 
 const buildRoot = path.resolve(process.cwd(), 'build');
 const siteUrl = 'https://www.hekswerk.com';
@@ -65,6 +66,16 @@ const routes = [
     description: 'Plain-language privacy and data-handling information for the Hekswerk website and contact form.',
   },
 ];
+
+routes.push(
+  ...routes.map((entry) => ({
+    ...entry,
+    route: localizedPath(entry.route, 'nl'),
+    file: `nl/${entry.file}`,
+    title: translate(entry.title, 'nl'),
+    description: translate(entry.description, 'nl'),
+  })),
+);
 
 const retiredRoutes = [
   '/ledger-review',
@@ -312,7 +323,8 @@ for (const retiredPricingFragment of [
   }
 }
 for (const {route} of routes.filter(({route}) => !['/', '/work', '/work/brief'].includes(route))) {
-  if (htmlForRoute(route).includes('$750')) fail(`${route}: $750 appears outside paid Workflow Scoping`);
+  if (!['/', '/work', '/work/brief'].includes(englishPath(route)) && htmlForRoute(route).includes('$750'))
+    fail(`${route}: $750 appears outside paid Workflow Scoping`);
 }
 
 // --------------------------------------------------------------------------------------
@@ -572,7 +584,7 @@ for (const value of [
   '"main": "./worker.js"',
   '"directory": "../../build"',
   '"binding": "ASSETS"',
-  '"run_worker_first": ["/_metrics"]',
+  '"run_worker_first": ["/_metrics", "/nl/*"]',
   '"binding": "METRICS"',
   '"dataset": "hekswerk_conversion_metrics"',
   '"html_handling": "drop-trailing-slash"',

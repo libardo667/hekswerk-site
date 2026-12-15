@@ -67,7 +67,7 @@ createServer((request, response) => {
   }
   const file = resolveRequest(pathname);
   if (!file) {
-    const fallback = path.join(buildRoot, '404.html');
+    const fallback = path.join(buildRoot, pathname.startsWith('/nl/') ? 'nl/404.html' : '404.html');
     response.writeHead(404, {...securityHeaders, 'Content-Type': 'text/html; charset=utf-8'});
     if (existsSync(fallback)) createReadStream(fallback).pipe(response);
     else response.end('Not found');

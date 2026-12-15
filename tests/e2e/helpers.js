@@ -1,6 +1,6 @@
 import {expect} from '@playwright/test';
 
-export const publicRoutes = [
+const englishRoutes = [
   '/',
   '/tech-help',
   '/work',
@@ -11,6 +11,8 @@ export const publicRoutes = [
   '/contact',
   '/privacy',
 ];
+
+export const publicRoutes = [...englishRoutes, ...englishRoutes.map((route) => `/nl${route === '/' ? '' : route}`)];
 
 export async function blockExternalAssets(page) {
   await page.route(/https:\/\/hekswerk-intake\.levi-020\.workers\.dev\/.*/, (route) => route.abort('blockedbyclient'));

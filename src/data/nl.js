@@ -1,0 +1,1012 @@
+export default {
+  'Operations automation for professional-service teams | Hekswerk':
+    'Procesautomatisering voor zakelijke dienstverleners | Hekswerk',
+  "The Operations Automation Sprint is Hekswerk's primary commercial offer. A bounded build for one recurring internal workflow, deployed into systems the client controls.":
+    'De Automatiseringssprint is het belangrijkste commerciële aanbod van Hekswerk: een afgebakende oplossing voor één terugkerend intern proces, in systemen die de klant zelf beheert.',
+  Hekswerk: 'Hekswerk',
+  "Hekswerk is Levi Banks's one-person systems practice for contract operations automation, independent engineering, and open research.":
+    'Hekswerk is de eenpersoonspraktijk van Levi Banks voor procesautomatisering in opdracht, zelfstandige softwareontwikkeling en open onderzoek.',
+  'Skip to main content': 'Direct naar de inhoud',
+  Main: 'Hoofdnavigatie',
+  'Open navigation menu': 'Navigatiemenu openen',
+  'Hekswerk aura mark': 'Het auramerk van Hekswerk',
+  'Tech help': 'IT-hulp',
+  'Contract Work': 'Werk in opdracht',
+  'Selected Work': 'Uitgelicht werk',
+  'Engineering & Research': 'Ontwikkeling en onderzoek',
+  About: 'Over mij',
+  Language: 'Taal',
+  English: 'English',
+  EN: 'EN',
+  Nederlands: 'Nederlands',
+  NL: 'NL',
+  'Start a conversation': 'Neem contact op',
+  'Close navigation menu': 'Navigatiemenu sluiten',
+  'Hekswerk · Operations automation for small professional-service teams':
+    'Hekswerk · Procesautomatisering voor kleine zakelijke dienstverleners',
+  'Turn one messy workflow into a reliable system.': 'Maak van een rommelig werkproces een betrouwbaar systeem.',
+  'This is for recurring operational work spread across email, forms, documents, spreadsheets, and follow-ups. For one agreed workflow, I map the current process, define the build and acceptance check, build and test the automation, deploy it into client-controlled systems, document it, train its owner, and provide a bounded defect-correction period.':
+    'Voor terugkerend werk dat verspreid is over e-mail, formulieren, documenten, spreadsheets en opvolging. Voor één afgesproken proces breng ik de huidige werkwijze in kaart, bepalen we de oplossing en de acceptatietest, bouw en test ik de automatisering, neem ik die in gebruik in systemen onder jouw beheer, schrijf ik de documentatie, draag ik de kennis over en bied ik een afgesproken periode voor het herstellen van gebreken.',
+  'View the Operations Automation Sprint': 'Bekijk de Automatiseringssprint',
+  'Explore EvoGen and KAE': 'Ontdek EvoGen en KAE',
+  'How the sprint works': 'Zo werkt de sprint',
+  'Map the current process': 'Huidige proces in kaart brengen',
+  'Build and test one workflow': 'Eén proces bouwen en testen',
+  'Document and hand it back': 'Documenteren en overdragen',
+  'Local tech help in The Hague': 'Lokale IT-hulp in Den Haag',
+  'For nearby small businesses · The Hague': 'Voor kleine bedrijven in de buurt · Den Haag',
+  'Everyday tech trouble? Let’s figure it out.': 'Gedoe met je techniek? We zoeken het uit.',
+  'Friendly help with Wi-Fi, devices, accounts and supplier support. Start with one problem and an agreed price.':
+    'Praktische hulp met wifi, apparaten, accounts en leveranciers. We beginnen met één probleem en een afgesproken prijs.',
+  'See local tech help': 'Bekijk lokale IT-hulp',
+  'Recognize the workflow?': 'Herken je dit?',
+  'The work is repeatable. The process around it is not.':
+    'Het werk herhaalt zich. Het proces eromheen is telkens anders.',
+  'It is for small, operations-heavy professional-service teams, generally 3 to 25 people, with one recurring internal workflow that can be named, bounded, tested, and handed off.':
+    'Voor kleine zakelijke dienstverleners met veel uitvoerend werk, doorgaans teams van 3 tot 25 mensen, en één terugkerend intern proces dat we kunnen benoemen, afbakenen, testen en overdragen.',
+  'Intake gets copied by hand': 'Aanvragen worden handmatig overgenomen',
+  'Details arrive through email or forms, then get re-entered into documents, spreadsheets, or task systems.':
+    'Gegevens komen binnen via e-mail of formulieren en worden vervolgens opnieuw ingevoerd in documenten, spreadsheets of taaksystemen.',
+  'Follow-ups live in memory': 'Opvolging moet je onthouden',
+  'Reminders, status checks, and routine handoffs depend on someone remembering what should happen next.':
+    'Herinneringen, statuscontroles en overdrachten hangen ervan af dat iemand weet wat de volgende stap is.',
+  'Documents need the same assembly': 'Documenten steeds opnieuw samenstellen',
+  'The same information gets gathered, reformatted, and checked every time a document or report is due.':
+    'Dezelfde informatie wordt verzameld, opgemaakt en gecontroleerd zodra er weer een document of rapport nodig is.',
+  'Status is scattered': 'De stand van zaken is verspreid',
+  'The current state of the work has to be reconstructed from inboxes, spreadsheets, and task systems.':
+    'Om te weten hoe het ervoor staat, moet je informatie uit inboxen, spreadsheets en taaksystemen bij elkaar zoeken.',
+  'The Operations Automation Sprint': 'De Automatiseringssprint',
+  'One bounded build, from map to handoff': 'Eén afgebakende oplossing, van procesoverzicht tot overdracht',
+  'For one agreed workflow, I map the current process, define the build and acceptance check, build and test the automation, deploy it into client-controlled systems, document it, train its owner, and provide a bounded defect-correction period.':
+    'Voor één afgesproken proces breng ik de huidige werkwijze in kaart, bepalen we de oplossing en de acceptatietest, bouw en test ik de automatisering, neem ik die in gebruik in systemen onder jouw beheer, schrijf ik de documentatie, draag ik de kennis over en bied ik een afgesproken periode voor het herstellen van gebreken.',
+  'I build with AI coding agents under my direction and review, and I am accountable for whether the result is correct. You own the finished system.':
+    'Ik bouw met AI-codeeragenten onder mijn aansturing en controle en ben verantwoordelijk voor de juistheid van het resultaat. Het uiteindelijke systeem is van jou.',
+  'Most Operations Automation Sprints start at $6,000. Paid Workflow Scoping is $750 when the workflow needs more definition, and the scoping fee is credited toward an accepted build.':
+    'De meeste Automatiseringssprints beginnen bij $6,000. Een betaalde Procesverkenning kost $750 als het proces eerst nader moet worden bepaald. Die kosten worden verrekend met een aangenomen bouwopdracht.',
+  'Review scope, fit, and pricing': 'Bekijk inhoud, geschiktheid en prijzen',
+  'Map the workflow': 'Het proces in kaart brengen',
+  'Name the trigger, decisions, handoffs, systems, and intended result for one recurring process.':
+    'Benoem de aanleiding, beslissingen, overdrachten, systemen en het beoogde resultaat van één terugkerend proces.',
+  'Define acceptance': 'Acceptatie bepalen',
+  'Agree on the build boundary, failure cases, and a concrete check for whether the workflow works.':
+    'Spreek af wat we bouwen, welke foutgevallen er zijn en hoe we concreet vaststellen dat het proces werkt.',
+  'Build and test': 'Bouwen en testen',
+  'Implement the automation and test the expected path, exceptions, and handoff points.':
+    'Bouw de automatisering en test de normale uitvoering, uitzonderingen en overdrachtsmomenten.',
+  'Deploy and hand off': 'In gebruik nemen en overdragen',
+  'Deploy into client-controlled systems, document the workflow, and train the person who will own it.':
+    'Neem de oplossing in gebruik in systemen onder beheer van de klant, documenteer het proces en draag de kennis over aan de verantwoordelijke.',
+  'Selected work': 'Uitgelicht werk',
+  'Relevant paid work and inspectable systems': 'Relevante betaalde ervaring en inzichtelijke systemen',
+  'The offer terms describe the work I am offering. They are not a claim about completed Hekswerk client projects, outcome metrics, or a production automation track record.':
+    'De voorwaarden beschrijven het werk dat ik aanbied. Ze zijn geen bewijs van afgeronde Hekswerk-klantprojecten, gemeten resultaten of een bewezen staat van dienst met productieautomatisering.',
+  'Paid technical work': 'Betaald technisch werk',
+  'Evaluation, code review, and operations data': 'Evaluatie, codecontrole en operationele gegevens',
+  'My paid technical work has included AI-output evaluation, Python code review, and operations data work.':
+    'Mijn betaalde technische werk omvat de evaluatie van AI-uitvoer, controle van Python-code en werk met operationele gegevens.',
+  'Internal workflow work': 'Interne werkprocessen',
+  'Python, Excel VBA, and Power BI': 'Python, Excel VBA en Power BI',
+  'In a healthcare data-quality role, I used Python and Excel VBA to automate part of an internal workflow. In that role, I also used Power BI to analyze operational data.':
+    'In een functie gericht op datakwaliteit in de zorg automatiseerde ik met Python en Excel VBA een deel van een intern proces. Ik gebruikte daar ook Power BI om operationele gegevens te analyseren.',
+  'Review selected work': 'Bekijk uitgelicht werk',
+  'Research at Hekswerk': 'Onderzoek bij Hekswerk',
+  'EvoGen and Kenshi Agent Environment': 'EvoGen en Kenshi Agent Environment',
+  'EvoGen and Kenshi Agent Environment are the agent-system projects I am actively working on. They are public repositories, not products included in the Operations Automation Sprint.':
+    'EvoGen en Kenshi Agent Environment zijn de projecten voor agentsystemen waar ik actief aan werk. Het zijn openbare repositories, geen producten die bij de Automatiseringssprint zijn inbegrepen.',
+  'Outer-loop engineering': 'Ontwikkeling van de verbetercyclus',
+  EvoGen: 'EvoGen',
+  'EvoGen is an outer-loop capability engineering harness for autonomous agents. The repository is a runnable alpha with one deterministic end-to-end prototype.':
+    'EvoGen is een ontwikkelomgeving voor het verbeteren van de vaardigheden van autonome agenten. De repository bevat een uitvoerbare alfaversie met één deterministisch prototype van begin tot eind.',
+  'It does not yet prove a real game integration or model-generated diagnosis.':
+    'Daarmee is nog geen echte spelintegratie of door een model gemaakte diagnose aangetoond.',
+  'Explore EvoGen': 'Ontdek EvoGen',
+  'Supervised game agent': 'Spelagent onder toezicht',
+  'Kenshi Agent Environment': 'Kenshi Agent Environment',
+  'Kenshi Agent Environment lets a language model play a supervised game of Kenshi. It is experimental software for supervised runs with disposable saves, not a general-purpose Kenshi bot.':
+    'Met Kenshi Agent Environment kan een taalmodel onder toezicht Kenshi spelen. Het is experimentele software voor begeleide sessies met wegwerp-opslagbestanden, geen algemene Kenshi-bot.',
+  'EvoGen includes a small KAE JSONL normalization adapter. KAE is not yet registered as a complete EvoGen subject, and its production trajectory exporter is not complete.':
+    'EvoGen bevat een kleine adapter die KAE-JSONL normaliseert. KAE is nog niet als volledig EvoGen-onderwerp geregistreerd en de export van productietrajecten is nog niet af.',
+  'Explore Kenshi Agent Environment': 'Ontdek Kenshi Agent Environment',
+  'See all public repositories': 'Bekijk alle openbare repositories',
+  'Also in the research lane': 'Ook binnen het onderzoek',
+  WorldWeaver: 'WorldWeaver',
+  'WorldWeaver is software for persistent AI residents and the worlds they can inhabit with people. It remains visible evidence of systems work, not the service being sold.':
+    'WorldWeaver is software voor blijvende AI-bewoners en de werelden waarin zij samen met mensen kunnen leven. Het is zichtbaar bewijs van systeemontwikkeling, geen dienst die hier wordt verkocht.',
+  'The engine records concrete world facts. A language model can choose what a resident tries to do, but it does not decide whether the action worked.':
+    'De engine legt concrete wereldfeiten vast. Een taalmodel kan kiezen wat een bewoner probeert te doen, maar bepaalt niet of die actie is geslaagd.',
+  'Explore WorldWeaver': 'Ontdek WorldWeaver',
+  'Start with the workflow': 'Begin met het werkproces',
+  'Bring one workflow, not a transformation program.': 'Breng één werkproces mee.',
+  'Tell me where the workflow starts, who touches it, what systems it crosses, and what a successful handoff would look like.':
+    'Vertel waar het proces begint, wie erbij betrokken is, welke systemen het verbindt en hoe een geslaagde overdracht eruitziet.',
+  'Start an automation inquiry': 'Stel een vraag over automatisering',
+  'Contract work': 'Werk in opdracht',
+  'Local tech help': 'Lokale IT-hulp',
+  'Operations Automation Sprint': 'Automatiseringssprint',
+  'Relocation planning': 'Verhuisplanning',
+  Privacy: 'Privacy',
+  'Engineering and research': 'Ontwikkeling en onderzoek',
+  Overview: 'Overzicht',
+  'GitHub profile': 'GitHub-profiel',
+  'EvoGen source': 'Broncode van EvoGen',
+  'Kenshi Agent Environment source': 'Broncode van Kenshi Agent Environment',
+  'WorldWeaver source': 'Broncode van WorldWeaver',
+  'Copyright © 2026 Hekswerk.': 'Copyright © 2026 Hekswerk.',
+  'Local tech help in The Hague | Hekswerk': 'Lokale IT-hulp in Den Haag | Hekswerk',
+  'Friendly tech help for small businesses in The Hague. Troubleshooting, practical fixes and help with suppliers. First session: €95 plus VAT for up to one hour.':
+    'Praktische IT-hulp voor kleine bedrijven in Den Haag. Problemen uitzoeken, oplossingen proberen en helpen met leveranciers. Eerste afspraak: €95 excl. btw voor maximaal één uur.',
+  'Hekswerk · Local tech help · The Hague': 'Hekswerk · Lokale IT-hulp · Den Haag',
+  'Tech trouble?': 'Technisch probleem?',
+  'Let’s figure it out.': 'We zoeken het uit.',
+  'I’m Levi. I help small businesses in The Hague with Wi-Fi, printers, card-reader connections and other everyday tech problems, including dealing with suppliers.':
+    'Ik ben Levi. Ik help kleine bedrijven in Den Haag met wifi, printers, verbindingen van pinapparaten en andere dagelijkse IT-problemen, ook in het contact met leveranciers.',
+  'Ask Levi for help': 'Vraag Levi om hulp',
+  'How a visit works ↓': 'Zo werkt een afspraak ↓',
+  'One person to talk to. Clear costs. Help by appointment.': 'Eén aanspreekpunt. Duidelijke kosten. Hulp op afspraak.',
+  'Start with one problem': 'Begin met één probleem',
+  'A first session': 'Een eerste afspraak',
+  '+ VAT': '+ btw',
+  'Up to one hour of troubleshooting, on site or remotely as agreed.':
+    'Maximaal één uur om het probleem uit te zoeken, op locatie of op afstand zoals afgesproken.',
+  'Nearby travel, agreed when booking': 'Reistijd in de buurt, afgesproken bij het boeken',
+  'A short written recap and next steps': 'Een korte samenvatting en vervolgstappen',
+  'A brief follow-up check within a week': 'Binnen een week even navragen hoe het gaat',
+  'The fee covers the investigation. A repair isn’t guaranteed, and I ask before any extra work or cost.':
+    'Je betaalt voor het onderzoek. Een reparatie is niet gegarandeerd. Extra werk of kosten bespreek ik eerst met je.',
+  'Everyday problems, practical help': 'Dagelijkse problemen, praktische hulp',
+  'What keeps getting in your way?': 'Wat zit je steeds in de weg?',
+  'Wi-Fi and connections': 'Wifi en verbindingen',
+  'Find out why a printer, network or card reader keeps disconnecting.':
+    'Uitzoeken waarom een printer, netwerk of pinapparaat steeds de verbinding verliest.',
+  'Devices and accounts': 'Apparaten en accounts',
+  'Get help with a computer, email account or business app.': 'Hulp met een computer, e-mailaccount of zakelijke app.',
+  'Supplier support': 'Contact met leveranciers',
+  'Explain the fault, work through support’s questions and follow up.':
+    'De storing uitleggen, vragen van de helpdesk doorlopen en opvolgen.',
+  'Everyday work': 'Dagelijks werk',
+  'Make a repetitive task easier with a small setup or workflow change.':
+    'Een terugkerende taak makkelijker maken met een kleine aanpassing.',
+  'A straightforward first visit': 'Een eenvoudige eerste afspraak',
+  'Show me what’s happening.': 'Laat zien wat er gebeurt.',
+  'Show me the problem and what you’ve tried. We agree the work, price and timing before booking.':
+    'Laat het probleem zien en vertel wat je hebt geprobeerd. Voor het boeken spreken we het werk, de prijs en het moment af.',
+  'I explain what I’m checking and ask before making changes. You keep control of your accounts and equipment.':
+    'Ik leg uit wat ik controleer en vraag toestemming voor veranderingen. Je houdt zelf controle over je accounts en apparaten.',
+  'You get a short recap and next steps. I check back within a week.':
+    'Je krijgt een korte samenvatting en vervolgstappen. Binnen een week vraag ik hoe het gaat.',
+  'What if it needs more time?': 'Wat als er meer tijd nodig is?',
+  'Research and supplier calls count towards the hour. Further work is €95/hour plus VAT, billed in 15-minute increments, with a new spending limit you approve first. Parts, subscriptions and extra travel are quoted separately.':
+    'Onderzoek en gesprekken met leveranciers vallen binnen het uur. Extra werk kost €95/uur excl. btw, per kwartier, met een nieuwe kostenlimiet die je vooraf goedkeurt. Onderdelen, abonnementen en extra reizen worden apart geoffreerd.',
+  'What if it isn’t fixed in the session?': 'Wat als het probleem niet is opgelost?',
+  'You’re paying for investigation and troubleshooting. I explain what we’ve checked and the next step, including any specialist or supplier help needed. More work is agreed separately.':
+    'Je betaalt voor onderzoek en het zoeken naar een oplossing. Ik leg uit wat we hebben gecontroleerd en wat de volgende stap is, ook als daar een specialist of leverancier voor nodig is. Extra werk spreken we apart af.',
+  'The follow-up checks whether the result held. Further troubleshooting or another visit costs extra, agreed with you first.':
+    'Bij de opvolging vraag ik of het resultaat standhoudt. Verder onderzoek of een nieuw bezoek kost extra en wordt eerst met je afgesproken.',
+  'How do you use AI tools?': 'Hoe gebruik je AI-tools?',
+  'I use AI-assisted research and coding tools, check their suggestions and remain responsible for my work. By default, I use public documentation and generic or made-up examples.':
+    'Ik gebruik AI voor onderzoek en code, controleer de suggesties en blijf verantwoordelijk voor mijn werk. Standaard gebruik ik openbare documentatie en algemene of verzonnen voorbeelden.',
+  'Confidential or personal data needs a separate agreement and suitable setup. Passwords and payment-card details are not shared with AI tools.':
+    'Vertrouwelijke of persoonlijke gegevens vereisen een aparte afspraak en geschikte inrichting. Wachtwoorden en betaalkaartgegevens worden niet met AI-tools gedeeld.',
+  'Can you be our regular tech person?': 'Kun je ons vaste IT-aanspreekpunt worden?',
+  'Yes, we can agree repeat visits or ongoing help. This first session is a one-off appointment, without emergency response, continuous monitoring or a support subscription.':
+    'Ja, we kunnen vervolgbezoeken of doorlopende hulp afspreken. Deze eerste afspraak staat op zichzelf, zonder spoedhulp, continue bewaking of supportabonnement.',
+  'Let’s start with the problem': 'Begin met het probleem',
+  'What’s not working?': 'Wat werkt er niet?',
+  'Tell me what’s going wrong and when you’re available.': 'Vertel wat er misgaat en wanneer je beschikbaar bent.',
+  'Email Levi about tech help': 'Mail Levi over IT-hulp',
+  'Or write to': 'Of mail naar',
+  'levi@hekswerk.com': 'levi@hekswerk.com',
+  'Please leave out passwords and customer or payment details.': 'Laat wachtwoorden en klant- of betaalgegevens weg.',
+  'Privacy and data handling': 'Privacy en gegevensverwerking',
+  'Tech help for my business': 'IT-hulp voor mijn bedrijf',
+  'Relocation pilot inquiry': 'Vraag over de gratis verhuispilot',
+  'Relocation inquiry': 'Vraag over verhuisbegeleiding',
+  'Operations Automation Sprint | Hekswerk': 'Automatiseringssprint | Hekswerk',
+  'Operations Automation Sprint: A bounded build for one recurring internal workflow, deployed into systems the client controls.':
+    'Automatiseringssprint: een afgebakende oplossing voor één terugkerend intern proces, in systemen die de klant zelf beheert.',
+  'A bounded build for one recurring internal workflow, deployed into systems the client controls.':
+    'Een afgebakende oplossing voor één terugkerend intern proces, in systemen die de klant zelf beheert.',
+  'Operations Automation Sprint · Primary commercial offer': 'Automatiseringssprint · Belangrijkste commerciële aanbod',
+  'One recurring workflow, made reliable.': 'Eén terugkerend werkproces, betrouwbaar gemaakt.',
+  'Repetitive operations become fragile when information arrives through one system, gets copied into another, and depends on a person remembering the next step. The Operations Automation Sprint replaces one of those manual chains with a bounded, tested workflow and a client-owned handoff.':
+    "Terugkerend uitvoerend werk wordt kwetsbaar als informatie via het ene systeem binnenkomt, naar een ander wordt gekopieerd en iemand de volgende stap moet onthouden. De Automatiseringssprint vervangt zo'n handmatige keten door een afgebakend, getest proces met een overdracht aan de klant.",
+  'Check fit and scope': 'Bekijk geschiktheid en inhoud',
+  'Operations Automation Sprint starting prices': 'Vanafprijzen van de Automatiseringssprint',
+  'Standard sprint starting price': 'Vanafprijs voor een standaardsprint',
+  'Most Operations Automation Sprints start at $6,000.': 'De meeste Automatiseringssprints beginnen bij $6,000.',
+  'paid Workflow Scoping': 'betaalde Procesverkenning',
+  'custom integration or system work': 'maatwerkintegratie of systeemontwikkeling',
+  'See how pricing works': 'Zo werken de prijzen',
+  'The problem': 'Het probleem',
+  'Manual bridges make repeatable work fragile': 'Handmatige tussenstappen maken terugkerend werk kwetsbaar',
+  'A form arrives. Someone copies its fields into a spreadsheet. An attachment is checked against a record. A follow-up depends on memory. None of those steps is unusual, but the chain becomes hard to see, hard to test, and easy to interrupt.':
+    'Er komt een formulier binnen. Iemand kopieert de velden naar een spreadsheet. Een bijlage wordt vergeleken met een dossier. Opvolging hangt af van iemands geheugen. Geen van die stappen is ongewoon, maar de keten wordt moeilijk te overzien en te testen en raakt makkelijk onderbroken.',
+  'The sprint starts by making that chain explicit. The build has a named trigger, a primary outcome, known exceptions, and an acceptance check that both sides agree on before implementation.':
+    'De sprint begint met het zichtbaar maken van die keten. De oplossing heeft een benoemde aanleiding, een hoofdresultaat, bekende uitzonderingen en een acceptatietest die beide partijen vóór de bouw afspreken.',
+  'Who it is for': 'Voor wie',
+  'A small team with a named owner': 'Een klein team met een duidelijke verantwoordelijke',
+  'An identifiable internal owner should be able to explain the current decisions and take over the resulting system after handoff.':
+    'Een herkenbare interne verantwoordelijke moet de huidige beslissingen kunnen uitleggen en het uiteindelijke systeem na de overdracht kunnen beheren.',
+  'Representative projects': 'Voorbeelden van opdrachten',
+  'Concrete workflows, not an abstract transformation': 'Concrete werkprocessen',
+  'These are examples of suitable sprint scopes. They are not claims that each project has already been delivered for a Hekswerk client.':
+    'Dit zijn voorbeelden van passende sprintopdrachten. Ze zijn geen bewering dat elk project al voor een Hekswerk-klant is uitgevoerd.',
+  'Form or email intake routed into a tracker or CRM.':
+    'Aanvragen uit formulieren of e-mail doorzetten naar een tracker of CRM.',
+  'Attachments extracted and reconciled against internal records.':
+    'Gegevens uit bijlagen halen en vergelijken met interne registraties.',
+  'Recurring CSV or spreadsheet exports cleaned into a report.':
+    'Terugkerende CSV- of spreadsheetexports opschonen tot een rapport.',
+  'Deadline or follow-up tasks created from structured records.':
+    'Taken voor deadlines of opvolging maken op basis van gestructureerde gegevens.',
+  'An unreliable Zapier, Make, or n8n workflow rebuilt with visible failures and documentation.':
+    'Een onbetrouwbaar proces in Zapier, Make of n8n opnieuw opbouwen met zichtbare fouten en documentatie.',
+  'What the sprint contains': 'Wat de sprint bevat',
+  'The working scope is explicit before implementation': 'Vóór de uitvoering staat de opdracht duidelijk op papier',
+  'The ordinary sprint is one primary workflow across one to three systems. The exact boundary and acceptance criteria are written down before the build begins.':
+    'Een gewone sprint omvat één hoofdproces over één tot drie systemen. De precieze afbakening en acceptatiecriteria worden vastgelegd voordat de bouw begint.',
+  Define: 'Bepalen',
+  'A workflow with a testable boundary': 'Een proces met een testbare afbakening',
+  'Workflow mapping': 'Het proces in kaart brengen',
+  'Acceptance criteria agreed before implementation': 'Acceptatiecriteria vóór de uitvoering afspreken',
+  Build: 'Bouwen',
+  'One primary workflow': 'Eén hoofdproces',
+  'One to three systems in the ordinary case': 'Doorgaans één tot drie systemen',
+  'Implementation of the agreed automation': 'De afgesproken automatisering bouwen',
+  Verify: 'Controleren',
+  'Expected paths and visible failures': 'Normale uitvoering en zichtbare fouten',
+  'Happy-path and exception testing': 'Normale uitvoering en uitzonderingen testen',
+  'Basic logs or an audit trail appropriate to the scope': 'Eenvoudige logs of een passend controlespoor',
+  'Hand off': 'Overdragen',
+  'A system the client can own': 'Een systeem dat de klant zelf kan beheren',
+  'Deployment into client-owned systems': 'In gebruik nemen in systemen van de klant',
+  'Written runbook': 'Een schriftelijke werkinstructie',
+  'One handoff or training session': 'Eén overdrachts- of trainingssessie',
+  '30 calendar days of bounded defect correction':
+    '30 kalenderdagen voor het herstellen van gebreken binnen de afgesproken opdracht',
+  'How it runs': 'De werkwijze',
+  'Four stages from current process to handoff': 'Vier stappen van het huidige proces tot de overdracht',
+  'How the work is built': 'Hoe ik bouw',
+  'AI-assisted build, human-accountable': 'Bouwen met AI, verantwoordelijkheid bij mij',
+  Method: 'Werkwijze',
+  'AI helps me build; I stand behind the result': 'AI helpt bij het bouwen; ik sta voor het resultaat',
+  'I build automations with the help of AI coding agents working under my direction and review. I am responsible for the design, the boundaries, the testing, and whether the result is correct. The client owns the finished system.':
+    'Ik bouw automatiseringen met AI-codeeragenten onder mijn aansturing en controle. Ik ben verantwoordelijk voor het ontwerp, de afbakening, de tests en de juistheid van het resultaat. Het uiteindelijke systeem is van de klant.',
+  'I do not send your passwords, production data, or confidential records to AI tools. I build against synthetic or redacted examples unless we agree otherwise in writing.':
+    'Ik stuur je wachtwoorden, productiegegevens of vertrouwelijke dossiers niet naar AI-tools. Ik bouw met synthetische of geredigeerde voorbeelden, tenzij we schriftelijk iets anders afspreken.',
+  Fit: 'Geschiktheid',
+  'The best first scope is narrow enough to test and own':
+    'Een goede eerste opdracht is klein genoeg om te testen en zelf te beheren',
+  'You should be able to decide from the boundaries below whether the sprint is likely to fit before sending an inquiry.':
+    'Aan de hand van de onderstaande afbakening kun je vóór een aanvraag beoordelen of de sprint waarschijnlijk past.',
+  'Good fit': 'Past goed',
+  'A bounded operational problem': 'Een afgebakend uitvoerend probleem',
+  'One recurring internal workflow has a clear beginning and end.':
+    'Eén terugkerend intern proces heeft een duidelijk begin en einde.',
+  'An identifiable internal owner can explain the workflow and own it after handoff.':
+    'Een herkenbare interne verantwoordelijke kan het proces uitleggen en na de overdracht beheren.',
+  'The people who use the workflow can explain its decisions and exceptions.':
+    'De mensen die het proces gebruiken kunnen de beslissingen en uitzonderingen uitleggen.',
+  'The necessary accounts and data can remain under client control.':
+    'De benodigde accounts en gegevens kunnen onder beheer van de klant blijven.',
+  'A practical acceptance check can be agreed before the build starts.':
+    'Een praktische acceptatietest kan worden afgesproken voordat de bouw begint.',
+  'Not a fit': 'Past niet',
+  'Open-ended or unsupported work': 'Werk zonder duidelijke grenzen of toereikende basis',
+  'A broad digital transformation with no single workflow boundary.':
+    'Een brede digitale transformatie zonder één afgebakend werkproces.',
+  'A replacement for a permanent operations role or managed service.':
+    'Vervanging van een vaste uitvoerende functie of beheerdienst.',
+  'A speculative AI feature without a defined operational need.':
+    'Een speculatieve AI-functie zonder duidelijke praktische behoefte.',
+  'Work that requires unsupported access, hidden ownership, or a guaranteed business result.':
+    'Werk dat ongeoorloofde toegang, onduidelijk eigenaarschap of een gegarandeerd bedrijfsresultaat vereist.',
+  Pricing: 'Prijzen',
+  'From a free inquiry to a responsibly scoped build':
+    'Van een gratis vraag naar een verantwoord afgebakende oplossing',
+  'Sending an initial inquiry remains free. Paid work begins only after scope, responsibilities, and payment are agreed in writing.':
+    'Een eerste aanvraag blijft gratis. Betaald werk begint pas nadat inhoud, verantwoordelijkheden en betaling schriftelijk zijn afgesproken.',
+  'Initial inquiry': 'Eerste aanvraag',
+  Free: 'Gratis',
+  'Paid Workflow Scoping': 'Betaalde Procesverkenning',
+  'Define the work before a build proposal': 'Eerst het werk bepalen, dan een bouwvoorstel',
+  'Workflow Scoping is a paid pre-build engagement used when the initial inquiry does not provide enough information to make a responsible fixed-price build proposal.':
+    'De Procesverkenning is een betaalde opdracht voorafgaand aan de bouw, als de eerste aanvraag onvoldoende informatie biedt om verantwoord een vaste bouwprijs voor te stellen.',
+  'Implement one agreed workflow': 'Eén afgesproken proces uitvoeren',
+  'The ordinary sprint covers one primary workflow, usually across one to three client-controlled systems, from mapping and acceptance criteria through implementation, testing, deployment, a runbook, one handoff or training session, and 30 calendar days of bounded defect correction. The price is a starting point, not a claim that every project costs the same amount.':
+    'Een gewone sprint omvat één hoofdproces, meestal over één tot drie systemen onder beheer van de klant. Dat loopt van het procesoverzicht en de acceptatiecriteria tot bouw, tests, ingebruikname, een werkinstructie, één overdrachts- of trainingssessie en 30 kalenderdagen voor het herstellen van gebreken binnen de opdracht. De prijs is een vanafprijs; niet elk project kost hetzelfde.',
+  'Custom integration or system': 'Maatwerkintegratie of systeem',
+  'Scope higher-risk work separately': 'Werk met meer risico apart afbakenen',
+  'Work requiring a custom service, database, migration, more than three meaningful systems, complex authentication or permissions, or materially greater implementation risk is separately scoped and generally starts at $12,000.':
+    'Werk dat een eigen dienst, database, migratie, meer dan drie wezenlijke systemen, complexe authenticatie of rechten, of aanzienlijk meer uitvoeringsrisico vereist, wordt apart afgebakend en begint doorgaans bij $12,000.',
+  'What paid scoping produces': 'Wat de betaalde verkenning oplevert',
+  'A responsible build boundary, proposal, or reason not to build':
+    'Een verantwoorde afbakening, een voorstel of een onderbouwd advies om niet te bouwen',
+  'A map of one recurring workflow.': 'Een overzicht van één terugkerend werkproces.',
+  'An inventory of the systems, owners, dependencies, and known constraints involved.':
+    'Een inventaris van de systemen, verantwoordelijken, afhankelijkheden en bekende beperkingen.',
+  'A feasibility assessment.': 'Een haalbaarheidsbeoordeling.',
+  'Draft acceptance criteria.': 'Voorlopige acceptatiecriteria.',
+  'A recommended implementation approach.': 'Een aanbevolen uitvoeringsaanpak.',
+  'A fixed-price build proposal when a responsible proposal can be made.':
+    'Een bouwvoorstel met vaste prijs als dat verantwoord kan worden opgesteld.',
+  'A reasoned no-build or narrower-scope recommendation when the proposed automation is not presently responsible or feasible.':
+    'Een onderbouwd advies om niet te bouwen of de opdracht te verkleinen als de voorgestelde automatisering op dat moment niet verantwoord of haalbaar is.',
+  'Workflow Scoping does not include implementation.': 'De Procesverkenning omvat geen uitvoering.',
+  'It also excludes': 'Ook uitgesloten zijn',
+  'production deployment or production changes.': 'ingebruikname in productie of wijzigingen aan productiesystemen.',
+  'It does not include': 'Niet inbegrepen zijn',
+  'training, post-handoff support, or defect correction.':
+    'training, ondersteuning na de overdracht of het herstellen van gebreken.',
+  'If the client accepts the resulting build proposal within 30 calendar days, the full $750 scoping fee is credited toward that build.':
+    'Als de klant het daaruit voortkomende bouwvoorstel binnen 30 kalenderdagen aanneemt, wordt de volledige verkenningsprijs van $750 met die bouwopdracht verrekend.',
+  'The credit means the client does not pay $750 on top of the accepted build price.':
+    'Door die verrekening betaalt de klant niet nog eens $750 boven op de aangenomen bouwprijs.',
+  'A sufficiently clear and narrow workflow may be quoted directly without a separate scoping engagement.':
+    'Een voldoende helder en klein werkproces kan direct worden geoffreerd, zonder aparte verkenning.',
+  'When custom scoping applies': 'Wanneer maatwerkverkenning nodig is',
+  'More systems, dependencies, or operational risk': 'Meer systemen, afhankelijkheden of uitvoeringsrisico',
+  'Other factors may also require custom scoping:': 'Ook andere factoren kunnen maatwerkverkenning nodig maken:',
+  'Substantial historical data cleanup.': 'Veel historische gegevens opschonen.',
+  'Several departments or workflow owners.': 'Meerdere afdelingen of procesverantwoordelijken.',
+  'Many undocumented decision branches or exceptions.': 'Veel ongedocumenteerde beslissingen of uitzonderingen.',
+  'Regulated or unusually sensitive information.': 'Gereguleerde of bijzonder gevoelige informatie.',
+  'Real-time, high-availability, or ongoing operational expectations.':
+    'Verwachtingen rond realtimewerking, hoge beschikbaarheid of doorlopende uitvoering.',
+  'AI that materially influences consequential decisions.':
+    'AI die beslissingen met aanzienlijke gevolgen wezenlijk beïnvloedt.',
+  'These examples are scope signals, not an exhaustive rate card.':
+    'Deze voorbeelden helpen de opdracht af te bakenen; het is geen volledige prijslijst.',
+  'When automation includes AI': 'Als automatisering AI bevat',
+  'Classify the responsibility before choosing the technology':
+    'Bepaal de verantwoordelijkheden voordat je de techniek kiest',
+  "The EU AI Act and European data-protection law are separate checks that may both matter. I identify the parties' roles, the affected people and data, and any prohibited-practice, high-risk, or transparency question before deciding whether an AI-enabled workflow belongs in a sprint.":
+    "De Europese AI-verordening en het Europese gegevensbeschermingsrecht vragen om afzonderlijke beoordelingen die beide relevant kunnen zijn. Ik benoem de rollen van partijen, betrokken personen en gegevens en mogelijke verboden toepassingen, hoge risico's of transparantievragen voordat ik bepaal of een AI-proces in een sprint past.",
+  Classify: 'Beoordelen',
+  'Name the purpose, parties, and affected people': 'Benoem doel, partijen en betrokken personen',
+  'We identify who provides, deploys, or integrates the system, what it is meant to do, and who may be affected. An unresolved legal classification is a reason to pause or narrow the work.':
+    'We bepalen wie het systeem aanbiedt, inzet of integreert, waarvoor het bedoeld is en wie er gevolgen van kan ondervinden. Een onopgeloste juridische classificatie is een reden om het werk te pauzeren of te verkleinen.',
+  Oversight: 'Toezicht',
+  'Keep human authority explicit': 'Menselijke beslissingsbevoegdheid duidelijk houden',
+  'The scope names what the system may recommend or do, who reviews consequential outcomes, how a person can intervene, and what happens when the system is uncertain or fails.':
+    'De opdracht beschrijft wat het systeem mag adviseren of doen, wie uitkomsten met gevolgen beoordeelt, hoe iemand kan ingrijpen en wat er gebeurt bij onzekerheid of fouten.',
+  Evidence: 'Onderbouwing',
+  'Test, disclose, and hand off known limits': 'Testen, beperkingen benoemen en overdragen',
+  'Acceptance covers representative inputs, expected failures, relevant versions, useful logs, required notices, known limits, and a client-owned handoff rather than an unexplained model call.':
+    'Acceptatie omvat representatieve invoer, verwachte fouten, relevante versies, bruikbare logs, vereiste mededelingen, bekende beperkingen en overdracht aan de klant.',
+  Boundary: 'Afbakening',
+  'Engineering scope is not legal certification': 'Technische afbakening is geen juridische certificering',
+  'I can make roles, data flows, controls, tests, and open questions visible. Hekswerk does not certify EU AI Act or privacy compliance or replace qualified legal or data-protection advice. If classification or sensitive-data questions control the scope, the client should involve the appropriate counsel or data protection lead before implementation.':
+    'Ik kan rollen, gegevensstromen, maatregelen, tests en open vragen zichtbaar maken. Hekswerk certificeert geen naleving van de AI-verordening of privacywetgeving en vervangt geen gekwalificeerd juridisch of gegevensbeschermingsadvies. Als juridische classificatie of gevoelige gegevens bepalend zijn voor de opdracht, moet de klant vóór uitvoering de juiste jurist of privacyverantwoordelijke betrekken.',
+  'European Commission AI Act guidance': 'Uitleg van de Europese Commissie over de AI-verordening',
+  and: 'en',
+  'European Commission data-protection guidance': 'Uitleg van de Europese Commissie over gegevensbescherming',
+  'Boundaries and ownership': 'Afbakening en eigenaarschap',
+  'A defined handoff, not an indefinite obligation': 'Een afgesproken overdracht',
+  Ownership: 'Eigenaarschap',
+  'The resulting system belongs to the client': 'Het uiteindelijke systeem is van de klant',
+  'The client owns the accounts, credentials, documentation, and resulting system.':
+    'De accounts, inlogmiddelen, documentatie en het uiteindelijke systeem zijn van de klant.',
+  'Hekswerk is not a required hosting layer, subscription, or permanent operator.':
+    'Hekswerk is geen verplichte hostingdienst, abonnement of vaste beheerder.',
+  Support: 'Ondersteuning',
+  'The sprint ends': 'De sprint heeft een einde',
+  'The default defect-correction period is 30 calendar days after handoff and covers defects against the agreed scope. New integrations, rules, inputs, or branches are new work.':
+    'De standaardperiode voor het herstellen van gebreken is 30 kalenderdagen na overdracht en betreft afwijkingen van de afgesproken opdracht. Nieuwe integraties, regels, invoer of vertakkingen zijn nieuw werk.',
+  'There is no indefinite maintenance obligation, 24-hour support, or custom SaaS product hidden inside the sprint.':
+    'De sprint bevat geen onbeperkte onderhoudsplicht, 24-uursondersteuning of verborgen SaaS-product op maat.',
+  'Data and access': 'Gegevens en toegang',
+  'Keep credentials and production data out of intake': 'Houd inlogmiddelen en productiegegevens buiten de aanvraag',
+  'Do not send passwords, access tokens, sensitive production data, or real records through the inquiry form or ordinary email.':
+    'Stuur geen wachtwoorden, toegangstokens, gevoelige productiegegevens of echte dossiers via het aanvraagformulier of gewone e-mail.',
+  'If implementation needs access, we agree first on the minimum systems and data required. I prefer client-created, narrowly scoped credentials and synthetic or redacted examples where they can prove the workflow. Access is revoked or transferred at handoff. Regulated or unusually sensitive data requires a separate assessment before access or implementation is agreed.':
+    'Als toegang nodig is voor de uitvoering, spreken we eerst af welke systemen en gegevens minimaal nodig zijn. Ik werk bij voorkeur met door de klant gemaakte, beperkt bevoegde inlogmiddelen en synthetische of geredigeerde voorbeelden waar die het proces kunnen aantonen. Toegang wordt bij de overdracht ingetrokken of overgedragen. Gereguleerde of bijzonder gevoelige gegevens vragen een aparte beoordeling voordat toegang of uitvoering wordt afgesproken.',
+  'Name the workflow you want to make reliable.': 'Benoem het werkproces dat je betrouwbaar wilt maken.',
+  'Describe where it starts, who owns it, what systems it crosses, what usually goes wrong, and what a successful handoff would look like. No scheduling call is required to send the first note.':
+    'Beschrijf waar het begint, wie verantwoordelijk is, welke systemen het verbindt, wat er meestal misgaat en hoe een geslaagde overdracht eruitziet. Je hoeft geen gesprek te plannen om een eerste bericht te sturen.',
+  'Referral brief | Hekswerk': 'Verwijsblad | Hekswerk',
+  'A one-page brief for the Hekswerk Operations Automation Sprint.':
+    'Een overzicht op één pagina van de Hekswerk Automatiseringssprint.',
+  'One workflow. A clear handoff.': 'Eén werkproces. Een duidelijke overdracht.',
+  'Make the manual chain reliable.': 'Maak de handmatige keten betrouwbaar.',
+  'I turn one repetitive internal workflow into a tested automation that runs in systems your team controls, with documentation and a clean handoff.':
+    'Ik maak van één terugkerend intern proces een geteste automatisering in systemen die je team zelf beheert, met documentatie en een duidelijke overdracht.',
+  'Starting price': 'Vanafprijs',
+  'Most Operations Automation Sprints start here.': 'De meeste Automatiseringssprints beginnen hier.',
+  'Recognizable workflows': 'Herkenbare werkprocessen',
+  "Does one of these keep landing back in someone's hands?": 'Komt een van deze taken steeds weer bij iemand terecht?',
+  'Route new inquiries': 'Nieuwe aanvragen doorzetten',
+  'Move details from a form or shared inbox into the right tracker or CRM, assign an owner, and create the next step.':
+    'Zet gegevens uit een formulier of gedeelde inbox door naar de juiste tracker of CRM, wijs een verantwoordelijke aan en maak de volgende stap aan.',
+  'Reconcile documents': 'Documenten vergelijken',
+  'Extract attachment data, match it against internal records, and flag missing or mismatched items for review.':
+    'Haal gegevens uit bijlagen, vergelijk ze met interne registraties en markeer ontbrekende of afwijkende onderdelen voor beoordeling.',
+  'Build recurring reports': 'Terugkerende rapporten maken',
+  'Clean CSV or spreadsheet exports, combine the required sources, and produce a consistent operational report.':
+    'Schoon CSV- of spreadsheetexports op, combineer de benodigde bronnen en maak een consequent opgebouwd operationeel rapport.',
+  'Repair brittle automations': 'Kwetsbare automatiseringen herstellen',
+  'Rebuild an unreliable Zapier, Make, or n8n workflow with visible failures, useful logs, and documentation.':
+    'Bouw een onbetrouwbaar proces in Zapier, Make of n8n opnieuw op met zichtbare fouten, bruikbare logs en documentatie.',
+  'These are representative scopes, not claims about completed Hekswerk client projects.':
+    'Dit zijn voorbeelden van passende opdrachten, geen beweringen over afgeronde Hekswerk-klantprojecten.',
+  'From current process to owned system': 'Van huidig proces naar een systeem onder eigen beheer',
+  'Map one primary workflow and agree on acceptance criteria.':
+    'Breng één hoofdproces in kaart en spreek acceptatiecriteria af.',
+  'Build across one to three systems in the ordinary case.': 'Bouw doorgaans over één tot drie systemen.',
+  'Test the expected path, exceptions, and failure behavior.':
+    'Test de normale uitvoering, uitzonderingen en foutgedrag.',
+  'Add basic logs or an audit trail appropriate to the scope.':
+    'Voeg eenvoudige logs of een passend controlespoor toe.',
+  'Deploy, write the runbook, and train the workflow owner.':
+    'Neem de oplossing in gebruik, schrijf de werkinstructie en draag kennis over aan de procesverantwoordelijke.',
+  'Correct in-scope defects for 30 calendar days after handoff.':
+    'Herstel gebreken binnen de opdracht gedurende 30 kalenderdagen na overdracht.',
+  'Client ownership': 'Eigenaarschap bij de klant',
+  'No dependency hidden in the handoff': 'Een overdracht zonder verborgen afhankelijkheid',
+  'Your accounts, credentials, data, documentation, and resulting system stay yours. Hekswerk is not a required hosting layer, subscription, or permanent operator.':
+    'Je accounts, inlogmiddelen, gegevens, documentatie en het uiteindelijke systeem blijven van jou. Hekswerk is geen verplichte hostingdienst, abonnement of vaste beheerder.',
+  'When the workflow needs definition': 'Als het proces eerst nader moet worden bepaald',
+  'Paid Workflow Scoping is': 'Betaalde Procesverkenning kost',
+  'If a responsible build cannot be quoted from the initial inquiry, scoping maps the workflow and produces a build proposal or a reason to narrow it. The full fee is credited toward an accepted build within 30 days.':
+    'Als de eerste aanvraag onvoldoende basis biedt voor een verantwoorde bouwprijs, brengt de verkenning het proces in kaart en levert ze een bouwvoorstel of een advies om de opdracht te verkleinen. De volledige prijs wordt verrekend met een binnen 30 dagen aangenomen bouwopdracht.',
+  'Selected-work proof': 'Onderbouwing uit uitgelicht werk',
+  'A real operational workflow, with the claim boundary attached':
+    'Een echt uitvoerend proces, met een duidelijke grens aan de claim',
+  'In a healthcare data-quality role, I designed and wrote a Python workflow that gathered reports from separate systems, normalized and reconciled records, and produced an operational report.':
+    'In een functie gericht op datakwaliteit in de zorg ontwierp en schreef ik een Python-proces dat rapporten uit verschillende systemen verzamelde, gegevens normaliseerde en vergeleek en een operationeel rapport maakte.',
+  'Paid employer work, not a Hekswerk client result. A runnable sanitized reconstruction uses synthetic data and validates the method, not a historical business outcome.':
+    'Betaald werk voor een werkgever, geen resultaat voor een Hekswerk-klant. Een uitvoerbare, opgeschoonde reconstructie gebruikt synthetische gegevens en toetst de methode, niet een historisch bedrijfsresultaat.',
+  'Inspect the sanitized sample': 'Bekijk het opgeschoonde voorbeeld',
+  'Have one workflow in mind?': 'Heb je een werkproces in gedachten?',
+  'Send where it starts, what systems it crosses, and what keeps going wrong.':
+    'Vertel waar het begint, welke systemen het verbindt en wat er steeds misgaat.',
+  'www.hekswerk.com/contact': 'www.hekswerk.com/nl/contact',
+  'Selected work | Hekswerk': 'Uitgelicht werk | Hekswerk',
+  'Professional work, independent engineering, and open research with explicit provenance and limits.':
+    'Professioneel werk, zelfstandige softwareontwikkeling en open onderzoek, met duidelijke herkomst en beperkingen.',
+  'Technical depth, with provenance attached.': 'Technische diepgang, met de herkomst erbij.',
+  'These cases are separated by what they can prove. Paid employer work shows delivery under external constraints. Public repositories make independent engineering and open research inspectable. None is presented as a Hekswerk client deployment.':
+    'Deze voorbeelden zijn ingedeeld naar wat ze kunnen aantonen. Betaald werk voor een werkgever laat uitvoering binnen externe voorwaarden zien. Openbare repositories maken zelfstandige softwareontwikkeling en open onderzoek inzichtelijk. Geen van deze voorbeelden wordt gepresenteerd als een ingebruikname bij een Hekswerk-klant.',
+  'Evidence classes': 'Soorten onderbouwing',
+  'Professional work': 'Professioneel werk',
+  'Paid work inside an employer setting, described without confidential operational detail.':
+    'Betaald werk binnen een organisatie, beschreven zonder vertrouwelijke uitvoeringsdetails.',
+  'Independent engineering': 'Zelfstandige softwareontwikkeling',
+  'Public systems I primarily authored outside a commercial deployment.':
+    'Openbare systemen waarvan ik de hoofdauteur ben, buiten een commerciële ingebruikname.',
+  'Open research': 'Open onderzoek',
+  'Inspectable systems research with documented goals, current boundaries, and source.':
+    'Inzichtelijk systeemonderzoek met vastgelegde doelen, huidige beperkingen en broncode.',
+  'Delivery under external constraints': 'Uitvoering binnen externe voorwaarden',
+  'The strongest commercial evidence here is employer work, not a Hekswerk client case study.':
+    'De sterkste commerciële onderbouwing hier is werk voor een werkgever, geen klantcasus van Hekswerk.',
+  'Professional work · Paid employer work': 'Professioneel werk · Betaald werk voor een werkgever',
+  'Proof-of-delivery automation and operational reporting':
+    'Automatisering van afleveringsbewijzen en operationele rapportage',
+  'Provenance:': 'Herkomst:',
+  'Hand-written by Levi.': 'Handmatig geschreven door Levi.',
+  'An employer-neutral account backed by reviewed source, plus a clean public reconstruction you can run.':
+    'Een beschrijving zonder werkgeversidentiteit, onderbouwd met gecontroleerde broncode, plus een opgeschoonde openbare reconstructie die je kunt uitvoeren.',
+  Situation: 'Situatie',
+  Constraints: 'Randvoorwaarden',
+  'The underlying source is not linked because it includes employer-specific workflow details and is not confidentiality-safe.':
+    'De oorspronkelijke broncode is niet gelinkt omdat die werkgeverspecifieke procesdetails bevat en niet veilig openbaar kan worden gemaakt.',
+  "Levi's role": 'De rol van Levi',
+  'I designed and wrote a Python workflow that gathered reports from separate systems, normalized them into tabular records, reconciled records by shared identifiers, and produced an operational report.':
+    'Ik ontwierp en schreef een Python-proces dat rapporten uit verschillende systemen verzamelde, naar tabelgegevens normaliseerde, registraties via gedeelde kenmerken vergeleek en een operationeel rapport maakte.',
+  'Technical approach': 'Technische aanpak',
+  'The public sample loads two CSV exports, validates their schemas, normalizes identifiers, selects the latest matching event, reconciles quantities, and writes explicit review reasons.':
+    'Het openbare voorbeeld laadt twee CSV-exports, controleert de structuur, normaliseert identificatiecodes, kiest de meest recente passende gebeurtenis, vergelijkt aantallen en vermeldt expliciet waarom beoordeling nodig is.',
+  'How tested and validated': 'Hoe het is getest en gecontroleerd',
+  'The public sample is a clean reconstruction with synthetic data. Its tests validate the sample, not the employer system or historical outcome.':
+    'Het openbare voorbeeld is een opgeschoonde reconstructie met synthetische gegevens. De tests controleren dat voorbeeld, niet het systeem van de werkgever of het historische resultaat.',
+  Result: 'Resultaat',
+  'The working portion completed report gathering, normalization, reconciliation, and report generation.':
+    'Het werkende deel verzamelde rapporten, normaliseerde en vergeleek gegevens en maakte de rapportage.',
+  'What remains limited or unproven': 'Wat beperkt of niet aangetoond blijft',
+  'A later write-back step was not completed. No time saving, record count, business outcome, or production benchmark is claimed.':
+    'Een latere stap voor het terugschrijven is niet voltooid. Er wordt geen tijdwinst, aantal registraties, bedrijfsresultaat of productiemeting geclaimd.',
+  'Relevant source': 'Relevante broncode',
+  'Review its claim boundary': 'Bekijk de afbakening van de claim',
+  'Agent systems with inspectable boundaries': 'Agentsystemen met inzichtelijke grenzen',
+  'EvoGen and Kenshi Agent Environment are public repositories, not commercial deployments or sprint products.':
+    'EvoGen en Kenshi Agent Environment zijn openbare repositories, geen commerciële ingebruiknames of sprintproducten.',
+  'Independent engineering · Runnable alpha': 'Zelfstandige softwareontwikkeling · Uitvoerbare alfaversie',
+  "Built by directing AI coding agents under Levi's review.":
+    'Gebouwd door AI-codeeragenten aan te sturen onder controle van Levi.',
+  'Outer-loop capability engineering for autonomous agents.':
+    'Vaardigheden van autonome agenten ontwikkelen via een aparte verbetercyclus.',
+  'EvoGen is an outer-loop capability engineering harness for autonomous agents.':
+    'EvoGen is een ontwikkelomgeving voor het verbeteren van de vaardigheden van autonome agenten.',
+  'Candidate changes are evaluated outside the runtime plane and promoted only through lineage gates.':
+    'Voorgestelde veranderingen worden buiten de uitvoeringsomgeving beoordeeld en alleen toegelaten via controles op de ontwikkelgeschiedenis.',
+  'I am the primary author of the EvoGen repository at the pinned commit.':
+    'Ik ben de hoofdauteur van de EvoGen-repository op de vastgezette commit.',
+  'The repository uses strict Pydantic contracts, append-only JSONL trajectories, a content-addressed artifact store, and a SQLite ledger.':
+    'De repository gebruikt strikte Pydantic-contracten, JSONL-trajecten waaraan alleen wordt toegevoegd, een inhoudsgeadresseerde opslag voor bestanden en een SQLite-register.',
+  'One verification command runs Ruff, strict mypy, schema checks, the full test suite, a deterministic end-to-end proof in a disposable workspace, and a whitespace-error check.':
+    'Eén controleopdracht voert Ruff, strikte mypy-controles, schemacontroles, de volledige testsuite, een deterministische test van begin tot eind in een wegwerpomgeving en een controle op witruimtefouten uit.',
+  'The repository is a runnable alpha with one deterministic end-to-end prototype.':
+    'De repository bevat een uitvoerbare alfaversie met één deterministisch prototype van begin tot eind.',
+  'It does not yet prove a real game integration or model-generated diagnosis. EvoGen includes a small KAE JSONL normalization adapter. KAE is not yet registered as a complete EvoGen subject, and its production trajectory exporter is not complete.':
+    'Daarmee is nog geen echte spelintegratie of door een model gemaakte diagnose aangetoond. EvoGen bevat een kleine adapter die KAE-JSONL normaliseert. KAE is nog niet als volledig EvoGen-onderwerp geregistreerd en de export van productietrajecten is nog niet af.',
+  'Inspect EvoGen': 'Bekijk EvoGen',
+  'Read the pinned README': 'Lees de vastgezette README',
+  'Independent engineering · Experimental system': 'Zelfstandige softwareontwikkeling · Experimenteel systeem',
+  'Supervised game control with explicit evidence boundaries.':
+    'Spelbesturing onder toezicht, met duidelijke grenzen aan het bewijs.',
+  'Kenshi Agent Environment lets a language model play a supervised game of Kenshi.':
+    'Met Kenshi Agent Environment kan een taalmodel onder toezicht Kenshi spelen.',
+  'It is experimental software for supervised runs with disposable saves, not a general-purpose Kenshi bot.':
+    'Het is experimentele software voor begeleide sessies met wegwerp-opslagbestanden, geen algemene Kenshi-bot.',
+  'I am the primary author of the Kenshi Agent Environment repository at the pinned commit.':
+    'Ik ben de hoofdauteur van de Kenshi Agent Environment-repository op de vastgezette commit.',
+  "A native mod reads game state and performs gameplay actions. A Python runtime captures screenshots, builds the actions that are valid at that moment, checks the model's choice against fresh state, and records what happened.":
+    'Een native mod leest de speltoestand en voert spelacties uit. Een Python-runtime maakt screenshots, bepaalt welke acties op dat moment geldig zijn, toetst de keuze van het model aan actuele toestand en legt vast wat er gebeurde.',
+  "Before dispatch, the runtime checks the model's choice against fresh state. The native mod reports whether Kenshi accepted the action and what happened afterward. The runtime records the observation, decision, command, and result. Mock and replay runs use the same planner and operation path.":
+    'Voor het uitvoeren toetst de runtime de keuze van het model aan actuele toestand. De native mod meldt of Kenshi de actie heeft geaccepteerd en wat er daarna gebeurde. De runtime legt waarneming, beslissing, opdracht en resultaat vast. Simulaties en herhalingen gebruiken dezelfde planner en uitvoeringsroute.',
+  'The public architecture keeps model choice, action validity, game execution, and later evidence separate.':
+    'De openbare architectuur houdt de modelkeuze, geldigheid van acties, uitvoering door het spel en later bewijs gescheiden.',
+  'No claim is made here about current action coverage, live-run results, full autonomy, production readiness, or general game-playing capability.':
+    'Hier wordt niets beweerd over de huidige dekking van acties, resultaten van echte sessies, volledige autonomie, productierijpheid of algemene spelvaardigheid.',
+  'Inspect Kenshi Agent Environment': 'Bekijk Kenshi Agent Environment',
+  'Persistent worlds, bounded claims': 'Blijvende werelden, afgebakende claims',
+  'WorldWeaver remains visible systems research. It is not the commercial front door.':
+    'WorldWeaver blijft zichtbaar systeemonderzoek.',
+  'Open research · Public source': 'Open onderzoek · Openbare broncode',
+  'Backend, persistence, event, and distributed-system design for continuous AI residents.':
+    'Ontwerp van backend, opslag, gebeurtenissen en gedistribueerde systemen voor blijvende AI-bewoners.',
+  'WorldWeaver is software for persistent AI residents and the worlds they can inhabit with people.':
+    'WorldWeaver is software voor blijvende AI-bewoners en de werelden waarin zij samen met mensen kunnen leven.',
+  'I am the primary author of the WorldWeaver repository at the pinned commit.':
+    'Ik ben de hoofdauteur van de WorldWeaver-repository op de vastgezette commit.',
+  'WorldWeaver uses a Python and FastAPI world engine with React and TypeScript browser clients. The world engine owns concrete facts and typed consequences. Resident identity and history persist between private and shared spaces. Travel between independently operated computers remains a goal.':
+    'WorldWeaver gebruikt een wereldengine in Python en FastAPI, met browserclients in React en TypeScript. De wereldengine beheert concrete feiten en getypeerde gevolgen. Identiteit en geschiedenis van bewoners blijven bestaan tussen privéruimtes en gedeelde ruimtes. Reizen tussen onafhankelijk beheerde computers blijft een doel.',
+  'The repository provides root-level test and check commands.':
+    'De repository biedt test- en controleopdrachten op hoofdniveau.',
+  'A resident keeps one continuous identity, private history, and working space while moving between a private hearth and local shared cities.':
+    'Een bewoner houdt één doorlopende identiteit, privégeschiedenis en werkruimte terwijl die tussen een eigen thuisplek en lokale gedeelde steden beweegt.',
+  'Travel between independently operated computers is a goal, not a completed claim. WorldWeaver is open research, not a hosted product or an Operations Automation Sprint deliverable.':
+    'Reizen tussen onafhankelijk beheerde computers is een doel, geen voltooide functionaliteit. WorldWeaver is open onderzoek, geen gehost product of onderdeel van een Automatiseringssprint.',
+  'Inspect WorldWeaver': 'Bekijk WorldWeaver',
+  'Commercial front door': 'Commercieel aanbod',
+  'Bring one workflow, not a portfolio brief.': 'Breng één werkproces mee.',
+  'These cases show how I handle systems and evidence. The Operations Automation Sprint defines what I am offering now.':
+    'Deze voorbeelden laten zien hoe ik met systemen en onderbouwing omga. De Automatiseringssprint beschrijft wat ik nu aanbied.',
+  'Review the sprint': 'Bekijk de sprint',
+  'Engineering and research | Hekswerk': 'Ontwikkeling en onderzoek | Hekswerk',
+  "Hekswerk's independent engineering and open research, including EvoGen, Kenshi Agent Environment, and WorldWeaver.":
+    'Zelfstandige softwareontwikkeling en open onderzoek van Hekswerk, waaronder EvoGen, Kenshi Agent Environment en WorldWeaver.',
+  'Independent engineering and open research': 'Zelfstandige softwareontwikkeling en open onderzoek',
+  'Public systems work, with its limits attached.': 'Openbare systeemontwikkeling, met de beperkingen erbij.',
+  "EvoGen and Kenshi Agent Environment are the agent-system projects I am actively working on. WorldWeaver remains part of Hekswerk's open research lane. These are public repositories, not products included in the Operations Automation Sprint.":
+    'EvoGen en Kenshi Agent Environment zijn de projecten voor agentsystemen waar ik actief aan werk. WorldWeaver blijft onderdeel van het open onderzoek van Hekswerk. Dit zijn openbare repositories, geen producten die bij de Automatiseringssprint zijn inbegrepen.',
+  'Browse my GitHub profile': 'Bekijk mijn GitHub-profiel',
+  'Active agent-system work': 'Actief werk aan agentsystemen',
+  'Read each repository alongside its validation path and current boundary. The descriptions below stay deliberately narrower than the implementation detail in the source.':
+    'Bekijk iedere repository samen met de bijbehorende controles en huidige beperkingen. De beschrijvingen hieronder zijn bewust beperkter dan de technische details in de broncode.',
+  'Capability engineering around autonomous agents': 'Vaardigheden van autonome agenten ontwikkelen',
+  'Current maturity': 'Huidige ontwikkelfase',
+  'Current boundary': 'Huidige beperking',
+  'A supervised agent inside a concrete game': 'Een begeleide agent in een concreet spel',
+  'Inspectable boundary': 'Inzichtelijke afbakening',
+  'Integration boundary': 'Integratiegrens',
+  'Related work, not a completed integration': 'Verwant werk, geen voltooide integratie',
+  'How to read the work': 'Zo lees je dit werk',
+  'Source, verification, and limits belong together': 'Broncode, controles en beperkingen horen bij elkaar',
+  'A public repository can show architecture and implementation. A verification path can show what a particular check exercises. Neither should be stretched into a broader maturity or outcome claim.':
+    'Een openbare repository kan architectuur en implementatie laten zien. Een controle kan aantonen welk gedrag daadwerkelijk wordt getest. Geen van beide rechtvaardigt automatisch een bredere claim over volwassenheid of resultaten.',
+  'EvoGen verification': 'EvoGen controleren',
+  'A deterministic proof path': 'Een deterministische bewijsroute',
+  'Read the EvoGen source': 'Lees de broncode van EvoGen',
+  'Kenshi evidence': 'Onderbouwing van Kenshi',
+  'Decision and result stay separate': 'Beslissing en resultaat blijven gescheiden',
+  "Before dispatch, the runtime checks the model's choice against fresh state. The native mod reports whether Kenshi accepted the action and what happened afterward. The runtime records the observation, decision, command, and result.":
+    'Voor het uitvoeren toetst de runtime de keuze van het model aan actuele toestand. De native mod meldt of Kenshi de actie heeft geaccepteerd en wat er daarna gebeurde. De runtime legt waarneming, beslissing, opdracht en resultaat vast.',
+  'Read the KAE source': 'Lees de broncode van KAE',
+  'Claims stay next to their provenance': 'Claims staan naast hun onderbouwing',
+  'The selected-work record states what is shown, what was verified, and what is not claimed for each public example.':
+    'Het overzicht van uitgelicht werk benoemt per openbaar voorbeeld wat wordt getoond, wat is gecontroleerd en wat niet wordt beweerd.',
+  'Established open research': 'Bestaand open onderzoek',
+  'WorldWeaver remains visible and inspectable': 'WorldWeaver blijft zichtbaar en inzichtelijk',
+  "WorldWeaver is software for persistent AI residents and the worlds they can inhabit with people. It is part of Hekswerk's open research lane, not the service being sold.":
+    'WorldWeaver is software voor blijvende AI-bewoners en de werelden waarin zij samen met mensen kunnen leven. Het is onderdeel van het open onderzoek van Hekswerk, geen dienst die hier wordt verkocht.',
+  Continuity: 'Continuïteit',
+  'Concrete consequences': 'Concrete gevolgen',
+  'Documentation and source': 'Documentatie en broncode',
+  "WorldWeaver's documentation and AGPL-3.0-or-later source are public and inspectable.":
+    'De documentatie en broncode van WorldWeaver onder AGPL-3.0-or-later zijn openbaar te bekijken.',
+  'Read the WorldWeaver documentation': 'Lees de documentatie van WorldWeaver',
+  'Current limits': 'Huidige beperkingen',
+  'About | Hekswerk': 'Over mij | Hekswerk',
+  "About Levi Banks, the working method behind Hekswerk, and the practice's contract and public systems work.":
+    'Over Levi Banks, de werkwijze van Hekswerk en het werk aan systemen in opdracht en in het openbaar.',
+  'Levi Banks': 'Levi Banks',
+  Founder: 'Oprichter',
+  'About Levi Banks': 'Over Levi Banks',
+  'Careful systems work, with a clear handoff.': 'Zorgvuldige systeemontwikkeling, met een duidelijke overdracht.',
+  "Hekswerk is Levi Banks's one-person systems practice. My professional background spans operations, data analysis, automation, AI evaluation, and software systems.":
+    'Hekswerk is de eenpersoonspraktijk van Levi Banks voor systeemontwikkeling. Mijn professionele achtergrond omvat uitvoerend werk, data-analyse, automatisering, AI-evaluatie en softwaresystemen.',
+  'Discuss a workflow': 'Bespreek een werkproces',
+  'See the sprint': 'Bekijk de sprint',
+  'Practice profile': 'Praktijkprofiel',
+  'I am based in The Hague, Netherlands.': 'Ik woon en werk in Den Haag, Nederland.',
+  Practice: 'Praktijk',
+  'One person': 'Eén persoon',
+  'Commercial offer': 'Commercieel aanbod',
+  'Working posture': 'Werkwijze',
+  'Bounded, documented, client-owned': 'Afgebakend, gedocumenteerd, onder beheer van de klant',
+  'Relevant background': 'Relevante achtergrond',
+  'Operations experience alongside software work': 'Ervaring met uitvoering én software',
+  'My paid technical work has included AI-output evaluation, Python code review, and operations data work. The public examples below stay within what the underlying records and repositories support.':
+    'Mijn betaalde technische werk omvat de evaluatie van AI-uitvoer, controle van Python-code en werk met operationele gegevens. De openbare voorbeelden hieronder blijven binnen wat de onderliggende registraties en repositories ondersteunen.',
+  'Operations and data': 'Uitvoering en gegevens',
+  'Work close to the process': 'Dicht bij het echte proces werken',
+  Automation: 'Automatisering',
+  'Reconcile scattered records': 'Verspreide registraties vergelijken',
+  'AI evaluation': 'AI-evaluatie',
+  'Review against explicit criteria': 'Aan expliciete criteria toetsen',
+  'I have done paid AI-evaluation work since April 2024. That work has included reviewing model responses for correctness and following detailed evaluation guidelines. It has also included debugging and revising AI-generated Python.':
+    'Sinds april 2024 heb ik betaald AI-evaluatiewerk gedaan. Dat omvatte het beoordelen van modelantwoorden op juistheid en het volgen van gedetailleerde evaluatierichtlijnen, en ook het debuggen en verbeteren van door AI gemaakte Python-code.',
+  'Software systems': 'Softwaresystemen',
+  'Build in public where I can': 'Openbaar bouwen waar dat kan',
+  'The selected-work page separates inspectable public systems from commercial experience.':
+    'De pagina met uitgelicht werk maakt onderscheid tussen openbare systemen en commerciële ervaring.',
+  'Inspect selected work': 'Bekijk uitgelicht werk',
+  'Two lanes': 'Twee werkgebieden',
+  'Different work, held to the evidence it actually has': 'Elk soort werk vraagt zijn eigen onderbouwing',
+  'The contract lane and the independent engineering and open research lane are both real work. The contract lane solves a bounded operational problem for a client. The engineering and research lane develops and tests public systems. They require different evidence and carry different obligations. Neither exists merely to validate the other.':
+    'Zowel het werk in opdracht als de zelfstandige softwareontwikkeling en het open onderzoek zijn echt werk. Opdrachten lossen een afgebakend uitvoerend probleem van een klant op. Binnen ontwikkeling en onderzoek bouw en test ik openbare systemen. Ze vragen verschillende onderbouwing en brengen verschillende verplichtingen mee. Geen van beide bestaat alleen om het andere te rechtvaardigen.',
+  'Contract operations automation': 'Procesautomatisering in opdracht',
+  'A practical commercial offer': 'Een praktisch commercieel aanbod',
+  "The Operations Automation Sprint is Hekswerk's primary commercial offer.":
+    'De Automatiseringssprint is het belangrijkste commerciële aanbod van Hekswerk.',
+  'Read the full offer': 'Lees het volledige aanbod',
+  'Inspectable systems work': 'Inzichtelijke systeemontwikkeling',
+  "WorldWeaver is part of Hekswerk's open research lane. It is visible evidence of systems work, not the service being sold.":
+    'WorldWeaver is onderdeel van het open onderzoek van Hekswerk. Het is zichtbaar bewijs van systeemontwikkeling, geen dienst die hier wordt verkocht.',
+  'See the evidence and its limits': 'Bekijk de onderbouwing en beperkingen',
+  'Working method': 'Werkwijze',
+  'Start with the real process, not the tool': 'Begin met het echte proces',
+  'I start by understanding the real process, including its owner, dependencies, exceptions, and intended result. I define a bounded solution and acceptance check, build it, verify it against expected paths and known failures, document it, and hand it back to the client.':
+    'Ik begin met het begrijpen van het echte proces: de verantwoordelijke, afhankelijkheden, uitzonderingen en het beoogde resultaat. Ik bepaal een afgebakende oplossing en acceptatietest, bouw die, controleer de normale uitvoering en bekende fouten, documenteer het werk en draag het over aan de klant.',
+  'How I work: I build with AI coding agents that run under my direction and review. I hold the engineering judgment myself. I frame the real problem, set the boundaries, decide what correct means, test the exceptions, document the system, and hand it off. Where hand-writing the code is the right call, as with the operations reconciliation sample, I do that. Either way I am accountable for the result and the client owns it.':
+    'Zo werk ik: ik bouw met AI-codeeragenten onder mijn aansturing en controle. De technische afwegingen maak ik zelf. Ik benoem het echte probleem, stel grenzen, bepaal wat juist betekent, test uitzonderingen, documenteer het systeem en draag het over. Als handmatig code schrijven de juiste keuze is, zoals bij het voorbeeld voor gegevensvergelijking, doe ik dat. In beide gevallen ben ik verantwoordelijk voor het resultaat en is het van de klant.',
+  Understand: 'Begrijpen',
+  'Name the trigger, intended result, owner, and the way the work actually moves today.':
+    'Benoem de aanleiding, het beoogde resultaat, de verantwoordelijke en hoe het werk nu werkelijk verloopt.',
+  Bound: 'Afbakenen',
+  'Identify dependencies, systems, handoffs, exceptions, and the acceptance check before building.':
+    'Bepaal afhankelijkheden, systemen, overdrachten, uitzonderingen en de acceptatietest vóór het bouwen.',
+  'Implement the agreed solution inside systems the client owns or controls.':
+    'Voer de afgesproken oplossing uit in systemen die de klant bezit of beheert.',
+  'Verify and hand back': 'Controleren en teruggeven',
+  'Test expected paths and known failures, write the operating artifacts, and train the owner.':
+    'Test de normale uitvoering en bekende fouten, schrijf de werkinstructies en draag de kennis over aan de verantwoordelijke.',
+  'Scope and artifacts': 'Inhoud en documentatie',
+  'The handoff is part of the build': 'De overdracht hoort bij het bouwen',
+  'A clear scope states what will be built, how it will be accepted, and what counts as a later change. Written process maps, acceptance criteria, tests, logs or an audit trail, and a runbook make the work inspectable and usable after handoff.':
+    'Een duidelijke opdracht beschrijft wat wordt gebouwd, hoe het wordt geaccepteerd en wat als latere wijziging telt. Procesoverzichten, acceptatiecriteria, tests, logs of een controlespoor en een werkinstructie maken het werk na overdracht inzichtelijk en bruikbaar.',
+  'The system should remain yours': 'Het systeem moet van jou blijven',
+  'The client keeps control of its accounts, credentials, data, and deployed system. Hekswerk is not a required hosting layer, subscription, or permanent operator.':
+    'De klant houdt controle over accounts, inlogmiddelen, gegevens en het in gebruik genomen systeem. Hekswerk is geen verplichte hostingdienst, abonnement of vaste beheerder.',
+  'Current working mix': 'Huidige technische mix',
+  'One evidence-based view of the technologies': 'Een onderbouwd overzicht van de technieken',
+  'My current local project checkouts are Python-heavy. TypeScript and JavaScript form the next-largest source-file groups, with smaller project-specific work in HTML and CSS, GDScript, shell and PowerShell, C and C++, Rust, and SQL.':
+    'Mijn huidige lokale projecten bestaan vooral uit Python. TypeScript en JavaScript vormen de volgende grootste groepen bronbestanden. Kleinere, projectspecifieke delen gebruiken HTML en CSS, GDScript, shell en PowerShell, C en C++, Rust en SQL.',
+  'Tracked source snapshot': 'Momentopname van gevolgde bronbestanden',
+  'Repository footprint by file ending': 'Verdeling van repositories naar bestandsextensie',
+  Measured: 'Gemeten op',
+  'August 11, 2026': '11 augustus 2026',
+  '. This shows the shape of the current checkouts, not expertise, effort, client use, or production experience.':
+    '. Dit toont de samenstelling van de toen aanwezige projecten, geen expertise, inspanning, klantgebruik of productie-ervaring.',
+  'source files across': 'bronbestanden verdeeld over',
+  'project checkouts': 'lokale projecten',
+  'Python: 1197 tracked source files, 75.0 percent': 'Python: 1197 gevolgde bronbestanden, 75,0 procent',
+  Python: 'Python',
+  'TypeScript: 129 tracked source files, 8.1 percent': 'TypeScript: 129 gevolgde bronbestanden, 8,1 procent',
+  TypeScript: 'TypeScript',
+  'JavaScript: 96 tracked source files, 6.0 percent': 'JavaScript: 96 gevolgde bronbestanden, 6,0 procent',
+  JavaScript: 'JavaScript',
+  'HTML and CSS: 63 tracked source files, 3.9 percent': 'HTML en CSS: 63 gevolgde bronbestanden, 3,9 procent',
+  'HTML and CSS': 'HTML en CSS',
+  'GDScript: 46 tracked source files, 2.9 percent': 'GDScript: 46 gevolgde bronbestanden, 2,9 procent',
+  GDScript: 'GDScript',
+  'Shell and PowerShell: 37 tracked source files, 2.3 percent':
+    'Shell en PowerShell: 37 gevolgde bronbestanden, 2,3 procent',
+  'Shell and PowerShell': 'Shell en PowerShell',
+  'C and C++: 21 tracked source files, 1.3 percent': 'C en C++: 21 gevolgde bronbestanden, 1,3 procent',
+  'C and C++': 'C en C++',
+  'Rust and SQL: 8 tracked source files, 0.5 percent': 'Rust en SQL: 8 gevolgde bronbestanden, 0,5 procent',
+  'Rust and SQL': 'Rust en SQL',
+  'Generated from Git-tracked filenames in locally owned or local-only repositories. Dependency, generated, cache, build, and third-party upstream paths are excluded. The inventory reads filenames only and copies no private source content.':
+    'Samengesteld uit bestandsnamen die Git volgt in eigen of uitsluitend lokale repositories. Dependencies, gegenereerde bestanden, caches, buildbestanden en externe broncode zijn uitgesloten. De inventaris leest alleen bestandsnamen en kopieert geen privébroncode.',
+  'Workflow automation': 'Procesautomatisering',
+  'I use n8n for self-hosted workflow automation. I use Python and JavaScript in my technical work.':
+    'Ik gebruik n8n voor procesautomatisering in eigen beheer. In mijn technische werk gebruik ik Python en JavaScript.',
+  'Web and application systems': 'Web- en applicatiesystemen',
+  'My public systems work includes FastAPI, React, TypeScript, Python runtimes, and native integrations.':
+    'Mijn openbare systeemwerk omvat FastAPI, React, TypeScript, Python-runtimes en native integraties.',
+  'Operational data': 'Operationele gegevens',
+  'I use Excel and Google Sheets for operational data work. In a healthcare data-quality role, I used Python, Excel VBA, and Power BI.':
+    'Ik gebruik Excel en Google Sheets voor operationele gegevens. In een functie gericht op datakwaliteit in de zorg gebruikte ik Python, Excel VBA en Power BI.',
+  'Bring me one operational problem.': 'Kom met één uitvoerend probleem.',
+  'The most useful first note describes the workflow, where it gets stuck, and the person who should own it after handoff.':
+    'Een bruikbaar eerste bericht beschrijft het proces, waar het vastloopt en wie het na de overdracht moet kunnen beheren.',
+  'Contact | Hekswerk': 'Contact | Hekswerk',
+  'Contact Hekswerk about an Operations Automation Sprint, research, or another inquiry.':
+    'Neem contact op met Hekswerk over een Automatiseringssprint, onderzoek of een andere vraag.',
+  'Contact Hekswerk': 'Contact met Hekswerk',
+  'Start with the work as it happens now.': 'Begin met het werk zoals het nu gaat.',
+  'For an automation inquiry, describe the recurring process and where it breaks down. You do not need to design the solution before getting in touch.':
+    'Beschrijf bij een automatiseringsvraag het terugkerende proces en waar het vastloopt. Je hoeft de oplossing nog niet te ontwerpen voordat je contact opneemt.',
+  'Send a short first note': 'Stuur een kort eerste bericht',
+  'Choose a topic and the form will ask only for the context that fits it. I read every inquiry myself and reply directly.':
+    'Kies een onderwerp. Het formulier vraagt alleen om de context die daarbij past. Ik lees elke aanvraag zelf en antwoord rechtstreeks.',
+  'Do not send secrets': 'Stuur geen geheimen',
+  'Do not include passwords, access tokens, production data, medical records, legal files, full financial identifiers, or other secrets in this first message.':
+    'Neem in dit eerste bericht geen wachtwoorden, toegangstokens, productiegegevens, medische dossiers, juridische stukken, volledige financiële identificatiegegevens of andere geheimen op.',
+  'Prefer email? Write to': 'Liever e-mail? Mail naar',
+  '. Messages sent from a Proton Mail account are end-to-end encrypted automatically. From another provider, keep the first note as low-risk as the form.':
+    '. Berichten vanuit een Proton Mail-account zijn automatisch van eind tot eind versleuteld. Gebruik je een andere aanbieder, houd het eerste bericht dan net zo beperkt als het formulier.',
+  Name: 'Naam',
+  Email: 'E-mail',
+  'What is this about?': 'Waar gaat het over?',
+  'Research collaboration': 'Samenwerking aan onderzoek',
+  'Something else': 'Iets anders',
+  'About the workflow': 'Over het werkproces',
+  'Plain language is useful. Describe the work as it happens now rather than trying to design the solution.':
+    'Gewone taal is prima. Beschrijf hoe het werk nu gaat; je hoeft de oplossing nog niet te ontwerpen.',
+  Organization: 'Organisatie',
+  Optional: 'Niet verplicht',
+  'What process repeats?': 'Welk proces herhaalt zich?',
+  'What tools or systems are involved?': 'Welke tools of systemen zijn betrokken?',
+  'For example: email, forms, spreadsheets, a CRM, or documents':
+    'Bijvoorbeeld: e-mail, formulieren, spreadsheets, een CRM of documenten',
+  'What currently takes too long, gets missed, or fails?': 'Wat kost nu te veel tijd, wordt vergeten of gaat mis?',
+  'Approximate frequency': 'Hoe vaak ongeveer?',
+  'Choose one': 'Maak een keuze',
+  'Several times a day': 'Meerdere keren per dag',
+  Daily: 'Dagelijks',
+  'Several times a week': 'Meerdere keren per week',
+  Weekly: 'Wekelijks',
+  Monthly: 'Maandelijks',
+  'Less often or irregular': 'Minder vaak of onregelmatig',
+  'Not sure': 'Weet ik nog niet',
+  'Desired timing': 'Gewenste planning',
+  'As soon as practical': 'Zo snel als praktisch mogelijk',
+  'Within one month': 'Binnen één maand',
+  'Within three months': 'Binnen drie maanden',
+  'Later this year': 'Later dit jaar',
+  'Exploring for now': 'Ik ben me nog aan het oriënteren',
+  'Does this workflow involve sensitive or regulated information?':
+    'Bevat dit proces gevoelige of gereguleerde informatie?',
+  No: 'Nee',
+  Yes: 'Ja',
+  Unsure: 'Weet ik niet zeker',
+  'Answer at a high level. Do not identify people or include records, credentials, or protected data here.':
+    'Antwoord in grote lijnen. Noem hier geen personen en voeg geen dossiers, inlogmiddelen of beschermde gegevens toe.',
+  'Sending an inquiry does not establish a client relationship. Work begins only after scope and terms are agreed in writing.':
+    'Een aanvraag schept geen klantrelatie. Het werk begint pas nadat inhoud en voorwaarden schriftelijk zijn afgesproken.',
+  Website: 'Website',
+  'I have read the': 'Ik heb kennisgenomen van de',
+  'privacy and data-handling note': 'privacyverklaring en informatie over gegevensverwerking',
+  'Send inquiry': 'Aanvraag versturen',
+  'This form needs JavaScript. You can email':
+    'Dit formulier heeft JavaScript nodig. Je kunt in plaats daarvan mailen naar',
+  'instead.': '.',
+  'Privacy | Hekswerk': 'Privacy | Hekswerk',
+  'Plain-language privacy and data-handling information for the Hekswerk website and contact form.':
+    'Duidelijke informatie over privacy en gegevensverwerking op de website en het contactformulier van Hekswerk.',
+  'What this site sends, and where.': 'Wat deze site verstuurt en waarheen.',
+  'This notice covers the public Hekswerk site and the first inquiry. Any later client work gets its own scope, responsibilities, and data-handling terms.':
+    'Deze verklaring geldt voor de openbare Hekswerk-site en de eerste aanvraag. Later klantwerk krijgt eigen afspraken over inhoud, verantwoordelijkheden en gegevensverwerking.',
+  'Implementation and provider documentation last checked August 18, 2026.':
+    'Uitvoering en documentatie van aanbieders voor het laatst gecontroleerd op 18 augustus 2026.',
+  'Who is responsible': 'Wie is verantwoordelijk?',
+  'Levi Banks operates Hekswerk as a one-person practice. For this website and its inquiry path, I decide why and how personal information is handled and am the data controller where that term applies. You can reach me at':
+    'Levi Banks voert Hekswerk als eenpersoonspraktijk. Voor deze website en aanvragen bepaal ik waarom en hoe persoonsgegevens worden verwerkt en ben ik, waar die term van toepassing is, de verwerkingsverantwoordelijke. Je kunt me bereiken via',
+  'When you browse the site': 'Als je de site bezoekt',
+  'Cloudflare Workers Static Assets serves the site at': 'Cloudflare Workers Static Assets levert de site op',
+  '. Cloudflare processes the network request, including the requested address, IP address, and ordinary connection information needed to return the page and protect the service. The same build may also be available at a':
+    '. Cloudflare verwerkt het netwerkverzoek, waaronder het opgevraagde adres, IP-adres en de gebruikelijke verbindingsgegevens die nodig zijn om de pagina te leveren en de dienst te beschermen. Dezelfde build kan ook beschikbaar zijn op een',
+  'review address, which is marked not to be indexed.':
+    'voorbeeldadres dat niet door zoekmachines geïndexeerd hoort te worden.',
+  "I use Cloudflare's aggregate traffic dashboard to understand requests, page views, visits, and broad country-level traffic. Cloudflare derives some of these measures from network information such as IP addresses. I do not receive raw request logs. Worker invocation logs are disabled.":
+    'Ik gebruik het dashboard met geaggregeerde verkeersgegevens van Cloudflare om verzoeken, paginaweergaven, bezoeken en globaal verkeer per land te begrijpen. Cloudflare leidt een deel daarvan af uit netwerkgegevens zoals IP-adressen. Ik ontvang geen ruwe verzoeklogs. Uitvoeringslogs van Workers staan uit.',
+  'The site also sends five bounded conversion events to its own':
+    'De site verstuurt ook vijf afgebakende conversiegebeurtenissen naar het eigen',
+  "path: views of the work and selected-work pages, contact-link clicks, automation-intake reaches, and successful automation submissions. The site Worker stores the event time and name, a fixed page and topic, and a source bucket in Cloudflare Workers Analytics Engine for three months. A source is direct, internal, a short outreach label, or an external referrer's hostname. It never includes a referrer path or full address.":
+    'adres: weergaven van de aanbodpagina en uitgelicht werk, klikken op contactlinks, het bereiken van de automatiseringsaanvraag en geslaagde automatiseringsaanvragen. De site-Worker bewaart tijd en naam van de gebeurtenis, een vaste pagina en onderwerp en een broncategorie gedurende drie maanden in Cloudflare Workers Analytics Engine. Een bron is direct, intern, een kort outreachlabel of de hostnaam van een verwijzende website. Die bevat nooit het pad of volledige adres van een verwijzende pagina.',
+  'Cloudflare currently adds Network Error Logging instructions to its responses. If a supporting browser encounters a network failure, it may send Cloudflare a diagnostic report describing the failed address, referrer, request method, timing, protocol, status, error type, and network connection. Cloudflare says it uses the connection IP to derive the network, country, and metro area, keeps the IP only in volatile memory while processing the report, purges personal data afterward, and does not share the reports with third parties.':
+    'Cloudflare voegt momenteel instructies voor Network Error Logging toe aan zijn antwoorden. Als een ondersteunende browser een netwerkfout ervaart, kan die Cloudflare een diagnostisch rapport sturen met het mislukte adres, de verwijzer, verzoekmethode, timing, protocol, status, foutsoort en netwerkverbinding. Cloudflare zegt het verbindings-IP te gebruiken om het netwerk, land en stedelijk gebied af te leiden, dat IP tijdens verwerking alleen in vluchtig geheugen te bewaren, persoonsgegevens daarna te verwijderen en de rapporten niet met derden te delen.',
+  'This site sets no cookies and writes nothing to local storage or session storage. It has no visitor or session identifier and loads no third-party analytics script. Its styles, images, scripts, and two typefaces are served with the page. The typefaces are bundled locally, so a page view does not contact Google Fonts.':
+    'Deze site plaatst geen cookies en schrijft niets naar lokale opslag of sessieopslag. De site heeft geen bezoekers- of sessie-ID en laadt geen analysescript van derden. Stijlen, afbeeldingen, scripts en twee lettertypen worden met de pagina geleverd. De lettertypen zijn lokaal gebundeld; een paginabezoek maakt dus geen contact met Google Fonts.',
+  'External project links do not send the Hekswerk page as a referrer. If you choose one, the destination, usually GitHub, still receives the ordinary connection information needed to serve its page.':
+    "Externe projectlinks sturen de Hekswerk-pagina niet mee als verwijzer. Als je zo'n link kiest, ontvangt de bestemming, meestal GitHub, nog wel de gewone verbindingsgegevens die nodig zijn om de pagina te leveren.",
+  'Cloudflare zone analytics': 'Cloudflare-zoneanalyses',
+  "Cloudflare's explanation of visits and unique visitors": 'Cloudflare over bezoeken en unieke bezoekers',
+  'Cloudflare Network Error Logging and privacy details': 'Cloudflare over Network Error Logging en privacy',
+  'Workers Analytics Engine retention': 'Bewaartermijn van Workers Analytics Engine',
+  'What the contact form collects': 'Wat het contactformulier verzamelt',
+  'Every inquiry asks for a name, email address, and topic. Automation inquiries ask for a high-level description of one repeating process and whether it may involve sensitive or regulated information. Organization, systems involved, current failure points, frequency, and desired timing are optional. Research and general inquiries ask for a message. Relocation asks for one high-level note rather than separate household, address, or document details.':
+    'Elke aanvraag vraagt om naam, e-mailadres en onderwerp. Automatiseringsaanvragen vragen een algemene beschrijving van één terugkerend proces en of er mogelijk gevoelige of gereguleerde informatie bij betrokken is. Organisatie, systemen, huidige knelpunten, frequentie en gewenste planning zijn niet verplicht. Onderzoeks- en algemene vragen vragen om een bericht. Bij een verhuizing wordt één algemeen bericht gevraagd, geen aparte gegevens over huishouden, adres of documenten.',
+  'The form also includes a hidden': 'Het formulier bevat ook een verborgen',
+  'field as a spam trap. If it is filled, the Worker returns success without sending an email. Do not put passwords, access tokens, production data, medical records, legal files, financial identifiers, identity documents, or other secrets in any field.':
+    'veld als spamval. Als dat is ingevuld, meldt de Worker succes zonder een e-mail te versturen. Zet in geen enkel veld wachtwoorden, toegangstokens, productiegegevens, medische dossiers, juridische stukken, financiële identificatiegegevens, identiteitsdocumenten of andere geheimen.',
+  'The required privacy checkbox records that you saw this notice. It is not consent to marketing and is not the legal basis for handling the inquiry.':
+    'Het verplichte privacyvakje legt vast dat je deze verklaring hebt gezien. Het is geen toestemming voor marketing en vormt niet de rechtsgrond voor het verwerken van de aanvraag.',
+  'Analytics and inquiry contents are separate. The metrics endpoint never receives a name, email address, organization, message, workflow description, form answer, or sensitive-information selection. A successful automation submission with an empty spam trap records only the fixed success event after the intake endpoint accepts the form.':
+    'Analysegegevens en de inhoud van aanvragen blijven gescheiden. Het meetpunt ontvangt nooit naam, e-mailadres, organisatie, bericht, procesbeschrijving, formulierantwoord of keuze over gevoelige informatie. Een geslaagde automatiseringsaanvraag met een lege spamval legt alleen de vaste succesgebeurtenis vast nadat het aanvraagpunt het formulier accepteert.',
+  'Where an inquiry goes and what is retained': 'Waar een aanvraag terechtkomt en wat wordt bewaard',
+  'The browser sends the form over HTTPS to a Hekswerk Cloudflare Worker. The Worker validates and limits the payload, but its origin check is a browser boundary rather than proof of identity. It has no database, storage bucket, customer list, or analytics binding. The code does not write form contents to logs, and automatic invocation logs are disabled. It emits only content-free error messages when email delivery is unavailable or rejected.':
+    'De browser verstuurt het formulier via HTTPS naar een Hekswerk-Worker bij Cloudflare. De Worker controleert en begrenst de inhoud, maar de controle op de herkomst is een browsergrens en geen identiteitsbewijs. Hij heeft geen database, opslagbucket, klantenlijst of analysebinding. De code schrijft de formulierinhoud niet naar logs; automatische uitvoeringslogs staan uit. Als e-mailbezorging niet beschikbaar is of wordt geweigerd, geeft hij alleen foutmeldingen zonder inhoud van de aanvraag.',
+  "Cloudflare still processes the network request. For a valid submission, the Worker sends only the accepted form fields to Resend as a plain-text email. Resend's dashboard exposes the sent message and API request log, and its current documentation says it retains email data for 30 days. Its public documentation does not state a separate retention period for the request log. The destination is my Hekswerk mailbox hosted by Proton Mail. Proton says messages arriving from an external service are stored with zero-access encryption after delivery. The form's Resend-to-Proton delivery is not end-to-end encrypted. The message remains subject to my mailbox settings and Proton's service, recovery, and legal obligations. There is no additional Hekswerk-owned contact database.":
+    'Cloudflare verwerkt wel het netwerkverzoek. Bij een geldige aanvraag stuurt de Worker alleen de geaccepteerde formuliervelden als platte-tekstmail naar Resend. Het Resend-dashboard toont het verstuurde bericht en het API-verzoeklog. Volgens de huidige documentatie worden e-mailgegevens 30 dagen bewaard. De openbare documentatie noemt geen aparte bewaartermijn voor het verzoeklog. De bestemming is mijn Hekswerk-mailbox bij Proton Mail. Proton zegt dat berichten van een externe dienst na bezorging met zero-access-encryptie worden opgeslagen. De route van Resend naar Proton voor dit formulier is niet van eind tot eind versleuteld. Het bericht valt onder mijn mailboxinstellingen en de dienstverlening, herstelmogelijkheden en wettelijke verplichtingen van Proton. Er is geen extra contactdatabase van Hekswerk.',
+  "Resend's current email-retention statement": 'Huidige verklaring van Resend over e-mailbewaring',
+  'Proton Mail encryption boundaries': 'Grenzen van de versleuteling bij Proton Mail',
+  'Why I use an inquiry': 'Waarom ik een aanvraag gebruik',
+  'I use the message to understand the question, assess whether the work appears to fit, reply, and keep the resulting conversation in my business mailbox. Submitting does not create an account, schedule a meeting, or add anyone to a newsletter or marketing list.':
+    'Ik gebruik je bericht om de vraag te begrijpen, te beoordelen of het werk lijkt te passen, te antwoorden en het daaruit voortkomende gesprek in mijn zakelijke mailbox te bewaren. Een aanvraag maakt geen account aan, plant geen afspraak en voegt niemand toe aan een nieuwsbrief of marketinglijst.',
+  'Where European data-protection law applies, I rely on steps requested before a possible contract for a service inquiry. I rely on legitimate interests to answer genuine research or general inquiries, secure the form, diagnose site availability, maintain necessary business correspondence, and understand aggregate site traffic. Those interests are limited to operating and protecting this small practice, and I do not use an inquiry for unrelated advertising.':
+    'Waar het Europese gegevensbeschermingsrecht geldt, baseer ik een dienstaanvraag op de door jou gevraagde stappen voorafgaand aan een mogelijke overeenkomst. Voor het beantwoorden van echte onderzoeks- of algemene vragen, beveiligen van het formulier, onderzoeken van beschikbaarheidsproblemen, bewaren van noodzakelijke zakelijke correspondentie en begrijpen van geaggregeerd siteverkeer baseer ik me op gerechtvaardigde belangen. Die zijn beperkt tot het voeren en beschermen van deze kleine praktijk. Ik gebruik een aanvraag niet voor ongerelateerde reclame.',
+  'International processing': 'Internationale verwerking',
+  'Cloudflare and Resend provide services internationally and may process information outside the European Economic Area, including in the United States. Proton AG is based in Switzerland and says Proton Mail data is stored on servers in Switzerland, Germany, or Norway. Their published data-protection terms describe the safeguards used for international transfers. Exact routing and storage can change with provider configuration, so the linked provider terms are the current source.':
+    'Cloudflare en Resend leveren internationaal diensten en kunnen gegevens buiten de Europese Economische Ruimte verwerken, ook in de Verenigde Staten. Proton AG is gevestigd in Zwitserland en zegt dat Proton Mail-gegevens op servers in Zwitserland, Duitsland of Noorwegen worden opgeslagen. Hun gepubliceerde gegevensbeschermingsvoorwaarden beschrijven de waarborgen voor internationale doorgifte. De precieze verwerking en opslag kunnen veranderen met de inrichting van de aanbieder; de gelinkte voorwaarden zijn daarom de actuele bron.',
+  'Cloudflare Data Processing Addendum': 'Gegevensverwerkingsaddendum van Cloudflare',
+  'Resend Data Processing Addendum': 'Gegevensverwerkingsaddendum van Resend',
+  'Proton Mail Privacy Policy': 'Privacyverklaring van Proton Mail',
+  'Proton Data Processing Agreement': 'Verwerkersovereenkomst van Proton',
+  'How long I keep an inquiry': 'Hoe lang ik een aanvraag bewaar',
+  'I keep inquiry correspondence while it is needed to reply, assess fit, continue a conversation you requested, meet an agreed or legal record-keeping duty, or handle a possible claim. At least once each calendar year, I review inquiries that did not lead to work and delete active-mailbox copies that are no longer needed. If an inquiry leads to client work, the later agreement and applicable financial or legal duties determine the relevant records and retention.':
+    'Ik bewaar aanvraagcorrespondentie zolang die nodig is om te antwoorden, geschiktheid te beoordelen, een door jou gevraagd gesprek voort te zetten, een afgesproken of wettelijke bewaarplicht na te komen of een mogelijke claim af te handelen. Minstens eenmaal per kalenderjaar beoordeel ik aanvragen die niet tot werk hebben geleid en verwijder ik niet meer benodigde kopieën uit de actieve mailbox. Als een aanvraag tot klantwerk leidt, bepalen de latere overeenkomst en toepasselijke financiële of wettelijke plichten welke stukken en bewaartermijnen relevant zijn.',
+  'Your data-protection rights': 'Je privacyrechten',
+  'Depending on the law that applies, you may ask for access, correction, deletion, restriction, or a portable copy of your personal information, or object to its use. Email':
+    'Afhankelijk van de toepasselijke wet kun je vragen om inzage, correctie, verwijdering, beperking of een overdraagbare kopie van je persoonsgegevens, of bezwaar maken tegen het gebruik ervan. Mail naar',
+  ', ideally from the address used in the inquiry, and include the approximate date. I will use the least additional information reasonably needed to verify the request. Some records may need to be kept for legal duties or claims, and provider-controlled backups or logs may not be directly erasable.':
+    ', bij voorkeur vanaf het e-mailadres waarmee je de aanvraag deed, en noem de datum bij benadering. Ik gebruik zo min mogelijk aanvullende gegevens als redelijkerwijs nodig is om de aanvraag te verifiëren. Sommige stukken moeten mogelijk voor wettelijke plichten of claims bewaard blijven. Back-ups en logs die aanbieders beheren zijn mogelijk niet rechtstreeks te wissen.',
+  "If European data-protection law applies, you may also complain to the authority where you live or work. Hekswerk's intended post-move supervisory authority is the":
+    'Als het Europese gegevensbeschermingsrecht geldt, kun je ook klagen bij de toezichthouder waar je woont of werkt. De beoogde toezichthouder van Hekswerk na de verhuizing is de',
+  'Dutch Data Protection Authority': 'Autoriteit Persoonsgegevens',
+  'No automated decision about your inquiry': 'Geen geautomatiseerde beslissing over je aanvraag',
+  'This site has no chatbot, advertising profile, or automated acceptance or rejection of inquiries. The form performs ordinary field validation and a spam-trap check. I review delivered inquiries myself.':
+    'Deze site heeft geen chatbot, reclameprofiel of automatische acceptatie of afwijzing van aanvragen. Het formulier controleert gewone velden en een spamval. Ik beoordeel bezorgde aanvragen zelf.',
+  'An inquiry is not a client relationship': 'Een aanvraag schept geen klantrelatie',
+  'Sending a form or receiving a reply does not by itself establish a client relationship or agreement to perform work. Do not treat the initial message as a confidential client channel. A working relationship begins only after scope, responsibilities, data handling, and terms are agreed in writing.':
+    'Een formulier versturen of een antwoord ontvangen schept op zichzelf geen klantrelatie of afspraak om werk te verrichten. Behandel het eerste bericht niet als een vertrouwelijk klantkanaal. Een werkrelatie begint pas nadat inhoud, verantwoordelijkheden, gegevensverwerking en voorwaarden schriftelijk zijn afgesproken.',
+  'Keep the first message low-risk': 'Houd het eerste bericht beperkt',
+  'The safest initial note names the process and problem without including real records or credentials. If later work needs sensitive material, the appropriate access and handling method should be agreed first.':
+    'Een veilig eerste bericht benoemt het proces en het probleem zonder echte dossiers of inlogmiddelen. Als later werk gevoelig materiaal vereist, spreken we eerst een passende toegang en verwerking af.',
+  'Questions or alternatives': 'Vragen of alternatieven',
+  'If you have a question about this note or prefer not to use the form, email':
+    'Heb je een vraag over deze verklaring of gebruik je liever geen formulier, mail dan naar',
+  '. Direct email goes to the same Proton Mail mailbox without using the Hekswerk contact Worker or Resend. Mail sent from another Proton Mail account is automatically end-to-end encrypted. Ordinary email from another provider is not end-to-end encrypted unless compatible PGP is used, so keep the first message low-risk.':
+    '. Directe e-mail komt in dezelfde Proton Mail-mailbox terecht, zonder de Hekswerk-contact-Worker of Resend. Mail vanuit een ander Proton Mail-account is automatisch van eind tot eind versleuteld. Gewone mail van een andere aanbieder is dat niet, tenzij geschikte PGP-versleuteling wordt gebruikt. Houd het eerste bericht daarom beperkt.',
+  'Page not found | Hekswerk': 'Pagina niet gevonden | Hekswerk',
+  'The requested Hekswerk page could not be found.': 'De opgevraagde Hekswerk-pagina is niet gevonden.',
+  '404 · Page not found': '404 · Pagina niet gevonden',
+  'There is nothing at this address.': 'Op dit adres staat geen pagina.',
+  'The page may have moved, or the address may be incomplete. The main site and current work remain available below.':
+    'De pagina is misschien verplaatst of het adres is onvolledig. De hoofdsite en het huidige werk vind je hieronder.',
+  'Return to Hekswerk': 'Terug naar Hekswerk',
+  'View contract work': 'Bekijk werk in opdracht',
+  'Looking for a retired page?': 'Zoek je een verwijderde pagina?',
+  'Older exhibits and the former WorldWeaver manual are no longer hosted as Hekswerk site sections. The current public projects are linked from Engineering & Research.':
+    'Oudere voorbeelden en de voormalige WorldWeaver-handleiding staan niet meer als onderdelen op de Hekswerk-site. De huidige openbare projecten zijn gelinkt onder Ontwikkeling en onderzoek.',
+  'Relocation planning and coordination | Hekswerk': 'Verhuisplanning en coördinatie | Hekswerk',
+  'Planning a move abroad? Get help connecting the decisions, research and next steps. Explore Hekswerk’s free four-week relocation planning and coordination pilot.':
+    'Plannen om naar het buitenland te verhuizen? Krijg hulp om beslissingen, onderzoek en vervolgstappen te verbinden. Bekijk de gratis vierweekse pilot voor verhuisplanning en coördinatie van Hekswerk.',
+  'Skip to content': 'Direct naar de inhoud',
+  'Hekswerk relocation home': 'Hekswerk verhuisbegeleiding: startpagina',
+  'Relocation planning & coordination': 'Verhuisplanning en coördinatie',
+  'On this page': 'Op deze pagina',
+  'The work': 'Het werk',
+  'The free pilot': 'De gratis pilot',
+  'Meet Levi': 'Maak kennis met Levi',
+  'For your move abroad': 'Voor je verhuizing naar het buitenland',
+  'Bring the pieces of your move together.': 'Breng de onderdelen van je verhuizing bij elkaar.',
+  'Work, housing, paperwork, travel. Each decision seems to depend on another. Through focused conversations and agreed follow-through, I help you work out what needs to happen first, take point on agreed parts of the coordination, and keep the plan current as things change.':
+    'Werk, wonen, papierwerk, reizen. Elke beslissing lijkt van een andere af te hangen. In gerichte gesprekken en met afgesproken opvolging help ik je bepalen wat eerst moet gebeuren, neem ik afgesproken delen van de coördinatie op me en houden we het plan bij als er iets verandert.',
+  'Explore the free pilot': 'Bekijk de gratis pilot',
+  'See how I can help': 'Zo kan ik helpen',
+  'For people, couples and families moving internationally. Across destinations.':
+    'Voor mensen, stellen en gezinnen die internationaal verhuizen. Naar verschillende bestemmingen.',
+  'A little more order': 'Wat meer overzicht',
+  'What happens next?': 'Wat is de volgende stap?',
+  'Ready now': 'Kan nu',
+  'Agree on a working arrival window.': 'Spreek een voorlopige aankomstperiode af.',
+  'Waiting on a reply': 'Wachten op antwoord',
+  'Temporary stay options. Follow up Thursday.': 'Opties voor tijdelijk verblijf. Donderdag opvolgen.',
+  'If the dates change': 'Als de datums veranderen',
+  'Recheck travel and accommodation together.': 'Controleer reizen en verblijf opnieuw in samenhang.',
+  'Fictional example. Your plan follows your move.': 'Verzonnen voorbeeld. Jouw plan volgt jouw verhuizing.',
+  'Conversation that moves the work forward.': 'Gesprekken die het werk verder brengen.',
+  'You bring what’s happening: a decision you’re circling, a reply that raises more questions, or several moving parts that won’t line up. We talk it through, identify what matters, and work toward the next useful action. The written plan keeps the thread between our agreed conversations.':
+    'Je vertelt wat er speelt: een beslissing waar je omheen draait, een antwoord dat nieuwe vragen oproept of verschillende onderdelen die niet op elkaar aansluiten. We bespreken het, bepalen wat telt en werken naar de volgende nuttige stap. Het schriftelijke plan bewaart de samenhang tussen onze afgesproken gesprekken.',
+  'Find the real question': 'De echte vraag vinden',
+  'I ask focused questions, check what’s already known, and narrow in on the decision, missing answer or dependency holding things up. We keep the practical objective in view as we work through the details.':
+    'Ik stel gerichte vragen, controleer wat al bekend is en zoek naar de beslissing, het ontbrekende antwoord of de afhankelijkheid die voortgang tegenhoudt. Bij het uitwerken van details houden we het praktische doel in beeld.',
+  'Take the next useful action': 'De volgende nuttige stap zetten',
+  'I investigate agreed questions, prepare clear messages and help identify suitable professionals. With your approval, I can make in-scope introductions or send agreed questions. We leave each check-in clear on who does what next.':
+    'Ik onderzoek afgesproken vragen, bereid heldere berichten voor en help passende professionals te vinden. Met jouw toestemming kan ik binnen de opdracht contact leggen of afgesproken vragen versturen. Na elk contact is duidelijk wie de volgende stap neemt.',
+  'Pick up the thread': 'De draad weer oppakken',
+  'When a reply arrives or circumstances change, we work through what it means and update the next steps. The current plan carries the context into our next agreed conversation, including what’s waiting and when to follow up.':
+    'Als een antwoord binnenkomt of omstandigheden veranderen, bespreken we wat dat betekent en werken we de volgende stappen bij. Het actuele plan neemt de context mee naar ons volgende afgesproken gesprek, inclusief waarop we wachten en wanneer we opvolgen.',
+  'Help shape the practice': 'Help de praktijk vormgeven',
+  'A free four-week pilot.': 'Een gratis pilot van vier weken.',
+  'I’m looking for one household with an active international move to try this work together. Over 28 calendar days, we’ll work the agreed priorities forward and keep a sourced plan current as answers arrive and circumstances change. At the end, we’ll review the work and your written handoff together.':
+    'Ik zoek één huishouden met een lopende internationale verhuizing om dit samen uit te proberen. Gedurende 28 kalenderdagen werken we aan de afgesproken prioriteiten en houden we een plan met bronnen bij als er antwoorden komen of omstandigheden veranderen. Aan het einde bespreken we het werk en de schriftelijke overdracht samen.',
+  Fee: 'Prijs',
+  Duration: 'Duur',
+  '28 days': '28 dagen',
+  Focus: 'Focus',
+  'One household’s move': 'De verhuizing van één huishouden',
+  'Ask about the pilot': 'Vraag naar de pilot',
+  'The pilot ends after four weeks. Any continuation needs a separate scope and price. No purchase or testimonial is required.':
+    'De pilot eindigt na vier weken. Voor voortzetting zijn een aparte opdrachtomschrijving en prijs nodig. Een aankoop of aanbeveling is niet verplicht.',
+  'What we’ll work toward': 'Waar we naartoe werken',
+  'Progress on agreed priorities through research, questions and approved follow-through.':
+    'Voortgang op afgesproken prioriteiten door onderzoek, vragen en goedgekeurde opvolging.',
+  'A milestone map and a useful near-term action plan that develops with the work.':
+    'Een overzicht van mijlpalen en een bruikbaar actieplan voor de nabije termijn dat met het werk meegroeit.',
+  'Sources, open questions and clear next steps for the agreed priorities.':
+    'Bronnen, open vragen en duidelijke volgende stappen voor de afgesproken prioriteiten.',
+  'A current written handoff, reviewed together at the end of the pilot.':
+    'Een actuele schriftelijke overdracht, samen besproken aan het einde van de pilot.',
+  'How we’ll agree the pace and priorities': 'Zo spreken we tempo en prioriteiten af',
+  'We agree on priorities, who will carry each part, the starting materials, and a useful rhythm of conversations and follow-through. Together we set contact and response expectations and a point to review how the work is going.':
+    'We spreken prioriteiten af, wie elk onderdeel draagt, welke informatie we gebruiken en welk ritme van gesprekken en opvolging helpt. Samen bepalen we contact- en reactieverwachtingen en een moment om te bekijken hoe het gaat.',
+  'You’ll share the agreed materials, participate in conversations, review the work, make decisions and complete your own external actions. We choose the expected participation together. I record actual effort so we can learn what this kind of help takes.':
+    'Je deelt de afgesproken informatie, neemt deel aan gesprekken, beoordeelt het werk, maakt beslissingen en verricht zelf je externe handelingen. We kiezen samen welke deelname nodig is. Ik houd de werkelijke inspanning bij om te leren wat deze hulp vraagt.',
+  'As answers arrive or the situation changes, we revisit priorities and update the plan. If the amount or nature of the work changes, we talk through an adjustment. Before casework, we agree the scope and information handling and all intended parties sign the agreement.':
+    'Als antwoorden binnenkomen of de situatie verandert, bespreken we prioriteiten opnieuw en passen we het plan aan. Als de hoeveelheid of aard van het werk verandert, bespreken we een aanpassing. Vóór het werken aan de casus spreken we inhoud en gegevensverwerking af en ondertekenen alle betrokken partijen de overeenkomst.',
+  'I use AI assistance to organize the work and maintain continuity. I remain responsible for the research, judgment and delivery. We agree on what information may be used before any casework begins.':
+    'Ik gebruik AI-ondersteuning om het werk te organiseren en de continuïteit te bewaren. Ik blijf verantwoordelijk voor onderzoek, afwegingen en uitvoering. We spreken vóór de start af welke informatie mag worden gebruikt.',
+  'A useful place to start': 'Een bruikbaar vertrekpunt',
+  'You have a move to work on. Some pieces are still unsettled.':
+    'Er is een verhuizing om aan te werken. Sommige onderdelen staan nog open.',
+  'You might be comparing options, untangling deadlines or trying to keep several people’s next steps aligned. Questions about work, timing or destination can still be open. We’ll check that there’s a useful, agreed focus to tackle during the pilot.':
+    'Misschien vergelijk je opties, ontwarren we deadlines of probeer je de vervolgstappen van meerdere mensen af te stemmen. Vragen over werk, timing of bestemming mogen nog openstaan. We bekijken of er een nuttige, afgesproken focus is voor de pilot.',
+  'It helps to have one main household contact, time to review the plan, and a willingness to share candid feedback about what helps and what takes more effort than it should.':
+    'Het helpt om één hoofdcontactpersoon binnen het huishouden te hebben, tijd om het plan te bekijken en bereidheid om eerlijk terug te geven wat helpt en wat meer moeite kost dan nodig is.',
+  'This is planning, research and agreed coordination. Hekswerk is not a housing agent, an immigration lawyer, a tax adviser, or a moving company. You make the decisions and commitments for your move.':
+    'Dit is planning, onderzoek en afgesproken coördinatie. Hekswerk is geen makelaar, immigratieadvocaat, belastingadviseur of verhuisbedrijf. De beslissingen en verplichtingen voor je verhuizing blijven van jou.',
+  'The person you’ll work with': 'Met wie je werkt',
+  'Hi, I’m Levi.': 'Hoi, ik ben Levi.',
+  'From Portland, Oregon, to the Netherlands.': 'Van Portland, Oregon, naar Nederland.',
+  'I recently made that move myself. The connected decisions, changing dates and work of keeping track helped shape this service. Hekswerk is my one-person practice; you’ll work directly with me.':
+    'Die verhuizing heb ik onlangs zelf gemaakt. De samenhangende beslissingen, veranderende datums en het bewaren van overzicht hielpen deze dienst vormgeven. Hekswerk is mijn eenpersoonspraktijk; je werkt rechtstreeks met mij.',
+  'The planning method carries across destinations. For your move, I check current sources, keep unanswered questions visible, and identify where a professional or authority needs to give the answer.':
+    'De planningsmethode is bruikbaar voor verschillende bestemmingen. Voor jouw verhuizing controleer ik actuele bronnen, houd ik onbeantwoorde vragen zichtbaar en bepaal ik waar een professional of instantie het antwoord moet geven.',
+  'Working boundaries': 'Werkafspraken en grenzen',
+  'How will you use my information and AI?': 'Hoe gebruik je mijn informatie en AI?',
+  'Before casework, we agree on the information needed and the limits on its use, including AI assistance. I minimize case details, but removing names does not make a household’s combined story anonymous. The full service uses case AI; if your limits do not fit, we can discuss a narrower workable scope or decide not to proceed.':
+    'Voor de start spreken we af welke informatie nodig is en welke grenzen gelden, ook voor AI-ondersteuning. Ik beperk casusdetails, maar namen weghalen maakt het gecombineerde verhaal van een huishouden niet anoniem. De volledige dienst gebruikt AI voor de casus. Als jouw grenzen daar niet bij passen, kunnen we een kleinere werkbare opdracht bespreken of besluiten niet door te gaan.',
+  'I will not use your name, materials or story publicly as part of the pilot. Any future testimonial or case study would need a separate, optional written agreement.':
+    'Ik gebruik je naam, materiaal of verhaal niet openbaar als onderdeel van de pilot. Voor een eventuele latere aanbeveling of casusbeschrijving is een aparte, vrijwillige schriftelijke afspraak nodig.',
+  'Where does the coordination stop?': 'Waar stopt de coördinatie?',
+  'Hekswerk does not make legal, immigration, tax, medical, or financial determinations. Hekswerk does not submit forms on your behalf, log into your accounts, hold your funds, or make payments for you. Hekswerk does not act or decide as you.':
+    'Hekswerk doet geen juridische, immigratierechtelijke, fiscale, medische of financiële beoordelingen. Hekswerk dient geen formulieren namens je in, logt niet in op je accounts, beheert je geld niet en doet geen betalingen voor je. Hekswerk handelt of beslist niet als jij.',
+  'We agree on priorities, contact arrangements and availability, and discuss adjustments as the work develops. The pilot does not include emergency or on-call support. Hekswerk cannot guarantee approval, timing, cost, or any third party’s decision.':
+    'We spreken prioriteiten, contact en beschikbaarheid af en bespreken aanpassingen als het werk zich ontwikkelt. De pilot omvat geen spoedhulp of bereikbaarheidsdienst. Hekswerk kan geen goedkeuring, planning, kosten of beslissingen van derden garanderen.',
+  'Start with a conversation': 'Begin met een gesprek',
+  'Tell me where the move stands.': 'Vertel waar je verhuizing staat.',
+  'A few sentences are enough: where you’re moving from and to, your rough timing, and what you’d like help carrying. I’ll read your message and we’ll talk through fit, scope and next steps.':
+    'Een paar zinnen zijn genoeg: vanwaar en waarheen je verhuist, je globale planning en waarbij je hulp wilt. Ik lees je bericht en we bespreken geschiktheid, inhoud en vervolgstappen.',
+  'Please save sensitive details and documents for later.': 'Bewaar gevoelige details en documenten voor later.',
+  'Email Levi': 'Mail Levi',
+  'Your own email app opens. If it doesn’t, use the address above.':
+    'Je eigen e-mailapp wordt geopend. Werkt dat niet, gebruik dan het adres hierboven.',
+  'More from Hekswerk': 'Meer van Hekswerk',
+  'Website privacy': 'Privacy op de website',
+  'About the move': 'Over de verhuizing',
+  'Keep this high-level. A city or country and approximate timing are enough if they matter. Do not include an address, identity number, immigration file, medical detail, legal document, or financial record.':
+    'Houd het algemeen. Een stad of land en globale planning zijn genoeg als ze relevant zijn. Voeg geen adres, identiteitsnummer, immigratiedossier, medische details, juridische stukken of financiële gegevens toe.',
+  'What would you like help with?': 'Waar wil je hulp bij?',
+  'What would you like to explore or discuss?': 'Wat wil je onderzoeken of bespreken?',
+  'What would you like to ask or tell me?': 'Wat wil je vragen of vertellen?',
+  'Sending your inquiry...': 'Je aanvraag wordt verstuurd...',
+  'Sending...': 'Bezig met versturen...',
+  'Thank you. Your inquiry has been sent.': 'Bedankt. Je aanvraag is verstuurd.',
+};

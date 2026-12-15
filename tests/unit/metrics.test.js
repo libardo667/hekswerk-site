@@ -38,6 +38,9 @@ describe('cookieless metric dimensions', () => {
 
   it('maps unknown paths to a non-identifying bucket', () => {
     expect(normalizePage('/work/')).toBe('/work');
+    expect(normalizePage('/nl/work/')).toBe('/work');
+    expect(normalizePage('/nl/contact')).toBe('/contact');
+    expect(normalizePage('/nl/private-looking-value')).toBe('other');
     expect(normalizePage('/private-looking-value')).toBe('other');
   });
 

@@ -33,12 +33,19 @@ separately from the website-hosting migration.
 
 The Worker has a narrow script and a Workers Analytics Engine binding for the fixed conversion-event schema. It has no
 secret, database, key-value store, object bucket, session state, or general server-side application state. Cloudflare
-serves the built HTML, CSS, JavaScript, images, and locally bundled fonts directly from Static Assets. Only
-`/_metrics` runs the Worker script first.
+serves the built HTML, CSS, JavaScript, images, and locally bundled fonts directly from Static Assets. The Worker runs first for `/_metrics` and `/nl/*`; Dutch routes pass through to Static Assets, with a localized HTTP 404 fallback for unknown paths.
 
 ## Local tech-help page
 
 `https://www.hekswerk.com/tech-help` is an Astro page served by the existing main-site Worker. The service terms and copy live in `site/pages/tech-help.astro`; the homepage, navigation and footer link to it. Its inquiry buttons open the existing `levi@hekswerk.com` mailbox through a mail link. It introduces no form endpoint or provider. The full site check covers the route, mobile layout, accessibility, pricing boundaries and email destination, including reading and inquiries without JavaScript. Deployment and live page checks are still required before describing a local build as published.
+
+## English and Dutch
+
+`npm run build` generates English pages at the existing URLs and Dutch pages under `/nl`, including the contact form, privacy page and custom error page. It also generates `https://move.hekswerk.com/nl`. Each page's EN/NL links lead to its counterpart; the main-site script retains the current query string and fragment. Internal navigation and links between the main and relocation sites retain the selected language. Selection is represented in the URL, with no cookie or browser storage.
+
+English source copy stays in the existing Astro and React files. `src/data/nl.js` holds reviewed Dutch translations. `scripts/build-languages.mjs` generates the static counterparts, localized metadata, hreflang links, compatibility redirects and sitemap entries. It fails the build if a visible source segment lacks a Dutch translation. Add or revise the corresponding translation whenever English copy changes. Proper names and technical code can remain unchanged explicitly.
+
+The contact island receives its language as a hydration prop. Its labels, conditional fields, validation, submission status and email fallback use that language; field names and backend enum values keep the existing intake contract. Reading and switching language work without JavaScript, and the contact page retains an email fallback.
 
 ## December 15, 2026 activation recovery
 

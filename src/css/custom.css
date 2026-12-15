@@ -179,6 +179,29 @@ textarea {
   gap: 0.15rem;
 }
 
+.language-switch {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.15rem;
+  margin-right: 0.5rem;
+  padding: 0.15rem;
+  border: 1px solid var(--heks-hairline);
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+.language-switch a {
+  padding: 0.3rem 0.5rem;
+  color: var(--heks-cream);
+  border-radius: 999px;
+}
+
+.language-switch a[aria-current='true'] {
+  background: var(--heks-gold);
+  color: #09090e;
+}
+
 .navbar__brand {
   margin-right: 0.75rem;
   color: var(--heks-cream);
@@ -1978,9 +2001,12 @@ main p a:not(.button):not(.text-link) {
   border-color: var(--heks-hairline);
 }
 
-@media (max-width: 996px) {
-  .navbar__desktop-links,
-  .navbar__items--right {
+@media (max-width: 1279px) {
+  .navbar__desktop-links {
+    display: none;
+  }
+
+  .navbar__items--right .navbar__cta {
     display: none;
   }
 
@@ -2056,7 +2082,9 @@ main p a:not(.button):not(.text-link) {
   body.menu-open {
     overflow: hidden;
   }
+}
 
+@media (max-width: 996px) {
   .proof-grid,
   .problem-grid,
   .project-example-grid,

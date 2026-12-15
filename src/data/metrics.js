@@ -24,7 +24,7 @@ const carriedSourcePattern =
 const outreachPattern = /^[a-z0-9][a-z0-9._-]{0,47}$/;
 
 export function normalizePage(pathname) {
-  const page = pathname !== '/' ? pathname.replace(/\/$/, '') : pathname;
+  const page = englishPath(pathname);
   return trackedPages.has(page) ? page : 'other';
 }
 
@@ -87,9 +87,10 @@ function contactTopic(url) {
 }
 
 function contactUrl(anchor) {
+  if (anchor.hasAttribute('data-language')) return null;
   try {
     const url = new URL(anchor.href, window.location.href);
-    return url.origin === window.location.origin && url.pathname.replace(/\/$/, '') === '/contact' ? url : null;
+    return url.origin === window.location.origin && englishPath(url.pathname) === '/contact' ? url : null;
   } catch {
     return null;
   }
@@ -116,3 +117,4 @@ export function installMetrics() {
   if (context.page === '/work') sendMetric('work_view');
   if (context.page === '/work/selected-work') sendMetric('selected_work_view');
 }
+import {englishPath} from './language';

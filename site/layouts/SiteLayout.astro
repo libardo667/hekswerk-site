@@ -98,6 +98,16 @@ const structuredData = {
             </div>
           </div>
           <div class="navbar__items navbar__items--right">
+            <div class="language-switch" aria-label="Language">
+              <a data-language="en" href={canonicalPath || '/'} aria-current="true" lang="en" aria-label="English">EN</a
+              >
+              <a
+                data-language="nl"
+                href={`/nl${canonicalPath && canonicalPath !== '/' ? canonicalPath : ''}`}
+                lang="nl"
+                aria-label="Nederlands">NL</a
+              >
+            </div>
             <a
               class:list={[
                 'navbar__item',
@@ -205,8 +215,19 @@ const structuredData = {
 
     <script>
       import {installMetrics} from '../../src/data/metrics';
+      import {localizedPath} from '../../src/data/language';
 
       installMetrics();
+      function updateLanguageLinks() {
+        for (const link of document.querySelectorAll('a[data-language]')) {
+          link.setAttribute(
+            'href',
+            `${localizedPath(window.location.pathname, link.getAttribute('data-language'))}${window.location.search}${window.location.hash}`,
+          );
+        }
+      }
+      updateLanguageLinks();
+      window.addEventListener('hashchange', updateLanguageLinks);
 
       const navbar = document.querySelector('.navbar');
       const toggle = document.querySelector('.navbar__toggle');

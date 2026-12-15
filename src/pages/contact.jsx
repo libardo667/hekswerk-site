@@ -3,9 +3,10 @@ import Layout from '../components/PageContent';
 import {BoundaryBox, Hero} from '../components/SitePrimitives';
 import {contactEmail} from '../data/site';
 
-export default function Contact() {
+export default function Contact({locale = 'en'}) {
   return (
     <Layout
+      locale={locale}
       title="Contact"
       description="Contact Hekswerk about an Operations Automation Sprint, research, or another inquiry."
     >

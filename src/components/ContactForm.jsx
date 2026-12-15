@@ -3,11 +3,14 @@ import {defaultTopic, payloadFromForm, topicFromSearch, topicOptions} from '../d
 import {sendMetric} from '../data/metrics';
 import {contactEmail} from '../data/site';
 import Link from './Link';
+import {localizedPath, translate} from '../data/language';
+import {translateTree, useLanguage} from './Language';
 
 const endpoint = 'https://hekswerk-intake.levi-020.workers.dev/';
 
 function AutomationFields() {
-  return (
+  const locale = useLanguage();
+  return translateTree(
     <fieldset className="conditional-fields">
       <legend>About the workflow</legend>
       <p className="field-note">
@@ -34,24 +37,24 @@ function AutomationFields() {
           Approximate frequency <span className="field-optional">Optional</span>
           <select name="approximate_frequency" defaultValue="">
             <option value="">Choose one</option>
-            <option>Several times a day</option>
-            <option>Daily</option>
-            <option>Several times a week</option>
-            <option>Weekly</option>
-            <option>Monthly</option>
-            <option>Less often or irregular</option>
-            <option>Not sure</option>
+            <option value="Several times a day">Several times a day</option>
+            <option value="Daily">Daily</option>
+            <option value="Several times a week">Several times a week</option>
+            <option value="Weekly">Weekly</option>
+            <option value="Monthly">Monthly</option>
+            <option value="Less often or irregular">Less often or irregular</option>
+            <option value="Not sure">Not sure</option>
           </select>
         </label>
         <label>
           Desired timing <span className="field-optional">Optional</span>
           <select name="desired_timing" defaultValue="">
             <option value="">Choose one</option>
-            <option>As soon as practical</option>
-            <option>Within one month</option>
-            <option>Within three months</option>
-            <option>Later this year</option>
-            <option>Exploring for now</option>
+            <option value="As soon as practical">As soon as practical</option>
+            <option value="Within one month">Within one month</option>
+            <option value="Within three months">Within three months</option>
+            <option value="Later this year">Later this year</option>
+            <option value="Exploring for now">Exploring for now</option>
           </select>
         </label>
       </div>
@@ -61,20 +64,22 @@ function AutomationFields() {
           <option value="" disabled>
             Choose one
           </option>
-          <option>No</option>
-          <option>Yes</option>
-          <option>Unsure</option>
+          <option value="No">No</option>
+          <option value="Yes">Yes</option>
+          <option value="Unsure">Unsure</option>
         </select>
         <span className="field-note">
           Answer at a high level. Do not identify people or include records, credentials, or protected data here.
         </span>
       </label>
-    </fieldset>
+    </fieldset>,
+    locale,
   );
 }
 
 function RelocationFields() {
-  return (
+  const locale = useLanguage();
+  return translateTree(
     <fieldset className="conditional-fields">
       <legend>About the move</legend>
       <p className="field-note">
@@ -85,22 +90,26 @@ function RelocationFields() {
         What would you like help with?
         <textarea name="message" rows="5" required />
       </label>
-    </fieldset>
+    </fieldset>,
+    locale,
   );
 }
 
 function MessageField({topic}) {
+  const locale = useLanguage();
   const prompt =
     topic === 'research' ? 'What would you like to explore or discuss?' : 'What would you like to ask or tell me?';
-  return (
+  return translateTree(
     <label>
       {prompt}
       <textarea name="message" rows="6" required />
-    </label>
+    </label>,
+    locale,
   );
 }
 
 export default function ContactForm() {
+  const locale = useLanguage();
   const queryTopic = useSyncExternalStore(
     () => () => {},
     () => topicFromSearch(window.location.search),
@@ -114,9 +123,9 @@ export default function ContactForm() {
   useEffect(() => {
     const currentLocation = window.location;
     if (currentLocation.pathname.endsWith('/contact.html')) {
-      window.location.replace(`/contact${currentLocation.search}${currentLocation.hash}`);
+      window.location.replace(`${localizedPath('/contact', locale)}${currentLocation.search}${currentLocation.hash}`);
     }
-  }, []);
+  }, [locale]);
 
   useEffect(() => {
     if (topic === 'automation' && !automationStartRecorded.current) {
@@ -127,7 +136,7 @@ export default function ContactForm() {
 
   async function submit(event) {
     event.preventDefault();
-    setStatus({kind: 'working', message: 'Sending your inquiry...'});
+    setStatus({kind: 'working', message: translate('Sending your inquiry...', locale)});
 
     const formElement = event.currentTarget;
     const form = new FormData(formElement);
@@ -148,17 +157,35 @@ export default function ContactForm() {
       }
       formElement.reset();
       setSelectedTopic(defaultTopic);
-      setStatus({kind: 'success', message: 'Thank you. Your inquiry has been sent.'});
+      setStatus({kind: 'success', message: translate('Thank you. Your inquiry has been sent.', locale)});
     } catch (error) {
       setStatus({
         kind: 'error',
-        message: `${error.message} You can also email ${contactEmail}.`,
+        message:
+          locale === 'nl'
+            ? `Het formulier kon niet worden verstuurd. Je kunt ook mailen naar ${contactEmail}.`
+            : `${error.message} You can also email ${contactEmail}.`,
       });
     }
   }
 
-  return (
-    <form className="contact-form" onSubmit={submit}>
+  return translateTree(
+    <form
+      className="contact-form"
+      onSubmit={submit}
+      onInvalidCapture={(event) => {
+        if (locale !== 'nl') return;
+        const field = event.target;
+        if (field.validity.valueMissing)
+          field.setCustomValidity(
+            field.type === 'checkbox' ? 'Bevestig dat je de privacyverklaring hebt gelezen.' : 'Vul dit veld in.',
+          );
+        else if (field.validity.typeMismatch) field.setCustomValidity('Vul een geldig e-mailadres in.');
+      }}
+      onInputCapture={(event) => {
+        if (locale === 'nl' && typeof event.target.setCustomValidity === 'function') event.target.setCustomValidity('');
+      }}
+    >
       <div className="field-grid">
         <label>
           Name
@@ -219,6 +246,7 @@ export default function ContactForm() {
           This form needs JavaScript. You can email <a href={`mailto:${contactEmail}`}>{contactEmail}</a> instead.
         </p>
       </noscript>
-    </form>
+    </form>,
+    locale,
   );
 }

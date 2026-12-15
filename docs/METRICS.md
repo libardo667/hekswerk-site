@@ -29,6 +29,8 @@ These are event and page-view counts, not unique people. A reload can produce an
 browser event, and public clients can imitate requests. Because the implementation deliberately has no visitor or
 session identifier, it supports aggregate funnel diagnosis but does not reconstruct an individual's journey.
 
+Dutch routes normalize to their existing English page bucket: `/nl/work` records `/work`, for example. EN/NL switch links are excluded from contact CTA events. Language selection adds no event, identifier, storage or analytics dimension.
+
 ## Fixed data contract
 
 Every browser request to `POST /_metrics` contains exactly four strings:

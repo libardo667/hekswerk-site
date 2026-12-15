@@ -75,4 +75,16 @@ describe('site metric Worker boundary', () => {
     expect(await response.text()).toBe('asset');
     expect(fetch).toHaveBeenCalledWith(request);
   });
+
+  it('returns a Dutch error document with HTTP 404 for an unknown Dutch address', async () => {
+    const fetch = vi.fn(async (request) =>
+      new URL(request.url).pathname === '/nl/404'
+        ? new Response('<html lang="nl">Pagina niet gevonden</html>', {headers: {'Content-Type': 'text/html'}})
+        : new Response('English fallback', {status: 404}),
+    );
+    const response = await siteWorker.fetch(new Request('https://www.hekswerk.com/nl/missing'), {ASSETS: {fetch}});
+    expect(response.status).toBe(404);
+    expect(await response.text()).toContain('Pagina niet gevonden');
+    expect(response.headers.get('Content-Type')).toBe('text/html');
+  });
 });

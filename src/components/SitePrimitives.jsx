@@ -1,4 +1,6 @@
 import Link from './Link';
+import {translate} from '../data/language';
+import {useLanguage} from './Language';
 
 export function Hero({eyebrow, title, lede, actions = [], aside, compact = false}) {
   return (
@@ -132,9 +134,10 @@ export function CallToAction({eyebrow = 'Start with the workflow', title, body, 
 }
 
 export function BoundaryBox({eyebrow = 'Boundary', title, children}) {
+  const locale = useLanguage();
   return (
     <aside className="boundary-box">
-      <span className="eyebrow">{eyebrow}</span>
+      <span className="eyebrow">{translate(eyebrow, locale)}</span>
       <h3>{title}</h3>
       <div>{children}</div>
     </aside>

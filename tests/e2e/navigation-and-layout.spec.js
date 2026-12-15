@@ -173,7 +173,7 @@ test('navigation and footer expose every intended internal destination', async (
     ? page.locator('.navbar-sidebar')
     : page.locator('.navbar');
   const navHrefs = await navRoot
-    .locator('a[href]')
+    .locator('a[href]:not([data-language])')
     .evaluateAll((links) => [
       ...new Set(links.map((link) => new URL(link.href).pathname).filter((pathname) => pathname !== '/')),
     ]);
