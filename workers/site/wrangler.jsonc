@@ -1,6 +1,6 @@
 {
   "$schema": "../../node_modules/wrangler/config-schema.json",
-  "name": "hekswerk-site",
+  "name": "hekswerk-site-release",
   "main": "./worker.js",
   "compatibility_date": "2026-08-12",
   "workers_dev": true,

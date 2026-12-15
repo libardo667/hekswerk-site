@@ -568,7 +568,7 @@ for (const value of [
 }
 const siteWorkerConfig = readFileSync(path.resolve(process.cwd(), 'workers/site/wrangler.jsonc'), 'utf8');
 for (const value of [
-  '"name": "hekswerk-site"',
+  '"name": "hekswerk-site-release"',
   '"main": "./worker.js"',
   '"directory": "../../build"',
   '"binding": "ASSETS"',

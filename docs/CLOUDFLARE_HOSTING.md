@@ -40,6 +40,18 @@ serves the built HTML, CSS, JavaScript, images, and locally bundled fonts direct
 
 `https://www.hekswerk.com/tech-help` is an Astro page served by the existing main-site Worker. The service terms and copy live in `site/pages/tech-help.astro`; the homepage, navigation and footer link to it. Its inquiry buttons open the existing `levi@hekswerk.com` mailbox through a mail link. It introduces no form endpoint or provider. The full site check covers the route, mobile layout, accessibility, pricing boundaries and email destination, including reading and inquiries without JavaScript. Deployment and live page checks are still required before describing a local build as published.
 
+## December 15, 2026 activation recovery
+
+The original `hekswerk-site` Worker accepted the checked release uploads but returned HTTP 500 / Cloudflare error 10013 when creating a deployment. This reproduced in GitHub Actions, local Wrangler and a direct API request. Version reads and previews worked. The active and uploaded versions had matching runtime settings and bindings; the available API response did not explain Cloudflare's internal failure.
+
+The same built site and `ASSETS` / `METRICS` bindings activated on the replacement `hekswerk-site-release` Worker. The existing `www.hekswerk.com` custom-domain mapping was reassigned through Cloudflare's supported origin override. Its domain ID and TLS certificate were preserved. The real tech-help page, homepage and About page returned HTTP 200 and matched the checked build byte for byte after cutover.
+
+`workers/site/wrangler.jsonc` now targets `hekswerk-site-release`, so the existing GitHub Actions workflow deploys to the recovered production service. The original Worker and its December 13 active version remain available for rollback; do not delete them as part of this recovery. The intake Worker, relocation Worker and conversion-metrics dataset retain their existing roles.
+
+The local preview server now reads the built `_redirects` file. Its previous hard-coded redirects omitted the already-published Ledger Review redirects and let a stale 404 expectation pass locally. Both preview and live checks now assert those existing 301 redirects to the homepage, while unknown and retired WorldWeaver URLs remain 404.
+
+This recovery isolates the observed failure to the original Worker/deployment path. It does not establish the underlying Cloudflare backend cause or promise that error 10013 cannot recur.
+
 ## Relocation subdomain
 
 `move.hekswerk.com` has its own Static Assets Worker in `workers/move/`. Edit the copy and
@@ -56,7 +68,7 @@ npm run site:deploy
 ```
 
 `site:deploy` changes the external site Worker. Run the full check first. The same build is also available for review at
-`https://hekswerk-site.levi-020.workers.dev`, where repository headers prevent indexing.
+`https://hekswerk-site-release.levi-020.workers.dev`, where repository headers prevent indexing.
 
 ## GitHub Actions configuration
 

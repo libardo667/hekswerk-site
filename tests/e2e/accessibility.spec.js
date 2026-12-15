@@ -39,7 +39,7 @@ test('retired WorldWeaver documentation route returns 404', async ({request}) =>
   }
 });
 
-test('retired Ledger Review routes return 404', async ({request}) => {
+test('retired Ledger Review routes preserve their documented homepage redirects', async ({request, baseURL}) => {
   for (const route of [
     '/ledger-review',
     '/ledger-review/privacy',
@@ -49,9 +49,13 @@ test('retired Ledger Review routes return 404', async ({request}) => {
   ]) {
     const response = await request.get(`${route}?retired-route-check=1`, {
       headers: {'cache-control': 'no-cache'},
+      maxRedirects: 0,
     });
-    expect(response.status()).toBe(404);
-    expect(await response.text()).toContain('There is nothing at this address.');
+    expect(response.status()).toBe(301);
+    const destination = new URL(response.headers().location, baseURL);
+    expect(destination.origin).toBe(new URL(baseURL).origin);
+    expect(destination.pathname).toBe('/');
+    expect(destination.searchParams.get('retired-route-check')).toBe('1');
   }
 });
 

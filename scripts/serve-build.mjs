@@ -1,9 +1,19 @@
-import {createReadStream, existsSync, statSync} from 'node:fs';
+import {createReadStream, existsSync, readFileSync, statSync} from 'node:fs';
 import {createServer} from 'node:http';
 import path from 'node:path';
 
 const buildRoot = path.resolve(process.cwd(), process.env.SITE_BUILD_ROOT || 'build');
 const port = Number(process.env.PORT || 4173);
+const redirects = existsSync(path.join(buildRoot, '_redirects'))
+  ? readFileSync(path.join(buildRoot, '_redirects'), 'utf8')
+      .split('\n')
+      .map((line) => line.trim())
+      .filter((line) => line && !line.startsWith('#'))
+      .map((line) => {
+        const [from, to, status] = line.split(/\s+/);
+        return {from, to, status: Number(status)};
+      })
+  : [];
 const contentTypes = {
   '.css': 'text/css; charset=utf-8',
   '.html': 'text/html; charset=utf-8',
@@ -42,9 +52,16 @@ function resolveRequest(pathname) {
 createServer((request, response) => {
   const url = new URL(request.url, `http://${request.headers.host || '127.0.0.1'}`);
   const pathname = url.pathname;
-  if (pathname === '/contact.html' || pathname === '/index.html') {
-    const destination = pathname === '/contact.html' ? '/contact' : '/';
-    response.writeHead(301, {...securityHeaders, Location: `${destination}${url.search}`});
+  const redirect = redirects.find(({from}) =>
+    from.endsWith('/*') ? pathname.startsWith(from.slice(0, -1)) : pathname === from,
+  );
+  if (redirect) {
+    const splat = redirect.from.endsWith('/*') ? pathname.slice(redirect.from.length - 1) : '';
+    const destination = new URL(redirect.to.replace(':splat', splat), url);
+    if (!destination.search) destination.search = url.search;
+    const location =
+      destination.origin === url.origin ? `${destination.pathname}${destination.search}` : destination.href;
+    response.writeHead(redirect.status, {...securityHeaders, Location: location});
     response.end();
     return;
   }
