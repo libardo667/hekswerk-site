@@ -47,6 +47,18 @@ export default function Home() {
           }
         />
 
+        <section className="section-block" aria-label="Local tech help in The Hague">
+          <div className="shell">
+            <CallToAction
+              eyebrow="For nearby small businesses · The Hague"
+              title="Everyday tech trouble? Let’s figure it out."
+              body="Friendly help with Wi-Fi, devices, accounts and supplier support. Start with one problem and an agreed price."
+              label="See local tech help"
+              to="/tech-help"
+            />
+          </div>
+        </section>
+
         <section className="section-block">
           <div className="shell">
             <div className="section-heading">

@@ -36,6 +36,10 @@ secret, database, key-value store, object bucket, session state, or general serv
 serves the built HTML, CSS, JavaScript, images, and locally bundled fonts directly from Static Assets. Only
 `/_metrics` runs the Worker script first.
 
+## Local tech-help page
+
+`https://www.hekswerk.com/tech-help` is an Astro page served by the existing main-site Worker. The service terms and copy live in `site/pages/tech-help.astro`; the homepage, navigation and footer link to it. Its inquiry buttons open the existing `levi@hekswerk.com` mailbox through a mail link. It introduces no form endpoint or provider. The full site check covers the route, mobile layout, accessibility, pricing boundaries and email destination, including reading and inquiries without JavaScript. Deployment and live page checks are still required before describing a local build as published.
+
 ## Relocation subdomain
 
 `move.hekswerk.com` has its own Static Assets Worker in `workers/move/`. Edit the copy and

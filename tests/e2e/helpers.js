@@ -2,6 +2,7 @@ import {expect} from '@playwright/test';
 
 export const publicRoutes = [
   '/',
+  '/tech-help',
   '/work',
   '/work/brief',
   '/work/selected-work',

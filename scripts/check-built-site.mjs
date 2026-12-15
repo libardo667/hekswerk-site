@@ -13,6 +13,13 @@ const routes = [
       "The Operations Automation Sprint is Hekswerk's primary commercial offer. A bounded build for one recurring internal workflow, deployed into systems the client controls.",
   },
   {
+    route: '/tech-help',
+    file: 'tech-help.html',
+    title: 'Local tech help in The Hague | Hekswerk',
+    description:
+      'Friendly tech help for small businesses in The Hague. Troubleshooting, practical fixes and help with suppliers. First session: €95 plus VAT for up to one hour.',
+  },
+  {
     route: '/work',
     file: 'work.html',
     title: 'Operations Automation Sprint | Hekswerk',

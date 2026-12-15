@@ -1,0 +1,318 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const email = 'levi@hekswerk.com';
+const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my business')}`;
+---
+
+<SiteLayout
+  title="Local tech help in The Hague | Hekswerk"
+  description="Friendly tech help for small businesses in The Hague. Troubleshooting, practical fixes and help with suppliers. First session: €95 plus VAT for up to one hour."
+  canonicalPath="/tech-help"
+>
+  <main class="tech-help">
+    <section class="page-hero">
+      <div class="shell tech-hero">
+        <div>
+          <span class="eyebrow">Hekswerk · Local tech help · The Hague</span>
+          <h1>Tech trouble?<br />Let’s figure it out.</h1>
+          <p class="hero-lede">
+            When you’re busy running a small business, a printer, patchy Wi-Fi or a card reader that won’t connect can
+            take up time you don’t have. I’m Levi. I help you investigate the problem, work on the fix and deal with the
+            supplier when needed.
+          </p>
+          <div class="hero-actions">
+            <a class="button button--primary button--lg" href={inquiry}>Tell me what’s going wrong</a>
+            <a class="text-link" href="#how-it-works">How a visit works ↓</a>
+          </div>
+          <p class="tech-intro-note">One person to talk to. Clear costs. Help by appointment.</p>
+        </div>
+        <aside class="tech-price" aria-labelledby="first-session">
+          <span class="eyebrow">Start with one problem</span>
+          <h2 id="first-session">First troubleshooting session</h2>
+          <p class="tech-price__amount">€95 <span>+ VAT</span></p>
+          <p>Up to one hour of troubleshooting, on site or remotely as agreed.</p>
+          <ul>
+            <li>Nearby travel, agreed when booking</li>
+            <li>A short written recap and next steps</li>
+            <li>A brief follow-up check within a week</li>
+          </ul>
+          <p class="tech-price__note">
+            The fee covers the investigation. A repair isn’t guaranteed, and I ask before any extra work or cost.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-block section-soft" aria-labelledby="problems-title">
+      <div class="shell">
+        <div class="section-heading">
+          <span class="eyebrow">Everyday problems, practical help</span>
+          <h2 id="problems-title">What keeps getting in your way?</h2>
+        </div>
+        <div class="tech-examples">
+          <article>
+            <span class="tech-example-number" aria-hidden="true">01</span>
+            <h3>Connections that keep dropping</h3>
+            <p>Wi-Fi, printers or a card reader that won’t stay connected. Work out where the problem starts.</p>
+          </article>
+          <article>
+            <span class="tech-example-number" aria-hidden="true">02</span>
+            <h3>Devices and accounts</h3>
+            <p>A computer, email account or business app that needs attention. Investigate it together.</p>
+          </article>
+          <article>
+            <span class="tech-example-number" aria-hidden="true">03</span>
+            <h3>A supplier you need help with</h3>
+            <p>Explain the fault, work through support’s questions and keep track of the next step.</p>
+          </article>
+          <article>
+            <span class="tech-example-number" aria-hidden="true">04</span>
+            <h3>The same awkward task, every day</h3>
+            <p>Look at a small setup or workflow change that could make the work easier.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="how-it-works" aria-labelledby="visit-title">
+      <div class="shell tech-visit">
+        <div>
+          <span class="eyebrow">A straightforward first visit</span>
+          <h2 id="visit-title">Show me what’s happening.</h2>
+          <p>
+            I start by listening and checking what you’ve already tried. We agree what to investigate, the price and a
+            time that suits your business before booking.
+          </p>
+          <p>
+            During the session, I explain what I’m checking and ask before making changes or interrupting your work. You
+            keep control of your accounts and equipment.
+          </p>
+          <p>
+            Afterwards, you get a short recap of what we checked, what changed and what should happen next. I check back
+            within a week to ask how things are working.
+          </p>
+        </div>
+        <div class="tech-questions">
+          <details open>
+            <summary>What if it needs more time?</summary>
+            <p>
+              Research and supplier calls count towards the agreed hour. If more work would help, I explain the options
+              and ask you to approve a new spending limit. Further work is €95/hour plus VAT, billed in 15-minute
+              increments. Parts, subscriptions and travel outside the agreed area are quoted separately.
+            </p>
+          </details>
+          <details>
+            <summary>What if it isn’t fixed in the session?</summary>
+            <p>
+              You’re paying for investigation and troubleshooting. If it’s unresolved, I explain what we’ve checked,
+              what remains uncertain and the practical next step. Specialist or supplier work may be needed; any help
+              coordinating that beyond the session is agreed separately.
+            </p>
+            <p>
+              The included follow-up is a brief check on whether the result held. Further troubleshooting or another
+              visit is additional work, agreed with you first.
+            </p>
+          </details>
+          <details>
+            <summary>How do you use AI tools?</summary>
+            <p>
+              I use AI-assisted research and coding tools to help investigate technical problems. I review their
+              suggestions and remain responsible for my work. I use public documentation, generic descriptions and
+              made-up examples by default.
+            </p>
+            <p>
+              Sharing confidential business information or personal data would need a separate agreement and a suitable
+              setup. Passwords and payment-card details are not shared with AI tools.
+            </p>
+          </details>
+          <details>
+            <summary>Can you be our regular tech person?</summary>
+            <p>
+              We can arrange repeat visits and agree ongoing help as we get to know your setup. The first session is a
+              one-off booking. Visits are by appointment; it doesn’t include emergency response, continuous monitoring
+              or an ongoing support subscription.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block section-soft" id="get-in-touch" aria-labelledby="contact-title">
+      <div class="shell tech-contact">
+        <span class="eyebrow">Let’s start with the problem</span>
+        <h2 id="contact-title">What’s not working?</h2>
+        <p>Tell me a little about your business, what’s going wrong and which days suit you.</p>
+        <a class="button button--primary button--lg" href={inquiry}>Email Levi about tech help</a>
+        <p class="tech-email">Or write to <a href={`mailto:${email}`}>{email}</a>.</p>
+        <p class="tech-contact-note">
+          Please leave out passwords and customer or payment details. We’ll confirm fit, scope, availability and costs
+          before agreeing any work. <a href="/privacy">Privacy and data handling</a>
+        </p>
+      </div>
+    </section>
+  </main>
+</SiteLayout>
+
+<style>
+  .tech-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.75fr);
+    align-items: start;
+    gap: clamp(2rem, 6vw, 5rem);
+  }
+
+  .tech-help h1 {
+    max-width: 760px;
+    font-size: clamp(2.6rem, 5.2vw, 4.7rem);
+    line-height: 1.08;
+  }
+
+  .tech-help .hero-lede {
+    max-width: 650px;
+  }
+
+  .tech-intro-note {
+    margin: 1.5rem 0 0;
+    color: var(--heks-muted);
+    font-size: 0.95rem;
+  }
+
+  .tech-price {
+    padding: clamp(1.5rem, 3vw, 2.3rem);
+    border: 1px solid var(--heks-gold);
+    border-radius: 20px;
+    background: linear-gradient(145deg, rgba(41, 54, 86, 0.5), rgba(74, 75, 120, 0.14));
+  }
+
+  .tech-price h2 {
+    font-size: 1.5rem;
+  }
+
+  .tech-price__amount {
+    margin: 0 0 0.75rem;
+    color: var(--heks-cream);
+    font-size: 3.8rem;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+
+  .tech-price__amount span {
+    color: var(--heks-muted);
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  .tech-price ul {
+    padding-left: 1.25rem;
+  }
+
+  .tech-price li + li {
+    margin-top: 0.5rem;
+  }
+
+  .tech-price__note {
+    margin: 1.4rem 0 0;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--heks-hairline);
+    color: var(--heks-muted);
+    font-size: 0.95rem;
+  }
+
+  .tech-examples {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.7rem;
+  }
+
+  .tech-examples article {
+    padding-top: 1.3rem;
+    border-top: 1px solid var(--heks-hairline);
+  }
+
+  .tech-example-number {
+    display: block;
+    margin-bottom: 1rem;
+    color: var(--heks-gold);
+    font-size: 0.9rem;
+  }
+
+  .tech-examples p,
+  .tech-visit p {
+    color: var(--heks-muted);
+  }
+
+  .tech-visit {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: clamp(2rem, 6vw, 5rem);
+  }
+
+  .tech-visit h2,
+  .tech-contact h2 {
+    font-size: clamp(2rem, 3.5vw, 3rem);
+  }
+
+  .tech-questions details {
+    padding: 1.15rem 0;
+    border-top: 1px solid var(--heks-hairline);
+  }
+
+  .tech-questions details:last-child {
+    border-bottom: 1px solid var(--heks-hairline);
+  }
+
+  .tech-questions summary {
+    cursor: pointer;
+    color: var(--heks-cream);
+    font-size: 1.1rem;
+  }
+
+  .tech-questions details p {
+    margin: 1rem 0 0;
+  }
+
+  .tech-contact {
+    max-width: 790px;
+    text-align: center;
+  }
+
+  .tech-contact .button {
+    margin-top: 0.8rem;
+  }
+
+  .tech-email {
+    margin: 1.25rem 0;
+    overflow-wrap: anywhere;
+  }
+
+  .tech-contact-note {
+    margin: 0;
+    color: var(--heks-muted);
+    font-size: 0.95rem;
+  }
+
+  @media (max-width: 1000px) {
+    .tech-examples {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 760px) {
+    .tech-hero,
+    .tech-visit {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tech-help .hero-actions {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .tech-examples {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

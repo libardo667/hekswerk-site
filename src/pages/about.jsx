@@ -37,7 +37,7 @@ export default function About() {
             <aside className="about-profile">
               <span className="eyebrow">Practice profile</span>
               <h2>Levi Banks</h2>
-              <p>I am currently based in Portland, Oregon, and I am relocating to The Hague in December 2026.</p>
+              <p>I am based in The Hague, Netherlands.</p>
               <dl>
                 <div>
                   <dt>Practice</dt>

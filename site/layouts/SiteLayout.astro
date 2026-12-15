@@ -13,6 +13,7 @@ const practiceDescription =
 const currentPath = canonicalPath === '/' ? '/' : canonicalPath?.replace(/\/$/, '') || '';
 const isActive = (path) => currentPath === path || (path !== '/' && currentPath.startsWith(`${path}/`));
 const navItems = [
+  {href: '/tech-help', label: 'Tech help'},
   {href: '/work', label: 'Contract Work'},
   {href: '/work/selected-work', label: 'Selected Work'},
   {href: '/research', label: 'Engineering & Research'},
@@ -148,6 +149,7 @@ const structuredData = {
             <div class="col footer__col">
               <div class="footer__title">Contract work</div>
               <ul class="footer__items clean-list">
+                <li><a class="footer__link-item" href="/tech-help">Local tech help</a></li>
                 <li><a class="footer__link-item" href="/work">Operations Automation Sprint</a></li>
                 <li>
                   <a class="footer__link-item" href="https://move.hekswerk.com/" rel="noreferrer">Relocation planning</a

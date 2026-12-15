@@ -1,8 +1,16 @@
 import {expect, test} from '@playwright/test';
 import {blockExternalAssets, contrastRatio, expectKeyboardFocus, publicRoutes} from './helpers';
 
-const navDestinations = ['/work', '/work/selected-work', '/research', '/about', '/contact'];
-const footerDestinations = ['/work', '/contact', '/work/selected-work', '/about', '/privacy', '/research'];
+const navDestinations = ['/tech-help', '/work', '/work/selected-work', '/research', '/about', '/contact'];
+const footerDestinations = [
+  '/tech-help',
+  '/work',
+  '/contact',
+  '/work/selected-work',
+  '/about',
+  '/privacy',
+  '/research',
+];
 const repositoryLinks = [
   'https://github.com/libardo667',
   'https://github.com/libardo667/evogen',
@@ -258,7 +266,14 @@ test('mobile menu opens with every option visible and usable', async ({page}, te
   await expect.poll(async () => (await sidebar.boundingBox())?.x).toBe(0);
   const box = await sidebar.boundingBox();
   expect(box.width).toBeGreaterThanOrEqual(300);
-  for (const label of ['Contract Work', 'Selected Work', 'Engineering & Research', 'About', 'Start a conversation']) {
+  for (const label of [
+    'Tech help',
+    'Contract Work',
+    'Selected Work',
+    'Engineering & Research',
+    'About',
+    'Start a conversation',
+  ]) {
     const link = sidebar.getByRole('link', {name: label});
     await expect(link).toBeVisible();
     const linkBox = await link.boundingBox();
