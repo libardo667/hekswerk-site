@@ -114,7 +114,7 @@ test('Dutch reading and language selection work without JavaScript', async ({bro
     await page.locator('a[data-language="nl"]').click();
     await expect(page).toHaveURL(/\/nl\/tech-help$/);
     await expect(page.getByRole('heading', {level: 1})).toContainText('Technisch probleem?');
-    await expect(page.getByRole('link', {name: 'Vraag Levi om hulp'})).toHaveAttribute('href', /^mailto:/);
+    await expect(page.getByRole('link', {name: 'Mail Levi', exact: true})).toHaveAttribute('href', /^mailto:/);
     await page.goto('/nl/contact');
     await expect(page.locator('noscript p').filter({hasText: 'Dit formulier heeft JavaScript nodig.'})).toBeVisible();
     await page

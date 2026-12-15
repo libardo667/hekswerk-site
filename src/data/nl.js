@@ -1,4 +1,11 @@
 export default {
+  'If you contact me on WhatsApp': 'Als je contact opneemt via WhatsApp',
+  'WhatsApp is an optional contact route. Its links take you to WhatsApp; no WhatsApp widget or tracking script loads on this site. WhatsApp handles its service under its own':
+    'Je kunt ervoor kiezen om contact op te nemen via WhatsApp. De links openen WhatsApp; deze site laadt geen WhatsApp-widget of trackingscript. Voor de dienst van WhatsApp geldt het eigen',
+  'privacy policy': 'privacybeleid',
+  'I receive your message and the contact information WhatsApp makes available to me, and keep the conversation in WhatsApp. I use and retain it for the same inquiry purposes and periods described below. Please leave out passwords and customer or payment details. You can email me instead.':
+    'Ik ontvang je bericht en de contactgegevens die WhatsApp aan mij beschikbaar stelt. Het gesprek blijft in WhatsApp staan. Ik gebruik en bewaar het voor dezelfde doelen en termijnen voor aanvragen die hieronder staan. Laat wachtwoorden en klant- of betaalgegevens weg. Je kunt me ook mailen.',
+
   'Operations automation for professional-service teams | Hekswerk':
     'Procesautomatisering voor zakelijke dienstverleners | Hekswerk',
   "The Operations Automation Sprint is Hekswerk's primary commercial offer. A bounded build for one recurring internal workflow, deployed into systems the client controls.":
@@ -141,9 +148,14 @@ export default {
   'Let’s figure it out.': 'We zoeken het uit.',
   'I’m Levi. I help small businesses in The Hague with Wi-Fi, printers, card-reader connections and other everyday tech problems, including dealing with suppliers.':
     'Ik ben Levi. Ik help kleine bedrijven in Den Haag met wifi, printers, verbindingen van pinapparaten en andere dagelijkse IT-problemen, ook in het contact met leveranciers.',
-  'Ask Levi for help': 'Vraag Levi om hulp',
+  'I speak Dutch and English.': 'Ik spreek Nederlands en Engels.',
+  'WhatsApp Levi': 'Stuur Levi een WhatsAppje',
+  'WhatsApp:': 'WhatsApp:',
+  'Messages welcome anytime; I reply during business hours.':
+    'Je kunt altijd een bericht sturen; ik antwoord tijdens kantooruren.',
   'How a visit works ↓': 'Zo werkt een afspraak ↓',
-  'One person to talk to. Clear costs. Help by appointment.': 'Eén aanspreekpunt. Duidelijke kosten. Hulp op afspraak.',
+  'Messages welcome anytime; I reply during business hours. Help by appointment.':
+    'Je kunt altijd een bericht sturen; ik antwoord tijdens kantooruren. Hulp op afspraak.',
   'Start with one problem': 'Begin met één probleem',
   'A first session': 'Een eerste afspraak',
   '+ VAT': '+ btw',
@@ -152,8 +164,7 @@ export default {
   'Nearby travel, agreed when booking': 'Reistijd in de buurt, afgesproken bij het boeken',
   'A short written recap and next steps': 'Een korte samenvatting en vervolgstappen',
   'A brief follow-up check within a week': 'Binnen een week even navragen hoe het gaat',
-  'The fee covers the investigation. A repair isn’t guaranteed, and I ask before any extra work or cost.':
-    'Je betaalt voor het onderzoek. Een reparatie is niet gegarandeerd. Extra werk of kosten bespreek ik eerst met je.',
+  'No extra work or cost without your approval.': 'Geen extra werk of kosten zonder jouw toestemming.',
   'Everyday problems, practical help': 'Dagelijkse problemen, praktische hulp',
   'What keeps getting in your way?': 'Wat zit je steeds in de weg?',
   'Wi-Fi and connections': 'Wifi en verbindingen',
@@ -179,8 +190,8 @@ export default {
   'Research and supplier calls count towards the hour. Further work is €95/hour plus VAT, billed in 15-minute increments, with a new spending limit you approve first. Parts, subscriptions and extra travel are quoted separately.':
     'Onderzoek en gesprekken met leveranciers vallen binnen het uur. Extra werk kost €95/uur excl. btw, per kwartier, met een nieuwe kostenlimiet die je vooraf goedkeurt. Onderdelen, abonnementen en extra reizen worden apart geoffreerd.',
   'What if it isn’t fixed in the session?': 'Wat als het probleem niet is opgelost?',
-  'You’re paying for investigation and troubleshooting. I explain what we’ve checked and the next step, including any specialist or supplier help needed. More work is agreed separately.':
-    'Je betaalt voor onderzoek en het zoeken naar een oplossing. Ik leg uit wat we hebben gecontroleerd en wat de volgende stap is, ook als daar een specialist of leverancier voor nodig is. Extra werk spreken we apart af.',
+  'A repair isn’t guaranteed. You’re paying for investigation and troubleshooting. I explain what we’ve checked and the next step, including any specialist or supplier help needed. More work is agreed separately.':
+    'Een reparatie is niet gegarandeerd. Je betaalt voor onderzoek en het zoeken naar een oplossing. Ik leg uit wat we hebben gecontroleerd en wat de volgende stap is, ook als daar een specialist of leverancier voor nodig is. Extra werk spreken we apart af.',
   'The follow-up checks whether the result held. Further troubleshooting or another visit costs extra, agreed with you first.':
     'Bij de opvolging vraag ik of het resultaat standhoudt. Verder onderzoek of een nieuw bezoek kost extra en wordt eerst met je afgesproken.',
   'How do you use AI tools?': 'Hoe gebruik je AI-tools?',
@@ -847,8 +858,8 @@ export default {
   "Resend's current email-retention statement": 'Huidige verklaring van Resend over e-mailbewaring',
   'Proton Mail encryption boundaries': 'Grenzen van de versleuteling bij Proton Mail',
   'Why I use an inquiry': 'Waarom ik een aanvraag gebruik',
-  'I use the message to understand the question, assess whether the work appears to fit, reply, and keep the resulting conversation in my business mailbox. Submitting does not create an account, schedule a meeting, or add anyone to a newsletter or marketing list.':
-    'Ik gebruik je bericht om de vraag te begrijpen, te beoordelen of het werk lijkt te passen, te antwoorden en het daaruit voortkomende gesprek in mijn zakelijke mailbox te bewaren. Een aanvraag maakt geen account aan, plant geen afspraak en voegt niemand toe aan een nieuwsbrief of marketinglijst.',
+  'I use the message to understand the question, assess whether the work appears to fit, reply, and keep the resulting conversation in my business mailbox or WhatsApp. Submitting does not create an account, schedule a meeting, or add anyone to a newsletter or marketing list.':
+    'Ik gebruik je bericht om de vraag te begrijpen, te beoordelen of het werk lijkt te passen, te antwoorden en het daaruit voortkomende gesprek in mijn zakelijke mailbox of WhatsApp te bewaren. Een aanvraag maakt geen account aan, plant geen afspraak en voegt niemand toe aan een nieuwsbrief of marketinglijst.',
   'Where European data-protection law applies, I rely on steps requested before a possible contract for a service inquiry. I rely on legitimate interests to answer genuine research or general inquiries, secure the form, diagnose site availability, maintain necessary business correspondence, and understand aggregate site traffic. Those interests are limited to operating and protecting this small practice, and I do not use an inquiry for unrelated advertising.':
     'Waar het Europese gegevensbeschermingsrecht geldt, baseer ik een dienstaanvraag op de door jou gevraagde stappen voorafgaand aan een mogelijke overeenkomst. Voor het beantwoorden van echte onderzoeks- of algemene vragen, beveiligen van het formulier, onderzoeken van beschikbaarheidsproblemen, bewaren van noodzakelijke zakelijke correspondentie en begrijpen van geaggregeerd siteverkeer baseer ik me op gerechtvaardigde belangen. Die zijn beperkt tot het voeren en beschermen van deze kleine praktijk. Ik gebruik een aanvraag niet voor ongerelateerde reclame.',
   'International processing': 'Internationale verwerking',
@@ -859,8 +870,8 @@ export default {
   'Proton Mail Privacy Policy': 'Privacyverklaring van Proton Mail',
   'Proton Data Processing Agreement': 'Verwerkersovereenkomst van Proton',
   'How long I keep an inquiry': 'Hoe lang ik een aanvraag bewaar',
-  'I keep inquiry correspondence while it is needed to reply, assess fit, continue a conversation you requested, meet an agreed or legal record-keeping duty, or handle a possible claim. At least once each calendar year, I review inquiries that did not lead to work and delete active-mailbox copies that are no longer needed. If an inquiry leads to client work, the later agreement and applicable financial or legal duties determine the relevant records and retention.':
-    'Ik bewaar aanvraagcorrespondentie zolang die nodig is om te antwoorden, geschiktheid te beoordelen, een door jou gevraagd gesprek voort te zetten, een afgesproken of wettelijke bewaarplicht na te komen of een mogelijke claim af te handelen. Minstens eenmaal per kalenderjaar beoordeel ik aanvragen die niet tot werk hebben geleid en verwijder ik niet meer benodigde kopieën uit de actieve mailbox. Als een aanvraag tot klantwerk leidt, bepalen de latere overeenkomst en toepasselijke financiële of wettelijke plichten welke stukken en bewaartermijnen relevant zijn.',
+  'I keep inquiry correspondence while it is needed to reply, assess fit, continue a conversation you requested, meet an agreed or legal record-keeping duty, or handle a possible claim. At least once each calendar year, I review inquiries that did not lead to work and delete inquiry copies I control that are no longer needed. If an inquiry leads to client work, the later agreement and applicable financial or legal duties determine the relevant records and retention.':
+    'Ik bewaar aanvraagcorrespondentie zolang die nodig is om te antwoorden, geschiktheid te beoordelen, een door jou gevraagd gesprek voort te zetten, een afgesproken of wettelijke bewaarplicht na te komen of een mogelijke claim af te handelen. Minstens eenmaal per kalenderjaar beoordeel ik aanvragen die niet tot werk hebben geleid en verwijder ik niet meer benodigde kopieën die ik zelf beheer. Als een aanvraag tot klantwerk leidt, bepalen de latere overeenkomst en toepasselijke financiële of wettelijke plichten welke stukken en bewaartermijnen relevant zijn.',
   'Your data-protection rights': 'Je privacyrechten',
   'Depending on the law that applies, you may ask for access, correction, deletion, restriction, or a portable copy of your personal information, or object to its use. Email':
     'Afhankelijk van de toepasselijke wet kun je vragen om inzage, correctie, verwijdering, beperking of een overdraagbare kopie van je persoonsgegevens, of bezwaar maken tegen het gebruik ervan. Mail naar',

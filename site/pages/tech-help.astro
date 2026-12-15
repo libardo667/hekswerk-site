@@ -2,6 +2,7 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 
 const email = 'levi@hekswerk.com';
+const whatsapp = 'https://wa.me/31633003077';
 const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my business')}`;
 ---
 
@@ -20,11 +21,13 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
             I’m Levi. I help small businesses in The Hague with Wi-Fi, printers, card-reader connections and other
             everyday tech problems, including dealing with suppliers.
           </p>
+          <p class="tech-languages">I speak Dutch and English.</p>
           <div class="hero-actions">
-            <a class="button button--primary button--lg" href={inquiry}>Ask Levi for help</a>
+            <a class="button button--primary button--lg" href={whatsapp} rel="noreferrer">WhatsApp Levi</a>
+            <a class="button button--secondary button--lg" href={inquiry}>Email Levi</a>
             <a class="text-link" href="#how-it-works">How a visit works ↓</a>
           </div>
-          <p class="tech-intro-note">One person to talk to. Clear costs. Help by appointment.</p>
+          <p class="tech-intro-note">Messages welcome anytime; I reply during business hours. Help by appointment.</p>
         </div>
         <aside class="tech-price" aria-labelledby="first-session">
           <span class="eyebrow">Start with one problem</span>
@@ -36,9 +39,7 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
             <li>A short written recap and next steps</li>
             <li>A brief follow-up check within a week</li>
           </ul>
-          <p class="tech-price__note">
-            The fee covers the investigation. A repair isn’t guaranteed, and I ask before any extra work or cost.
-          </p>
+          <p class="tech-price__note">No extra work or cost without your approval.</p>
         </aside>
       </div>
     </section>
@@ -97,8 +98,9 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
           <details>
             <summary>What if it isn’t fixed in the session?</summary>
             <p>
-              You’re paying for investigation and troubleshooting. I explain what we’ve checked and the next step,
-              including any specialist or supplier help needed. More work is agreed separately.
+              A repair isn’t guaranteed. You’re paying for investigation and troubleshooting. I explain what we’ve
+              checked and the next step, including any specialist or supplier help needed. More work is agreed
+              separately.
             </p>
             <p>
               The follow-up checks whether the result held. Further troubleshooting or another visit costs extra, agreed
@@ -132,8 +134,15 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
         <span class="eyebrow">Let’s start with the problem</span>
         <h2 id="contact-title">What’s not working?</h2>
         <p>Tell me what’s going wrong and when you’re available.</p>
-        <a class="button button--primary button--lg" href={inquiry}>Email Levi about tech help</a>
-        <p class="tech-email">Or write to <a href={`mailto:${email}`}>{email}</a>.</p>
+        <div class="hero-actions">
+          <a class="button button--primary button--lg" href={whatsapp} rel="noreferrer">WhatsApp Levi</a>
+          <a class="button button--secondary button--lg" href={inquiry}>Email Levi about tech help</a>
+        </div>
+        <p class="tech-email">
+          WhatsApp: <a href={whatsapp} rel="noreferrer">+31 6 3300 3077</a><br />
+          Or write to <a href={`mailto:${email}`}>{email}</a>.
+        </p>
+        <p class="tech-contact-note">Messages welcome anytime; I reply during business hours.</p>
         <p class="tech-contact-note">
           Please leave out passwords and customer or payment details. <a href="/privacy">Privacy and data handling</a>
         </p>
@@ -158,6 +167,12 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
 
   .tech-help .hero-lede {
     max-width: 650px;
+  }
+
+  .tech-languages {
+    margin: 0 0 1.5rem;
+    color: var(--heks-cream);
+    font-weight: 500;
   }
 
   .tech-intro-note {
@@ -265,8 +280,8 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
     text-align: center;
   }
 
-  .tech-contact .button {
-    margin-top: 0.8rem;
+  .tech-contact .hero-actions {
+    justify-content: center;
   }
 
   .tech-email {
@@ -275,7 +290,7 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
   }
 
   .tech-contact-note {
-    margin: 0;
+    margin: 0.5rem 0 0;
     color: var(--heks-muted);
     font-size: 0.95rem;
   }

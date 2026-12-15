@@ -93,6 +93,20 @@ export default function Privacy() {
             </section>
 
             <section>
+              <h2>If you contact me on WhatsApp</h2>
+              <p>
+                WhatsApp is an optional contact route. Its links take you to WhatsApp; no WhatsApp widget or tracking
+                script loads on this site. WhatsApp handles its service under its own{' '}
+                <Link to="https://www.whatsapp.com/legal/privacy-policy">privacy policy</Link>.
+              </p>
+              <p>
+                I receive your message and the contact information WhatsApp makes available to me, and keep the
+                conversation in WhatsApp. I use and retain it for the same inquiry purposes and periods described below.
+                Please leave out passwords and customer or payment details. You can email me instead.
+              </p>
+            </section>
+
+            <section>
               <h2>What the contact form collects</h2>
               <p>
                 Every inquiry asks for a name, email address, and topic. Automation inquiries ask for a high-level
@@ -155,8 +169,8 @@ export default function Privacy() {
               <h2>Why I use an inquiry</h2>
               <p>
                 I use the message to understand the question, assess whether the work appears to fit, reply, and keep
-                the resulting conversation in my business mailbox. Submitting does not create an account, schedule a
-                meeting, or add anyone to a newsletter or marketing list.
+                the resulting conversation in my business mailbox or WhatsApp. Submitting does not create an account,
+                schedule a meeting, or add anyone to a newsletter or marketing list.
               </p>
               <p>
                 Where European data-protection law applies, I rely on steps requested before a possible contract for a
@@ -199,9 +213,9 @@ export default function Privacy() {
               <p>
                 I keep inquiry correspondence while it is needed to reply, assess fit, continue a conversation you
                 requested, meet an agreed or legal record-keeping duty, or handle a possible claim. At least once each
-                calendar year, I review inquiries that did not lead to work and delete active-mailbox copies that are no
-                longer needed. If an inquiry leads to client work, the later agreement and applicable financial or legal
-                duties determine the relevant records and retention.
+                calendar year, I review inquiries that did not lead to work and delete inquiry copies I control that are
+                no longer needed. If an inquiry leads to client work, the later agreement and applicable financial or
+                legal duties determine the relevant records and retention.
               </p>
             </section>
 
