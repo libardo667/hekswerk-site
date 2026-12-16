@@ -18,21 +18,20 @@
 // genuinely varies. Two numbers make a reader ask which one applies and start negotiating
 // before they have written. The live copy already does this correctly: "Most Operations
 // Automation Sprints start at ..." and "generally starts at ...".
-const workflowScopingPrice = '$750';
-const standardSprintPrice = '$6,000';
-const customWorkStartingPrice = '$12,000';
+const workflowScopingPrice = '€750';
+const standardSprintPrice = '€5,500';
+const customWorkStartingPrice = '€11,000';
 const customWorkPrice = `${customWorkStartingPrice}+`;
-const partnershipPrice = '$1,800';
+const partnershipPrice = '€1,650';
 const partnershipHours = 8;
 
-// Not yet displayed. Publishes when the Netherlands price list goes live (business plan
-// section 4, phase 2).
+// Retained US reference pricing if a US-only price list is ever needed again.
 export const euroPrices = {
   scoping: '€750',
   sprint: '€5,500',
   customWork: '€11,000',
   partnership: '€1,650',
-  note: 'All euro prices exclude BTW.',
+  note: 'All euro prices exclude VAT.',
 };
 
 const pricing = {
@@ -70,14 +69,14 @@ const pricing = {
     name: 'Operations Automation Sprint',
     price: standardSprintPrice,
     title: 'Implement one agreed workflow',
-    statement: `Most Operations Automation Sprints start at ${standardSprintPrice}.`,
-    body: 'The ordinary sprint covers one primary workflow, usually across one to three client-controlled systems, from mapping and acceptance criteria through implementation, testing, deployment, a runbook, one handoff or training session, and 30 calendar days of bounded defect correction. The price is a starting point, not a claim that every project costs the same amount.',
+    statement: `Most Operations Automation Sprints start at ${standardSprintPrice} (excluding VAT).`,
+    body: 'The ordinary sprint covers one primary workflow, usually across one to three client-controlled systems, from mapping and acceptance criteria through implementation, testing, deployment, a runbook, one handoff or training session, and 30 calendar days of bounded defect correction. All prices exclude VAT. The price is a starting point, not a claim that every project costs the same amount.',
   },
   custom: {
     name: 'Custom integration or system',
     price: customWorkPrice,
     title: 'Scope higher-risk work separately',
-    statement: `Work requiring a custom service, database, migration, more than three meaningful systems, complex authentication or permissions, or materially greater implementation risk is separately scoped and generally starts at ${customWorkStartingPrice}.`,
+    statement: `Work requiring a custom service, database, migration, more than three meaningful systems, complex authentication or permissions, or materially greater implementation risk is separately scoped and generally starts at ${customWorkStartingPrice} (excluding VAT).`,
     conditions: [
       'A custom service, database, or migration.',
       'More than three meaningful systems.',
@@ -250,7 +249,7 @@ export const sprintContentsBrief = sprintScope.phases.flatMap((phase) => phase.b
 
 export const offer = {
   name: 'Operations Automation Sprint',
-  primaryStatement: "The Operations Automation Sprint is Hekswerk's primary commercial offer.",
+  primaryStatement: "The Operations Automation Sprint is Hekswerk's larger workflow automation offer.",
   shortDescription: 'A bounded build for one recurring internal workflow, deployed into systems the client controls.',
   audience:
     'It is for small, operations-heavy professional-service teams, generally 3 to 25 people, with one recurring internal workflow that can be named, bounded, tested, and handed off.',

@@ -15,8 +15,8 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
     <section class="page-hero">
       <div class="shell tech-hero">
         <div>
-          <span class="eyebrow">Hekswerk · Local tech help · The Hague</span>
-          <h1>Tech trouble?<br />Let’s figure it out.</h1>
+          <span class="eyebrow">Hekswerk · The Hague</span>
+          <h1>Local tech help.<br /><em class="tech-tagline">Like magic.</em></h1>
           <p class="hero-lede">
             I’m Levi. I help small businesses in The Hague with Wi-Fi, printers, card-reader connections and other
             everyday tech problems, including dealing with suppliers.
@@ -163,6 +163,15 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
     max-width: 760px;
     font-size: clamp(2.6rem, 5.2vw, 4.7rem);
     line-height: 1.08;
+  }
+
+  .tech-tagline {
+    color: var(--heks-gold);
+    font-style: italic;
+    font-variation-settings:
+      'opsz' 72,
+      'SOFT' 80,
+      'WONK' 1;
   }
 
   .tech-help .hero-lede {

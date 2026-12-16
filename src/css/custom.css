@@ -821,14 +821,14 @@ h3 {
 
 .project-example-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
-  margin-top: 3rem;
+  margin-top: 2.25rem;
 }
 
 .project-example-card {
-  min-height: 180px;
-  padding: clamp(1.4rem, 3vw, 2rem);
+  min-height: 136px;
+  padding: clamp(1.3rem, 2.6vw, 1.8rem);
   border: 1px solid var(--heks-hairline);
   border-radius: 18px;
   background: var(--heks-panel);
@@ -2444,5 +2444,75 @@ main p a:not(.button):not(.text-link) {
   .brief-proof,
   .brief-footer {
     break-inside: avoid;
+  }
+}
+
+.tech-tagline {
+  color: var(--heks-gold);
+  font-style: italic;
+  font-variation-settings:
+    'opsz' 72,
+    'SOFT' 80,
+    'WONK' 1;
+}
+
+.work-questions {
+  margin-top: 2rem;
+}
+
+.work-questions details {
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--heks-hairline);
+}
+
+.work-questions details:last-child {
+  border-bottom: 1px solid var(--heks-hairline);
+}
+
+.work-questions summary {
+  cursor: pointer;
+  color: var(--heks-cream);
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.work-questions details p,
+.work-questions details ul {
+  margin: 0.9rem 0 0;
+  color: var(--heks-muted);
+}
+
+.work-questions details ul {
+  padding-left: 1.25rem;
+}
+
+.work-questions details li + li {
+  margin-top: 0.4rem;
+}
+
+.work-method-note {
+  margin-top: 1.5rem;
+  color: var(--heks-muted);
+  font-size: 0.95rem;
+}
+
+.lane-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.offer-lane-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+@media (max-width: 900px) {
+  .offer-lane-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

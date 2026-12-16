@@ -9,9 +9,9 @@ const routes = [
   {
     route: '/',
     file: 'index.html',
-    title: 'Operations automation for professional-service teams | Hekswerk',
+    title: 'Local tech help and workflow automation in The Hague | Hekswerk',
     description:
-      "The Operations Automation Sprint is Hekswerk's primary commercial offer. A bounded build for one recurring internal workflow, deployed into systems the client controls.",
+      'Friendly local tech help for small businesses in The Hague (€95 + VAT), plus bounded workflow automation when a recurring process needs a bigger fix.',
   },
   {
     route: '/tech-help',
@@ -254,8 +254,7 @@ const researchHtml = htmlForRoute('/research');
 for (const phrase of [
   'Do not send passwords',
   'narrowly scoped credentials',
-  'Access is revoked or transferred',
-  'The EU AI Act and European data-protection law are separate checks',
+  'revoked or transferred at handoff',
   'Hekswerk does not certify EU AI Act or privacy compliance',
 ]) {
   expectIncludes(workHtml, phrase, `/work data handling: ${phrase}`);
@@ -263,21 +262,15 @@ for (const phrase of [
 
 const homeText = textFromHtml(homeHtml);
 const workText = textFromHtml(workHtml);
-for (const phrase of [
-  'Most Operations Automation Sprints start at $6,000.',
-  'Paid Workflow Scoping is $750 when the workflow needs more definition',
-  'the scoping fee is credited toward an accepted build',
-]) {
-  expectIncludes(homeText, phrase, `/: pricing: ${phrase}`);
+for (const phrase of ['Local tech help.', 'Like magic.', '€95 + VAT', 'From €5,500']) {
+  expectIncludes(homeText, phrase, `/: offer summary: ${phrase}`);
 }
 for (const phrase of [
-  '$6,000',
-  '$750 paid Workflow Scoping',
-  '$12,000+ custom integration or system work',
-  'Workflow Scoping does not include implementation.',
-  'the full $750 scoping fee is credited toward that build',
-  'the client does not pay $750 on top of the accepted build price',
-  'Sending an initial inquiry remains free.',
+  '€5,500',
+  '€750',
+  '€11,000+',
+  'Sending an initial inquiry is free.',
+  'credited in full toward an accepted build',
 ]) {
   expectIncludes(workText, phrase, `/work pricing: ${phrase}`);
 }
@@ -323,8 +316,8 @@ for (const retiredPricingFragment of [
   }
 }
 for (const {route} of routes.filter(({route}) => !['/', '/work', '/work/brief'].includes(route))) {
-  if (!['/', '/work', '/work/brief'].includes(englishPath(route)) && htmlForRoute(route).includes('$750'))
-    fail(`${route}: $750 appears outside paid Workflow Scoping`);
+  if (!['/', '/work', '/work/brief'].includes(englishPath(route)) && htmlForRoute(route).includes('€750'))
+    fail(`${route}: €750 appears outside paid Workflow Scoping`);
 }
 
 // --------------------------------------------------------------------------------------

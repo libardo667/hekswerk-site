@@ -3,9 +3,9 @@ import {expectKeyboardFocus} from './helpers';
 
 test('a nearby business can find the offer, understand the fee and start an email inquiry', async ({page}) => {
   await page.goto('/');
-  await page.getByRole('link', {name: 'See local tech help'}).click();
+  await page.getByRole('link', {name: 'See local tech help'}).first().click();
   await expect(page).toHaveURL(/\/tech-help$/);
-  await expect(page.getByRole('heading', {level: 1})).toHaveText('Tech trouble?Let’s figure it out.');
+  await expect(page.getByRole('heading', {level: 1})).toHaveText('Local tech help.Like magic.');
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://www.hekswerk.com/tech-help');
 
   const price = page.getByRole('complementary', {name: 'A first session'});
@@ -98,10 +98,11 @@ test('English and Dutch visitors can open the correct WhatsApp chat without Java
         body: '<p>Intercepted chat link; no message sent.</p>',
       });
     });
-    for (const [path, label, languages, hours, question, limitation] of [
+    for (const [path, label, tagline, languages, hours, question, limitation] of [
       [
         '/tech-help',
         'WhatsApp Levi',
+        'Like magic.',
         'I speak Dutch and English.',
         'Messages welcome anytime; I reply during business hours.',
         'What if it isn’t fixed in the session?',
@@ -110,6 +111,7 @@ test('English and Dutch visitors can open the correct WhatsApp chat without Java
       [
         '/nl/tech-help',
         'Stuur Levi een WhatsAppje',
+        'Net magie.',
         'Ik spreek Nederlands en Engels.',
         'Je kunt altijd een bericht sturen; ik antwoord tijdens kantooruren.',
         'Wat als het probleem niet is opgelost?',
@@ -118,6 +120,7 @@ test('English and Dutch visitors can open the correct WhatsApp chat without Java
     ]) {
       await page.goto(path);
       await page.evaluate(() => document.fonts.ready);
+      await expect(page.getByRole('heading', {level: 1})).toContainText(tagline);
       await expect(page.getByText(languages, {exact: true})).toBeVisible();
       await expect(page.getByText(hours, {exact: true})).toBeVisible();
       await expect(page.getByRole('link', {name: '+31 6 3300 3077', exact: true})).toHaveAttribute(

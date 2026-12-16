@@ -97,41 +97,36 @@ test('conversion events contain only the approved aggregate dimensions', async (
 
 test('homepage commercial and research paths resolve', async ({page}) => {
   await page.goto('/');
-  await page.getByRole('link', {name: 'View the Operations Automation Sprint'}).click();
+  await page.getByRole('link', {name: 'See local tech help'}).first().click();
+  await expect(page).toHaveURL(/\/tech-help$/);
+
+  await page.goto('/');
+  await page.getByRole('link', {name: 'Workflow automation', exact: true}).click();
   await expect(page).toHaveURL(/\/work$/);
 
   await page.goto('/');
-  await page.getByRole('link', {name: 'Explore EvoGen and KAE'}).click();
-  await expect(page).toHaveURL(/\/#research$/);
-  await expect(page.locator('#research')).toBeInViewport();
-
-  await page.getByRole('link', {name: 'Start an automation inquiry'}).click();
+  await page.getByRole('link', {name: 'Start an inquiry'}).click();
   await expect(page).toHaveURL(/\/contact\?topic=automation&source=direct$/);
 });
 
 test('work pricing distinguishes inquiry, scoping, the sprint, and custom work', async ({page}) => {
   await page.goto('/work');
   const summary = page.locator('.offer-summary');
-  await expect(summary.locator('strong')).toHaveText('$6,000');
-  await expect(summary.getByText('$750 paid Workflow Scoping')).toBeVisible();
-  await expect(summary.getByText('$12,000+ custom integration or system work')).toBeVisible();
-  await summary.getByRole('link', {name: 'See how pricing works'}).click();
-  await expect(page).toHaveURL(/\/work#pricing$/);
+  await expect(summary.locator('strong')).toHaveText('€5,500');
+  await expect(summary.getByText('€750 optional scoping')).toBeVisible();
+  await expect(summary.getByText('€11,000+ custom multi-system builds')).toBeVisible();
+  await summary.getByRole('link', {name: 'Read the 1-page printable brief'}).click();
+  await expect(page).toHaveURL(/\/work\/brief$/);
 
+  await page.goto('/work');
   const pricing = page.locator('#pricing');
-  await expect(pricing.locator('.pricing-step .eyebrow')).toHaveText([
-    'Initial inquiry',
-    'Paid Workflow Scoping',
-    'Operations Automation Sprint',
-    'Custom integration or system',
-  ]);
-  await expect(pricing.getByText('Sending an initial inquiry remains free.').first()).toBeVisible();
-  await expect(pricing.getByText('Workflow Scoping does not include implementation.')).toBeVisible();
-  await expect(pricing.getByText('the full $750 scoping fee is credited toward that build')).toBeVisible();
+  await pricing.getByText('How does pricing work?', {exact: true}).click();
+  await expect(pricing.getByText('Sending an initial inquiry is free.', {exact: false})).toBeVisible();
   await expect(
-    pricing.locator('.pricing-step').filter({hasText: 'Operations Automation Sprint'}).locator('strong'),
-  ).toHaveText('$6,000');
-  await expect(pricing.getByText('generally starts at $12,000.').first()).toBeVisible();
+    pricing.getByText('credited in full toward an accepted build within 30 days', {exact: false}),
+  ).toBeVisible();
+  await expect(pricing.getByText('Standard sprints start at €5,500 (excl. VAT).', {exact: false})).toBeVisible();
+  await expect(pricing.getByText('Larger custom systems start at €11,000+ (excl. VAT).', {exact: false})).toBeVisible();
 
   await page.getByRole('link', {name: 'Start an automation inquiry'}).first().click();
   await expect(page).toHaveURL(/\/contact\?topic=automation&source=direct$/);
@@ -143,7 +138,7 @@ test('referral brief is self-contained and print-ready', async ({page}) => {
 
   await expect(brief.getByRole('heading', {level: 1})).toHaveText('Make the manual chain reliable.');
   await expect(brief.locator('.brief-example')).toHaveCount(4);
-  await expect(brief.locator('.brief-price strong')).toHaveText('$6,000');
+  await expect(brief.locator('.brief-price strong')).toHaveText('€5,500');
   await expect(
     brief.getByText('Your accounts, credentials, data, documentation, and resulting system stay yours.'),
   ).toBeVisible();
@@ -233,11 +228,10 @@ test('privacy page exposes the actual collection, processors, deletion, and rela
 
 test('work page states the AI scoping and legal-advice boundaries', async ({page}) => {
   await page.goto('/work#responsible-automation');
+  await page.getByText('What about EU AI Act or regulated workflows?', {exact: true}).click();
   await expect(
-    page.getByRole('heading', {name: 'Classify the responsibility before choosing the technology'}),
+    page.getByText('Hekswerk does not certify EU AI Act or privacy compliance', {exact: false}),
   ).toBeVisible();
-  await expect(page.getByText('The EU AI Act and European data-protection law are separate checks')).toBeVisible();
-  await expect(page.getByText('Hekswerk does not certify EU AI Act or privacy compliance')).toBeVisible();
 });
 
 for (const route of publicRoutes) {
@@ -304,9 +298,9 @@ test('keyboard focus is visible across navigation, actions, links, and controls'
   await page.goto('/');
   await expectKeyboardFocus(page, page.getByRole('link', {name: 'Contract Work'}));
   await page.goto('/');
-  await expectKeyboardFocus(page, page.getByRole('link', {name: 'View the Operations Automation Sprint'}));
+  await expectKeyboardFocus(page, page.getByRole('link', {name: 'See local tech help'}).first());
   await page.goto('/');
-  await expectKeyboardFocus(page, page.getByRole('link', {name: 'Review scope, fit, and pricing'}));
+  await expectKeyboardFocus(page, page.getByRole('link', {name: 'Review selected work'}));
   await page.goto('/contact');
   await expectKeyboardFocus(page, page.getByRole('textbox', {name: 'Name'}));
 });
@@ -315,9 +309,9 @@ test('primary, outline, and text links retain readable interactive states', asyn
   test.skip(testInfo.project.name.startsWith('mobile'), 'desktop pointer and keyboard states');
   await page.goto('/');
   const targets = [
-    page.getByRole('link', {name: 'View the Operations Automation Sprint'}),
-    page.getByRole('link', {name: 'Explore EvoGen and KAE'}),
-    page.getByRole('link', {name: 'Review scope, fit, and pricing'}),
+    page.getByRole('link', {name: 'See local tech help'}).first(),
+    page.getByRole('link', {name: 'Workflow automation', exact: true}),
+    page.getByRole('link', {name: 'Review selected work'}),
   ];
   for (const target of targets) {
     expect(await contrastRatio(target)).toBeGreaterThanOrEqual(4.5);

@@ -16,7 +16,7 @@ test('homepage discloses AI-assisted, human-accountable delivery', async ({page}
 
 test('work page states how the work is built and the AI data boundary', async ({page}) => {
   await page.goto('/work');
-  await expect(page.getByText('How the work is built', {exact: false}).first()).toBeVisible();
+  await page.getByText('How do you use AI and handle private data?', {exact: true}).click();
   await expect(
     page.getByText('I do not send your passwords, production data, or confidential records to AI tools', {
       exact: false,

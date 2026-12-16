@@ -143,9 +143,9 @@ export default {
   'Local tech help in The Hague | Hekswerk': 'Lokale IT-hulp in Den Haag | Hekswerk',
   'Friendly tech help for small businesses in The Hague. Troubleshooting, practical fixes and help with suppliers. First session: €95 plus VAT for up to one hour.':
     'Praktische IT-hulp voor kleine bedrijven in Den Haag. Problemen uitzoeken, oplossingen proberen en helpen met leveranciers. Eerste afspraak: €95 excl. btw voor maximaal één uur.',
-  'Hekswerk · Local tech help · The Hague': 'Hekswerk · Lokale IT-hulp · Den Haag',
-  'Tech trouble?': 'Technisch probleem?',
-  'Let’s figure it out.': 'We zoeken het uit.',
+  'Hekswerk · The Hague': 'Hekswerk · Den Haag',
+  'Local tech help.': 'Lokale IT-hulp.',
+  'Like magic.': 'Net magie.',
   'I’m Levi. I help small businesses in The Hague with Wi-Fi, printers, card-reader connections and other everyday tech problems, including dealing with suppliers.':
     'Ik ben Levi. Ik help kleine bedrijven in Den Haag met wifi, printers, verbindingen van pinapparaten en andere dagelijkse IT-problemen, ook in het contact met leveranciers.',
   'I speak Dutch and English.': 'Ik spreek Nederlands en Engels.',
@@ -1020,4 +1020,136 @@ export default {
   'Sending your inquiry...': 'Je aanvraag wordt verstuurd...',
   'Sending...': 'Bezig met versturen...',
   'Thank you. Your inquiry has been sent.': 'Bedankt. Je aanvraag is verstuurd.',
+  'Local tech help and workflow automation in The Hague | Hekswerk':
+    'Lokale IT-hulp en procesautomatisering in Den Haag | Hekswerk',
+  'Friendly local tech help for small businesses in The Hague (€95 + VAT), plus bounded workflow automation when a recurring process needs a bigger fix.':
+    'Praktische lokale IT-hulp voor kleine bedrijven in Den Haag (€95 excl. btw), en afgebakende procesautomatisering wanneer een terugkerend werkproces een grotere oplossing vraagt.',
+  'Hekswerk · Local tech help & automation · The Hague': 'Hekswerk · Lokale IT-hulp en automatisering · Den Haag',
+  'I’m Levi. I help small businesses in The Hague with everyday tech trouble like Wi-Fi, printers, card readers, accounts, and suppliers, and build reliable automations when a recurring workflow needs a bigger fix.':
+    'Ik ben Levi. Ik help kleine bedrijven in Den Haag met dagelijkse IT-problemen zoals wifi, printers, pinapparaten, accounts en leveranciers, en bouw betrouwbare automatiseringen wanneer een terugkerend werkproces een grotere oplossing vraagt.',
+  'See workflow automation': 'Bekijk procesautomatisering',
+  'How Hekswerk works': 'Zo werkt Hekswerk',
+  'Local tech help (€95 + VAT)': 'Lokale IT-hulp (€95 + btw)',
+  'Dutch & English · By appointment': 'Nederlands en Engels · Op afspraak',
+  'Clear scope, client-owned': 'Duidelijke afbakening, eigen beheer',
+  'Two ways to work together': 'Twee manieren om samen te werken',
+  'Start with one problem, or automate a bigger workflow':
+    'Begin met één probleem, of automatiseer een groter werkproces',
+  'Most local relationships start with a practical one-hour session. When a recurring back-office workflow outgrows quick fixes, we can scope a bounded automation build.':
+    'De meeste samenwerkingen beginnen met een praktische afspraak van één uur. Groeit een terugkerend kantoorproces een kleine oplossing voorbij, dan bakenen we een gerichte automatisering af.',
+  'Step 1 · Small businesses in The Hague': 'Stap 1 · Kleine bedrijven in Den Haag',
+  'Hands-on help with Wi-Fi, printers, card-reader connections, business apps, and supplier support. A first session is €95 + VAT for up to one hour, with a short written recap and a one-week check-in.':
+    'Praktische hulp met wifi, printers, pinapparaten, zakelijke apps en contact met leveranciers. Een eerste afspraak kost €95 excl. btw voor maximaal één uur, inclusief een korte samenvatting en een check na een week.',
+  'Step 2 · Larger workflow builds': 'Stap 2 · Grotere automatiseringen',
+  'Most Operations Automation Sprints start at €5,500 (excluding VAT). Paid Workflow Scoping is €750 when the workflow needs more definition, and the scoping fee is credited toward an accepted build.':
+    'De meeste Automatiseringssprints beginnen vanaf €5.500 (excl. btw). Betaalde Procesverkenning kost €750 als een werkproces eerst scherper moet worden afgebakend, en dit bedrag wordt verrekend bij een geaccepteerde bouwopdracht.',
+  'Tech trouble in The Hague, or a workflow that needs fixing?':
+    'IT-probleem in Den Haag, of een werkproces dat beter kan?',
+  'Start with a €95 + VAT local tech help session, or send a note about a recurring internal workflow you want automated.':
+    'Begin met een lokale IT-afspraak van €95 excl. btw, of stuur een bericht over een terugkerend intern proces dat je wilt automatiseren.',
+  'Operations Automation Sprint · Larger workflow builds': 'Automatiseringssprint · Grotere werkprocessen',
+  'When a manual process across email, forms, spreadsheets, or follow-ups outgrows quick fixes, a bounded sprint turns it into a tested workflow your team owns. Looking for a smaller one-hour fix in The Hague first? Start with Local tech help (€95 + VAT).':
+    'Wanneer handmatig werk over e-mail, formulieren, spreadsheets of opvolging een snelle oplossing ontgroeit, maakt een afgebakende sprint er een getest proces van dat jouw team zelf beheert. Eerst een kleiner probleem van één uur in Den Haag oplossen? Begin met lokale IT-hulp (€95 excl. btw).',
+  'Need a quick local fix?': 'Eerst een kleine klus in Den Haag?',
+  'Standard sprint starting price (excl. VAT)': 'Richtprijs standaardsprint (excl. btw)',
+  'Most Operations Automation Sprints start at €5,500 (excluding VAT).':
+    'De meeste Automatiseringssprints beginnen vanaf €5.500 (excl. btw).',
+  'How a sprint runs': 'Zo verloopt een sprint',
+  'Four stages from current process to owned handoff': 'Vier stappen van huidig proces naar eigen beheer',
+  'Pricing (excluding VAT)': 'Tarieven (excl. btw)',
+  'The ordinary sprint covers one primary workflow, usually across one to three client-controlled systems, from mapping and acceptance criteria through implementation, testing, deployment, a runbook, one handoff or training session, and 30 calendar days of bounded defect correction. All prices exclude VAT. The price is a starting point, not a claim that every project costs the same amount.':
+    'Een gewone sprint richt zich op één hoofdproces over meestal één tot drie systemen in eigen beheer, van inventarisatie en acceptatiecriteria tot bouw, testen, oplevering, handleiding, één overdrachtssessie en 30 kalenderdagen herstel van fouten binnen de afspraak. Alle prijzen zijn excl. btw. De prijs is een startpunt, geen vaste prijs voor elk project.',
+  'Work requiring a custom service, database, migration, more than three meaningful systems, complex authentication or permissions, or materially greater implementation risk is separately scoped and generally starts at €11,000 (excluding VAT).':
+    'Werk met een maatwerkdienst, database, migratie, meer dan drie belangrijke systemen, complexe authenticatie of rechten, of merkbaar hoger uitvoeringsrisico wordt apart begroot en begint doorgaans vanaf €11.000 (excl. btw).',
+  'What does paid Workflow Scoping (€750) include?': 'Wat zit er in een betaalde Procesverkenning (€750)?',
+  'If the client accepts the resulting build proposal within 30 calendar days, the full €750 scoping fee is credited toward that build.':
+    'Accepteert de klant het bouwvoorstel binnen 30 kalenderdagen, dan wordt het volledige bedrag van €750 verrekend met de bouwopdracht.',
+  'The credit means the client does not pay €750 on top of the accepted build price.':
+    'Door die verrekening betaalt de klant de €750 niet boven op de geaccepteerde bouwprijs.',
+  'When does custom scoping (€11,000+) apply?': 'Wanneer geldt maatwerk (€11.000+)?',
+  'Fit and boundaries': 'Geschiktheid en grenzen',
+  'Every sprint ends with a client-owned system, clear documentation, and explicit limits around data, access, and compliance.':
+    'Elke sprint eindigt met een systeem in eigen beheer, duidelijke documentatie en heldere grenzen rond gegevens, toegang en regelgeving.',
+  'How the work is built: AI-assisted, human-accountable': 'Hoe ik bouw: met AI-hulp, zelf verantwoordelijk',
+  'Ownership, support, and when the sprint ends': 'Eigendom, ondersteuning en wanneer de sprint eindigt',
+  'The client owns the accounts, credentials, documentation, and resulting system. Hekswerk is not a required hosting layer, subscription, or permanent operator.':
+    'De klant blijft eigenaar van accounts, inloggegevens, documentatie en het opgeleverde systeem. Hekswerk is geen verplichte hostinglaag, abonnement of vaste beheerder.',
+  'The sprint ends.': 'De sprint heeft een duidelijk einde.',
+  'Data, credentials, and access boundaries': 'Gegevens, inloggegevens en toegang',
+  'When automation includes AI: classify the responsibility before choosing the technology':
+    'Als een proces AI gebruikt: eerst verantwoordelijkheid afbakenen, dan pas techniek kiezen',
+  'Paid Workflow Scoping is €750': 'Betaalde Procesverkenning kost €750',
+  '€5,500': '€5.500',
+  '€750': '€750',
+  '€11,000+': '€11.000+',
+  'I’m Levi. I help small businesses in The Hague with everyday tech trouble, and build reliable automations when a bigger workflow needs fixing.':
+    'Ik ben Levi. Ik help kleine bedrijven in Den Haag met dagelijkse IT-problemen, en bouw betrouwbare automatiseringen wanneer een groter werkproces een oplossing vraagt.',
+  '€95 + VAT · First hour': '€95 + btw · Eerste uur',
+  'Dutch & English': 'Nederlands & Engels',
+  'By appointment': 'Op afspraak',
+  'How I can help': 'Waarbij ik help',
+  Services: 'Diensten',
+  'Three ways to work together': 'Drie manieren om samen te werken',
+  'The Hague · €95 + VAT': 'Den Haag · €95 + btw',
+  'Wi-Fi, printers, card-reader connections, business apps, and supplier support. Start with one problem for up to an hour.':
+    'Wifi, printers, pinapparaten, zakelijke apps en contact met leveranciers. Begin met één probleem voor maximaal een uur.',
+  'Larger builds · From €5,500': 'Grotere projecten · Vanaf €5.500',
+  'Turn one recurring process across email, forms, or spreadsheets into a tested system your team owns.':
+    'Zet één terugkerend proces over e-mail, formulieren of spreadsheets om in een getest systeem in eigen beheer.',
+  'Start an inquiry': 'Stuur een bericht',
+  'Relocation · Pilot': 'Verhuizing · Pilot',
+  'Moving to the Netherlands?': 'Verhuizen naar Nederland?',
+  'Practical household relocation coordination, built from our own move from the US to The Hague.':
+    'Praktische coördinatie voor een internationale verhuizing, opgebouwd vanuit onze eigen verhuizing naar Den Haag.',
+  'See relocation planning': 'Bekijk verhuisplanning',
+  'Background and open work': 'Achtergrond en open projecten',
+  Background: 'Achtergrond',
+  'Inspectable work, clear boundaries': 'Inzichtelijk werk, heldere grenzen',
+  'Technical background': 'Technische achtergrond',
+  'Paid work in AI evaluation, Python code review, and healthcare operations automation (Python, Excel VBA, Power BI).':
+    'Betaald werk in AI-evaluatie, Python-codereview en procesautomatisering in de zorg (Python, Excel VBA, Power BI).',
+  'Open engineering & research': 'Open ontwikkeling en onderzoek',
+  'Public repositories': 'Openbare codebases',
+  'EvoGen, Kenshi Agent Environment, and WorldWeaver: independent systems research, separate from client services.':
+    'EvoGen, Kenshi Agent Environment en WorldWeaver: onafhankelijk systeemonderzoek, los van klantopdrachten.',
+  'Explore research': 'Bekijk onderzoek',
+  'Hekswerk · Workflow automation': 'Hekswerk · Procesautomatisering',
+  'When a manual process across email, forms, spreadsheets, or follow-ups outgrows quick fixes, I build a tested automation your team owns.':
+    'Wanneer handmatig werk over e-mail, formulieren, spreadsheets of opvolging een snelle oplossing ontgroeit, bouw ik een geteste automatisering in eigen beheer.',
+  'Need a 1-hour local fix?': 'Eerst 1 uur lokale hulp nodig?',
+  'Starting price (excl. VAT)': 'Startprijs (excl. btw)',
+  'One workflow across 1 to 3 systems, tested and handed off.':
+    'Eén werkproces over 1 tot 3 systemen, getest en overgedragen.',
+  'optional scoping (credited toward the build)': 'optionele verkenning (verrekend met de bouw)',
+  'custom multi-system builds': 'maatwerk over meerdere systemen',
+  'Read the 1-page printable brief': 'Lees de printbare samenvatting (1 pagina)',
+  Examples: 'Voorbeelden',
+  'What a sprint can automate': 'Wat een sprint kan automatiseren',
+  'How it works': 'Zo werkt het',
+  'From manual chain to owned system': 'Van handmatige keten naar eigen systeem',
+  'Key details': 'Belangrijkste afspraken',
+  'Pricing, ownership, and boundaries': 'Tarieven, eigendom en grenzen',
+  'Full terms and acceptance criteria go into your written proposal before any paid work starts. You can also read the':
+    'Volledige voorwaarden en acceptatiecriteria komen in je schriftelijke voorstel voordat betaald werk start. Je kunt ook de',
+  '1-page printable brief': 'printbare samenvatting van 1 pagina lezen',
+  'How does pricing work?': 'Hoe werken de tarieven?',
+  'Sending an initial inquiry is free. If a workflow needs mapping before a fixed quote, optional Workflow Scoping is €750 (excl. VAT) and is credited in full toward an accepted build within 30 days.':
+    'Een eerste bericht is gratis. Als een proces eerst in kaart moet worden gebracht voor een vaste offerte, kost een optionele Procesverkenning €750 (excl. btw) en wordt dat bedrag volledig verrekend bij een geaccepteerde opdracht binnen 30 dagen.',
+  'Standard sprints start at €5,500 (excl. VAT). Larger custom systems start at €11,000+ (excl. VAT).':
+    'Standaardsprints beginnen vanaf €5.500 (excl. btw). Grotere maatwerksystemen beginnen vanaf €11.000+ (excl. btw).',
+  'Who owns the finished system?': 'Van wie is het opgeleverde systeem?',
+  'You do. Accounts, credentials, code, and documentation stay in systems you control. The sprint ends after handoff and 30 days of in-scope defect correction, with no hidden subscription or retainer.':
+    'Van jou. Accounts, inloggegevens, code en documentatie blijven in systemen die je zelf beheert. De sprint eindigt na overdracht en 30 dagen herstel binnen de afspraak, zonder verborgen abonnement.',
+  'How do you use AI and handle private data?': 'Hoe gebruik je AI en vertrouwelijke gegevens?',
+  'I build with AI coding agents under my direction and review, and I stand behind the result. I do not send your passwords, production data, or confidential records to AI tools.':
+    'Ik bouw met AI-codeeragents onder mijn eigen regie en controle, en sta in voor het resultaat. Ik deel geen wachtwoorden, productiegegevens of vertrouwelijke dossiers met AI-tools.',
+  'Do not send passwords or sensitive records in your initial message. Implementation uses narrowly scoped credentials that are revoked or transferred at handoff.':
+    'Stuur geen wachtwoorden of gevoelige dossiers in je eerste bericht. Tijdens de bouw gebruik ik strikt beperkte toegang die bij overdracht wordt ingetrokken of overgedragen.',
+  'What about EU AI Act or regulated workflows?': 'Hoe zit het met de EU AI Act of gevoelige data?',
+  'If a workflow involves AI or regulated data, we check roles and requirements before building. Hekswerk does not certify EU AI Act or privacy compliance and does not replace legal advice.':
+    'Als een proces AI of gereguleerde gegevens raakt, bekijken we rollen en eisen vooraf. Hekswerk certificeert geen naleving van de EU AI Act of privacywetgeving en vervangt geen juridisch advies.',
+  'Start simple': 'Begin klein',
+  'Have a workflow you want off your plate?': 'Een werkproces dat je uit handen wilt geven?',
+  'Send a few sentences about what starts it, what tools it touches, and where it keeps breaking.':
+    'Stuur een paar zinnen over wat het proces start, welke tools erbij horen en waar het steeds misgaat.',
 };

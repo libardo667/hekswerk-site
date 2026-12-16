@@ -35,9 +35,7 @@ test('language switching keeps the page, query and anchor and navigation stays D
   await expect(page.locator('a[data-language="nl"]')).toHaveAttribute('href', '/nl/work?topic=automation#pricing');
   await page.locator('a[data-language="nl"]').click();
   await expect(page).toHaveURL(/\/nl\/work\?topic=automation#pricing$/);
-  await expect(
-    page.getByRole('heading', {name: 'Van een gratis vraag naar een verantwoord afgebakende oplossing'}),
-  ).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Tarieven, eigendom en grenzen'})).toBeVisible();
   if (testInfo.project.name.startsWith('mobile'))
     await page.getByRole('button', {name: 'Navigatiemenu openen'}).click();
   const nav = testInfo.project.name.startsWith('mobile')
@@ -113,7 +111,8 @@ test('Dutch reading and language selection work without JavaScript', async ({bro
     await page.goto('/tech-help');
     await page.locator('a[data-language="nl"]').click();
     await expect(page).toHaveURL(/\/nl\/tech-help$/);
-    await expect(page.getByRole('heading', {level: 1})).toContainText('Technisch probleem?');
+    await expect(page.getByRole('heading', {level: 1})).toContainText('Lokale IT-hulp.');
+    await expect(page.getByRole('heading', {level: 1})).toContainText('Net magie.');
     await expect(page.getByRole('link', {name: 'Mail Levi', exact: true})).toHaveAttribute('href', /^mailto:/);
     await page.goto('/nl/contact');
     await expect(page.locator('noscript p').filter({hasText: 'Dit formulier heeft JavaScript nodig.'})).toBeVisible();
