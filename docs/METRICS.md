@@ -2,7 +2,7 @@
 
 Status: implementation and weekly operating authority for the Hekswerk offer funnel.
 
-Last checked: 2026-08-12.
+Last checked: 2026-12-16.
 
 ## What this measures
 
@@ -13,13 +13,14 @@ bespoke analytics dashboard.
 
 The event contract is:
 
-| Event                       | When it is recorded                                                                    | What it answers                                              |
-| --------------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| `work_view`                 | The `/work` page runs its checked site script                                          | How many measured page views reached the offer               |
-| `selected_work_view`        | The `/work/selected-work` page runs its checked site script                            | How many measured page views reached the evidence page       |
-| `contact_cta_click`         | A visitor activates an internal link to `/contact`                                     | How many measured calls to action led toward contact         |
-| `automation_form_started`   | The automation intake is rendered on `/contact`                                        | How many measured visits reached the automation intake       |
-| `automation_form_submitted` | The intake Worker returns success for an automation submission whose honeypot is empty | How many automation inquiries the delivery provider accepted |
+| Event                    | When it is recorded                                                                 | What it answers                                          |
+| ------------------------ | ----------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| `tech_help_view`         | The `/tech-help` page runs its checked site script                                  | How many measured page views reached local tech help     |
+| `work_view`              | The `/work` page runs its checked site script                                       | How many measured page views reached workflow automation |
+| `relocation_view`        | The `/relocation` page runs its checked site script                                 | How many measured page views reached relocation planning |
+| `contact_cta_click`      | A visitor activates an internal link to `/contact`                                  | How many measured calls to action led toward contact     |
+| `inquiry_form_started`   | The `/contact` form mounts with the selected topic                                  | How many measured visits opened the contact form         |
+| `inquiry_form_submitted` | The intake Worker returns success for a form submission whose honeypot is empty     | How many inquiries the delivery provider accepted        |
 
 The submitted event is recorded only after the intake endpoint returns a successful HTTP response and the browser's
 honeypot value is empty. That proves provider acceptance for a non-honeypot submission, not guaranteed mailbox delivery
@@ -37,10 +38,10 @@ Every browser request to `POST /_metrics` contains exactly four strings:
 
 | Field    | Allowed value                                                                                |
 | -------- | -------------------------------------------------------------------------------------------- |
-| `event`  | One of the five event names above                                                            |
+| `event`  | One of the six event names above (plus legacy `automation_form_*` accepted during retention) |
 | `page`   | A fixed public route or the `other` bucket                                                   |
 | `source` | `direct`, `internal`, `outreach.<label>`, `referrer.<hostname>`, or a bounded `other` bucket |
-| `topic`  | `none`, `automation`, `research`, `general`, or `relocation`                                 |
+| `topic`  | `none`, `tech-help`, `automation`, `research`, `general`, or `relocation`                    |
 
 The Worker rejects extra keys, unknown values, cross-origin browser writes, non-JSON bodies, and bodies over 512
 bytes. It writes the dimensions in this order:

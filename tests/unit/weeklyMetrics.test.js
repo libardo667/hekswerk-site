@@ -10,40 +10,38 @@ describe('weekly metrics report', () => {
     expect(() => reportingDays(['--days=1;DROP TABLE'])).toThrow('--days must be a whole number from 1 through 90.');
   });
 
-  it('queries every conversion event with sampling-aware counts', () => {
+  it('queries every active and legacy conversion event with sampling-aware counts', () => {
     const query = weeklyQuery(7);
-    for (const event of [
-      'work_view',
-      'selected_work_view',
-      'contact_cta_click',
-      'automation_form_started',
-      'automation_form_submitted',
-    ]) {
+    for (const event of ['tech_help_view', 'work_view', 'relocation_view', 'contact_cta_click']) {
       expect(query).toContain(`blob1 = '${event}'`);
     }
+    expect(query).toContain("blob1 IN ('inquiry_form_started', 'automation_form_started')");
+    expect(query).toContain("blob1 IN ('inquiry_form_submitted', 'automation_form_submitted')");
     expect(query).toContain('SUM(if(');
     expect(query).toContain('_sample_interval');
     expect(query).toContain("INTERVAL '7' DAY");
     expect(query).toContain('FORMAT JSON');
   });
 
-  it('builds totals, source rows, and directional ratios', () => {
+  it('builds totals, source rows, and directional ratios across all three service offers', () => {
     const report = reportTables(
       [
         {
-          source: 'outreach.linkedin',
-          work_views: 8,
-          selected_work_views: 3,
-          contact_clicks: 4,
-          automation_intake_reaches: 2,
-          successful_inquiries: 1,
+          source: 'outreach.card',
+          tech_help_views: 12,
+          work_views: 4,
+          relocation_views: 2,
+          contact_clicks: 6,
+          intake_reaches: 4,
+          successful_inquiries: 2,
         },
         {
           source: 'direct',
+          tech_help_views: 0,
           work_views: 2,
-          selected_work_views: 1,
-          contact_clicks: 1,
-          automation_intake_reaches: 1,
+          relocation_views: 0,
+          contact_clicks: 4,
+          intake_reaches: 1,
           successful_inquiries: 0,
         },
       ],
@@ -51,15 +49,16 @@ describe('weekly metrics report', () => {
     );
     expect(report.totals).toEqual([
       {
-        'Work views': 10,
-        'Selected work': 4,
-        'Contact clicks': 5,
-        'Intake reached': 3,
-        'Successful inquiries': 1,
+        'Tech help views': 12,
+        'Work views': 6,
+        'Relocation views': 2,
+        'Contact clicks': 10,
+        'Intake reached': 5,
+        'Successful inquiries': 2,
       },
     ]);
     expect(report.rates).toEqual([
-      {'Work to contact': '50.0%', 'Contact to intake': '60.0%', 'Intake to success': '33.3%'},
+      {'Offer to contact': '50.0%', 'Contact to intake': '50.0%', 'Intake to success': '40.0%'},
     ]);
   });
 

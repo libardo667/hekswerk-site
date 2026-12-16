@@ -2,7 +2,7 @@
 
 Status: repository authority for the contact-form payload and the external Worker dependency.
 
-Last verified: 2026-08-12.
+Last verified: 2026-12-16.
 
 ## System boundary
 
@@ -36,31 +36,29 @@ The recovered active deployment had these verified properties:
 - Workers Logs and invocation logs enabled in the recovered dashboard deployment
 - Connected Git repository or external build configuration: none
 
-The audited Worker was deployed with Wrangler 4.121.0 on 2026-08-12. The current deployment keeps the exact named
-static-site review origin in the CORS allowlist and removes the retired attribution fields from normalization,
-validation, and email output. Cloudflare reports version `28209e53-1bca-4c7b-a07f-0d6593bbce0c`. The successful local
-`npm run worker:deploy` output is the evidence that this version came from the repository configuration.
+The audited Worker was redeployed with Wrangler 4.121.0 on 2026-12-16. The current deployment adds the `tech-help` form type and the `hekswerk-site-release` static-site review origin in the CORS allowlist while keeping retired attribution fields out of normalization, validation, and email output. Cloudflare reports version `bf985138-bdf6-47e4-aa6b-b19a2ebf4376`. The successful local `npm run worker:deploy` output is the evidence that this version came from the repository configuration.
 
 The repository deliberately preserves the verified compatibility date. Changing that date is a separate runtime
 upgrade and requires targeted testing against Cloudflare's compatibility changes.
 
 ## Browser contract
 
-The browser sends `schema_version: 2` and one of four `form_type` values:
+The browser sends `schema_version: 2` and one of five `form_type` values:
 
 | `form_type`  | Public topic                 | Required topic-specific fields                |
 | ------------ | ---------------------------- | --------------------------------------------- |
-| `automation` | Operations Automation Sprint | `repeating_process`, `sensitive_or_regulated` |
+| `tech-help`  | Local tech help (The Hague)  | `message` (`business_or_area` optional)       |
+| `automation` | Workflow automation          | `repeating_process`, `sensitive_or_regulated` |
+| `relocation` | Relocation planning          | `hardest_part`                                |
 | `research`   | Research collaboration       | `message`                                     |
 | `general`    | Something else               | `message`                                     |
-| `relocation` | Relocation planning          | `hardest_part`                                |
 
 Every version 2 payload also includes:
 
 | Field                  | Type    | Requirement and limit                                     |
 | ---------------------- | ------- | --------------------------------------------------------- |
 | `schema_version`       | number  | Must be `2`                                               |
-| `form_type`            | string  | One of the four values above                              |
+| `form_type`            | string  | One of the five values above                              |
 | `name`                 | string  | Required, at most 120 characters                          |
 | `email`                | string  | Required, syntactically validated, at most 200 characters |
 | `topic`                | string  | Public display label, at most 120 characters              |
@@ -85,7 +83,9 @@ Every version 2 payload also includes:
 | -------------- | ---------------------------------- |
 | `hardest_part` | Required, at most 3,000 characters |
 
-Research and general submissions have one required `message` of at most 5,000 characters.
+### Tech-help, research, and general fields
+
+Tech-help submissions accept an optional `business_or_area` of at most 200 characters and one required `message` of at most 5,000 characters. Research and general submissions have one required `message` of at most 5,000 characters.
 
 ## Browser-state boundary
 

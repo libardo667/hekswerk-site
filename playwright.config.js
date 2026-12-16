@@ -1,21 +1,12 @@
 import {defineConfig, devices} from '@playwright/test';
 
 const remoteBaseURL = process.env.PLAYWRIGHT_BASE_URL;
-const moveURL = 'http://127.0.0.1:4174/';
 const localServers = [];
 
 if (!remoteBaseURL) {
   localServers.push({
     command: 'node scripts/serve-build.mjs',
     url: 'http://127.0.0.1:4173/',
-  });
-}
-
-if (!process.env.PLAYWRIGHT_MOVE_URL) {
-  localServers.push({
-    command: 'node scripts/serve-build.mjs',
-    env: {PORT: '4174', SITE_BUILD_ROOT: 'build-move'},
-    url: moveURL,
   });
 }
 

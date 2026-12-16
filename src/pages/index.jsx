@@ -75,7 +75,7 @@ export default function Home() {
                 <h3>Moving to the Netherlands?</h3>
                 <p>Practical household relocation coordination, built from our own move from the US to The Hague.</p>
                 <div className="lane-card__actions">
-                  <Link className="text-link" to="https://move.hekswerk.com">
+                  <Link className="text-link" to="/relocation">
                     See relocation planning
                   </Link>
                 </div>
@@ -96,15 +96,15 @@ export default function Home() {
             </div>
             <div className="lane-grid">
               <article className="lane-card">
-                <span className="eyebrow">Selected work</span>
+                <span className="eyebrow">About Levi</span>
                 <h3>Technical background</h3>
                 <p>
                   Paid work in AI evaluation, Python code review, and healthcare operations automation (Python, Excel
                   VBA, Power BI).
                 </p>
                 <div className="lane-card__actions">
-                  <Link className="text-link" to="/work/selected-work">
-                    Review selected work
+                  <Link className="text-link" to="/about">
+                    About Levi and background
                   </Link>
                 </div>
               </article>

@@ -7,6 +7,32 @@ import {localizedPath, translate} from '../data/language';
 import {translateTree, useLanguage} from './Language';
 
 const endpoint = 'https://hekswerk-intake.levi-020.workers.dev/';
+const whatsappUrl = 'https://wa.me/31633003077';
+
+function TechHelpFields() {
+  const locale = useLanguage();
+  return translateTree(
+    <fieldset className="conditional-fields">
+      <legend>Local tech help</legend>
+      <p className="field-note">
+        Prefer WhatsApp? Message{' '}
+        <a href={whatsappUrl} rel="noreferrer">
+          +31 6 3300 3077
+        </a>{' '}
+        directly, or send a short note below.
+      </p>
+      <label>
+        Business or neighborhood <span className="field-optional">Optional</span>
+        <input name="business_or_area" autoComplete="organization" />
+      </label>
+      <label>
+        What is not working, and when are you available?
+        <textarea name="message" rows="4" required />
+      </label>
+    </fieldset>,
+    locale,
+  );
+}
 
 function AutomationFields() {
   const locale = useLanguage();
@@ -14,7 +40,7 @@ function AutomationFields() {
     <fieldset className="conditional-fields">
       <legend>About the workflow</legend>
       <p className="field-note">
-        Plain language is useful. Describe the work as it happens now rather than trying to design the solution.
+        Plain language is fine. Describe what happens now rather than trying to design the solution.
       </p>
       <label>
         Organization <span className="field-optional">Optional</span>
@@ -28,36 +54,6 @@ function AutomationFields() {
         What tools or systems are involved? <span className="field-optional">Optional</span>
         <input name="systems_involved" placeholder="For example: email, forms, spreadsheets, a CRM, or documents" />
       </label>
-      <label>
-        What currently takes too long, gets missed, or fails? <span className="field-optional">Optional</span>
-        <textarea name="current_problem" rows="3" />
-      </label>
-      <div className="field-grid">
-        <label>
-          Approximate frequency <span className="field-optional">Optional</span>
-          <select name="approximate_frequency" defaultValue="">
-            <option value="">Choose one</option>
-            <option value="Several times a day">Several times a day</option>
-            <option value="Daily">Daily</option>
-            <option value="Several times a week">Several times a week</option>
-            <option value="Weekly">Weekly</option>
-            <option value="Monthly">Monthly</option>
-            <option value="Less often or irregular">Less often or irregular</option>
-            <option value="Not sure">Not sure</option>
-          </select>
-        </label>
-        <label>
-          Desired timing <span className="field-optional">Optional</span>
-          <select name="desired_timing" defaultValue="">
-            <option value="">Choose one</option>
-            <option value="As soon as practical">As soon as practical</option>
-            <option value="Within one month">Within one month</option>
-            <option value="Within three months">Within three months</option>
-            <option value="Later this year">Later this year</option>
-            <option value="Exploring for now">Exploring for now</option>
-          </select>
-        </label>
-      </div>
       <label>
         Does this workflow involve sensitive or regulated information?
         <select name="sensitive_or_regulated" defaultValue="" required>
@@ -83,12 +79,12 @@ function RelocationFields() {
     <fieldset className="conditional-fields">
       <legend>About the move</legend>
       <p className="field-note">
-        Keep this high-level. A city or country and approximate timing are enough if they matter. Do not include an
-        address, identity number, immigration file, medical detail, legal document, or financial record.
+        Keep this high-level. Where you are moving from and to, plus rough timing, are plenty. Do not include an
+        address, identity number, immigration file, medical detail, or financial record.
       </p>
       <label>
         What would you like help with?
-        <textarea name="message" rows="5" required />
+        <textarea name="message" rows="4" required />
       </label>
     </fieldset>,
     locale,
@@ -102,7 +98,7 @@ function MessageField({topic}) {
   return translateTree(
     <label>
       {prompt}
-      <textarea name="message" rows="6" required />
+      <textarea name="message" rows="5" required />
     </label>,
     locale,
   );
@@ -118,7 +114,7 @@ export default function ContactForm() {
   const [selectedTopic, setSelectedTopic] = useState(null);
   const topic = selectedTopic ?? queryTopic;
   const [status, setStatus] = useState({kind: '', message: ''});
-  const automationStartRecorded = useRef(false);
+  const formStartRecorded = useRef(false);
 
   useEffect(() => {
     const currentLocation = window.location;
@@ -128,11 +124,12 @@ export default function ContactForm() {
   }, [locale]);
 
   useEffect(() => {
-    if (topic === 'automation' && !automationStartRecorded.current) {
-      automationStartRecorded.current = true;
-      sendMetric('automation_form_started', {topic: 'automation'});
+    if (!formStartRecorded.current) {
+      formStartRecorded.current = true;
+      const resolvedTopic = selectedTopic ?? topicFromSearch(window.location.search);
+      sendMetric('inquiry_form_started', {topic: resolvedTopic});
     }
-  }, [topic]);
+  }, [selectedTopic]);
 
   async function submit(event) {
     event.preventDefault();
@@ -152,11 +149,11 @@ export default function ContactForm() {
       if (!response.ok) {
         throw new Error(result.error || 'The form could not be sent.');
       }
-      if (topic === 'automation' && !payload.website) {
-        sendMetric('automation_form_submitted', {topic: 'automation'});
+      if (!payload.website) {
+        sendMetric('inquiry_form_submitted', {topic});
       }
       formElement.reset();
-      setSelectedTopic(defaultTopic);
+      setSelectedTopic(topic);
       setStatus({kind: 'success', message: translate('Thank you. Your inquiry has been sent.', locale)});
     } catch (error) {
       setStatus({
@@ -208,6 +205,7 @@ export default function ContactForm() {
         </select>
       </label>
 
+      {topic === 'tech-help' && <TechHelpFields />}
       {topic === 'automation' && <AutomationFields />}
       {topic === 'relocation' && <RelocationFields />}
       {(topic === 'research' || topic === 'general') && <MessageField topic={topic} />}

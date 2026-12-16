@@ -1,6 +1,7 @@
 const ALLOWED_ORIGINS = new Set([
   'https://www.hekswerk.com',
   'https://hekswerk.com',
+  'https://hekswerk-site-release.levi-020.workers.dev',
   'https://hekswerk-site.levi-020.workers.dev',
   'http://localhost:4321',
   'http://127.0.0.1:4321',
@@ -12,7 +13,7 @@ const TO_EMAIL = 'levi@hekswerk.com';
 const FROM_EMAIL = 'Hekswerk Intake <intake@mail.hekswerk.com>';
 const RESEND_ENDPOINT = 'https://api.resend.com/emails';
 const MAX_BODY_BYTES = 32_000;
-const FORM_TYPES = new Set(['automation', 'research', 'general', 'relocation']);
+const FORM_TYPES = new Set(['tech-help', 'automation', 'research', 'general', 'relocation']);
 const FREQUENCY_OPTIONS = new Set([
   '',
   'Several times a day',
@@ -162,6 +163,14 @@ function normalizeVersionTwo(payload, formType) {
     };
   }
 
+  if (formType === 'tech-help') {
+    return {
+      ...shared,
+      business_or_area: clean(payload.business_or_area),
+      message: clean(payload.message),
+    };
+  }
+
   if (formType === 'relocation') {
     return {
       ...shared,
@@ -194,6 +203,19 @@ function validateSubmission(kind, submission) {
         approximate_frequency: [submission.approximate_frequency, 120],
         desired_timing: [submission.desired_timing, 120],
         sensitive_or_regulated: [submission.sensitive_or_regulated, 30],
+      })
+    ) {
+      return 'Submission is too long';
+    }
+    return null;
+  }
+
+  if (kind === 'tech-help') {
+    if (!submission.message) return 'Missing required fields';
+    if (
+      anyTooLong({
+        business_or_area: [submission.business_or_area, 200],
+        message: [submission.message, 5000],
       })
     ) {
       return 'Submission is too long';
@@ -244,6 +266,16 @@ function buildEmail(kind, submission) {
         ['Approximate frequency', submission.approximate_frequency],
         ['Desired timing', submission.desired_timing],
         ['Sensitive or regulated information', submission.sensitive_or_regulated],
+      ]),
+    };
+  }
+
+  if (kind === 'tech-help') {
+    return {
+      subject: `Tech help inquiry from ${subjectValue(submission.name)}`,
+      text: emailText('New local tech help inquiry (The Hague)', submission, [
+        ['Business or neighborhood', submission.business_or_area],
+        ['What is not working and availability', submission.message],
       ]),
     };
   }

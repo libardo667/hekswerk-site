@@ -24,17 +24,27 @@ test('work page states how the work is built and the AI data boundary', async ({
   ).toBeVisible();
 });
 
-test('about page discloses the AI-assisted working method', async ({page}) => {
+test('about page discloses the AI-assisted working method and paid employer provenance', async ({page}) => {
   await page.goto('/about');
   await expect(
     page.getByText('I build with AI coding agents that run under my direction and review', {exact: false}),
   ).toBeVisible();
+  await expect(page.getByText('Hand-written by Levi', {exact: false})).toBeVisible();
+  await expect(page.getByText('Paid employer work, not a Hekswerk client result.', {exact: false})).toBeVisible();
 });
 
-test('selected work labels the true provenance of every case', async ({page}) => {
-  await page.goto('/work/selected-work');
-  await expect(page.getByText('Hand-written by Levi.', {exact: false})).toBeVisible();
-  await expect(page.getByText("Built by directing AI coding agents under Levi's review.", {exact: false})).toHaveCount(
-    3,
-  );
+test('retired /work/selected-work routes 301-redirect cleanly to /about#background in English and Dutch', async ({
+  request,
+  baseURL,
+}) => {
+  for (const [from, toPath] of [
+    ['/work/selected-work', '/about'],
+    ['/nl/work/selected-work', '/nl/about'],
+  ]) {
+    const response = await request.get(from, {maxRedirects: 0});
+    expect(response.status()).toBe(301);
+    const destination = new URL(response.headers().location, baseURL);
+    expect(destination.pathname).toBe(toPath);
+    expect(destination.hash).toBe('#background');
+  }
 });

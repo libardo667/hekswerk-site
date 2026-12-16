@@ -2516,3 +2516,18 @@ main p a:not(.button):not(.text-link) {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.research-note-wrap {
+  margin-top: 2rem;
+}
+
+.brief-return {
+  width: min(980px, 100%);
+  margin: 0 auto 1rem;
+}
+
+@media print {
+  .brief-return {
+    display: none !important;
+  }
+}

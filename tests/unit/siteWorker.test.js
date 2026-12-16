@@ -25,7 +25,7 @@ function validPayload(overrides = {}) {
 }
 
 describe('site metric Worker boundary', () => {
-  it('writes the exact aggregate dimensions to Analytics Engine', async () => {
+  it('writes the exact aggregate dimensions to Analytics Engine across service routes and topics', async () => {
     const writeDataPoint = vi.fn();
     const response = await recordMetric(metricRequest(validPayload()), {METRICS: {writeDataPoint}});
     expect(response.status).toBe(204);
@@ -35,6 +35,31 @@ describe('site metric Worker boundary', () => {
       blobs: ['work_view', '/work', 'outreach.linkedin', 'none'],
       doubles: [1],
     });
+
+    expect(
+      validMetric({
+        event: 'tech_help_view',
+        page: '/tech-help',
+        source: 'outreach.card',
+        topic: 'none',
+      }),
+    ).toBe(true);
+    expect(
+      validMetric({
+        event: 'inquiry_form_submitted',
+        page: '/contact',
+        source: 'direct',
+        topic: 'tech-help',
+      }),
+    ).toBe(true);
+    expect(
+      validMetric({
+        event: 'relocation_view',
+        page: '/relocation',
+        source: 'direct',
+        topic: 'none',
+      }),
+    ).toBe(true);
   });
 
   it('rejects cross-origin browser writes', async () => {

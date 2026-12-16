@@ -19,7 +19,9 @@ export default function Privacy() {
 
         <section className="section-block">
           <div className="shell narrow-shell privacy-copy">
-            <p className="privacy-reviewed">Implementation and provider documentation last checked August 18, 2026.</p>
+            <p className="privacy-reviewed">
+              Site implementation updated December 16, 2026; provider documentation checked August 18, 2026.
+            </p>
 
             <section>
               <h2>Who is responsible</h2>
@@ -44,11 +46,12 @@ export default function Privacy() {
                 IP addresses. I do not receive raw request logs. Worker invocation logs are disabled.
               </p>
               <p>
-                The site also sends five bounded conversion events to its own <code>/_metrics</code> path: views of the
-                work and selected-work pages, contact-link clicks, automation-intake reaches, and successful automation
-                submissions. The site Worker stores the event time and name, a fixed page and topic, and a source bucket
-                in Cloudflare Workers Analytics Engine for three months. A source is direct, internal, a short outreach
-                label, or an external referrer&apos;s hostname. It never includes a referrer path or full address.
+                The site also sends six bounded conversion events to its own <code>/_metrics</code> path: views of the
+                local tech-help, workflow automation, and relocation pages, contact-link clicks, contact-form opens, and
+                successful inquiry submissions. The site Worker stores the event time and name, a fixed page and topic,
+                and a source bucket in Cloudflare Workers Analytics Engine for three months. A source is direct,
+                internal, a short outreach label, or an external referrer&apos;s hostname. It never includes a referrer
+                path or full address.
               </p>
               <p>
                 Cloudflare currently adds Network Error Logging instructions to its responses. If a supporting browser
@@ -109,11 +112,12 @@ export default function Privacy() {
             <section>
               <h2>What the contact form collects</h2>
               <p>
-                Every inquiry asks for a name, email address, and topic. Automation inquiries ask for a high-level
-                description of one repeating process and whether it may involve sensitive or regulated information.
-                Organization, systems involved, current failure points, frequency, and desired timing are optional.
-                Research and general inquiries ask for a message. Relocation asks for one high-level note rather than
-                separate household, address, or document details.
+                Every inquiry asks for a name, email address, and topic. Local tech-help inquiries ask what is not
+                working and when you are available, with an optional business or neighborhood line. Workflow automation
+                inquiries ask for a high-level description of one repeating process, whether it may involve sensitive or
+                regulated information, and optional organization and tools or systems involved. Relocation inquiries ask
+                for one high-level note rather than separate household, address, or document details. Research and
+                general inquiries ask for one message.
               </p>
               <p>
                 The form also includes a hidden <code>website</code> field as a spam trap. If it is filled, the Worker
@@ -127,8 +131,8 @@ export default function Privacy() {
               <p>
                 Analytics and inquiry contents are separate. The metrics endpoint never receives a name, email address,
                 organization, message, workflow description, form answer, or sensitive-information selection. A
-                successful automation submission with an empty spam trap records only the fixed success event after the
-                intake endpoint accepts the form.
+                successful inquiry submission with an empty spam trap records only the fixed success event and topic
+                after the intake endpoint accepts the form.
               </p>
             </section>
 
@@ -231,7 +235,7 @@ export default function Privacy() {
               </p>
               <p>
                 If European data-protection law applies, you may also complain to the authority where you live or work.
-                Hekswerk&apos;s intended post-move supervisory authority is the{' '}
+                Hekswerk is based in The Hague, Netherlands, where the supervisory authority is the{' '}
                 <Link to="https://autoriteitpersoonsgegevens.nl/en">Dutch Data Protection Authority</Link>.
               </p>
             </section>

@@ -23,15 +23,16 @@ const routes = [
   {
     route: '/work',
     file: 'work.html',
-    title: 'Operations Automation Sprint | Hekswerk',
+    title: 'Workflow automation | Hekswerk',
     description:
-      'Operations Automation Sprint: A bounded build for one recurring internal workflow, deployed into systems the client controls.',
+      'Workflow automation in systems your team controls. Most Operations Automation Sprints start at €5,500 (excl. VAT).',
   },
   {
-    route: '/work/selected-work',
-    file: 'work/selected-work.html',
-    title: 'Selected work | Hekswerk',
-    description: 'Professional work, independent engineering, and open research with explicit provenance and limits.',
+    route: '/relocation',
+    file: 'relocation.html',
+    title: 'Relocation planning | Hekswerk',
+    description:
+      'Practical international relocation planning and coordination, currently offered as a free four-week pilot.',
   },
   {
     route: '/work/brief',
@@ -51,13 +52,14 @@ const routes = [
     file: 'about.html',
     title: 'About | Hekswerk',
     description:
-      "About Levi Banks, the working method behind Hekswerk, and the practice's contract and public systems work.",
+      "About Levi Banks in The Hague, the working method behind Hekswerk, and the practice's paid background and open systems work.",
   },
   {
     route: '/contact',
     file: 'contact.html',
     title: 'Contact | Hekswerk',
-    description: 'Contact Hekswerk about an Operations Automation Sprint, research, or another inquiry.',
+    description:
+      'Contact Hekswerk about local tech help in The Hague, workflow automation, relocation planning, or research.',
   },
   {
     route: '/privacy',
@@ -83,6 +85,7 @@ const retiredRoutes = [
   '/ledger-review/terms',
   '/ledger-review/connect',
   '/ledger-review/disconnected',
+  '/work/selected-work',
 ];
 
 const failures = [];
@@ -241,7 +244,7 @@ for (const phrase of [
   'Your data-protection rights',
   'No automated decision about your inquiry',
   'does not by itself establish a client relationship',
-  'five bounded conversion events',
+  'six bounded conversion events',
   'Workers Analytics Engine for three months',
   'never receives a name, email address',
 ]) {
@@ -397,18 +400,9 @@ for (const {route} of routes) {
   for (const [pattern, why] of forbiddenEverywhere) {
     expectExcludes(prose, pattern, `${route}: ${why}`);
   }
-  for (const [pattern, why] of forbiddenByRoute[route] ?? []) {
+  for (const [pattern, why] of forbiddenByRoute[englishPath(route)] ?? []) {
     expectExcludesUnlessNegated(prose, pattern, `${route}: ${why}`);
   }
-}
-
-const movePage = readFileSync(path.resolve('build-move/index.html'), 'utf8');
-const moveProse = proseFromHtml(movePage);
-for (const [pattern, why] of forbiddenEverywhere) {
-  expectExcludes(moveProse, pattern, `move.hekswerk.com: ${why}`);
-}
-for (const [pattern, why] of forbiddenDirectAction) {
-  expectExcludesUnlessNegated(moveProse, pattern, `move.hekswerk.com: ${why}`);
 }
 
 // Unrouted drafts under src/pages are not built, so the route loop above never sees them.
@@ -437,6 +431,7 @@ const requiredDisclaimers = [
   ],
   ['/work', 'The sprint ends', 'engagement-ends boundary'],
   ['/work', 'Hekswerk does not certify EU AI Act or privacy compliance', 'EU AI Act boundary'],
+  ['/relocation', 'Hekswerk does not submit forms on your behalf', 'relocation non-representation boundary'],
 ];
 for (const [route, phrase, label] of requiredDisclaimers) {
   const html = htmlForRoute(route);
@@ -472,6 +467,7 @@ for (const value of [
 const redirects = readFileSync(path.join(buildRoot, '_redirects'), 'utf8');
 expectIncludes(redirects, '/contact.html /contact 301', '_redirects: contact compatibility');
 expectIncludes(redirects, '/index.html / 301', '_redirects: index canonicalization');
+expectIncludes(redirects, '/work/selected-work /about#background 301', '_redirects: retired selected-work redirect');
 const expectedRobots = `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap-index.xml\n`;
 if (readFileSync(path.join(buildRoot, 'robots.txt'), 'utf8') !== expectedRobots) fail('robots.txt');
 const sitemapIndex = readFileSync(path.join(buildRoot, 'sitemap-index.xml'), 'utf8');
@@ -594,11 +590,12 @@ for (const value of [
   "url.pathname !== '/_metrics'",
   'env.ASSETS.fetch(request)',
   'env.METRICS.writeDataPoint',
+  "'tech_help_view'",
   "'work_view'",
-  "'selected_work_view'",
+  "'relocation_view'",
   "'contact_cta_click'",
-  "'automation_form_started'",
-  "'automation_form_submitted'",
+  "'inquiry_form_started'",
+  "'inquiry_form_submitted'",
 ]) {
   expectIncludes(siteWorkerSource, value, `site metric Worker: ${value}`);
 }

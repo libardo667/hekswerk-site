@@ -2,7 +2,7 @@
 
 Status: production implementation authority.
 
-Last checked: 2026-08-12.
+Last checked: 2026-12-16.
 
 Email-provider note rechecked: 2026-08-18.
 
@@ -37,11 +37,11 @@ serves the built HTML, CSS, JavaScript, images, and locally bundled fonts direct
 
 ## Local tech-help page
 
-`https://www.hekswerk.com/tech-help` is an Astro page served by the existing main-site Worker. The service terms and copy live in `site/pages/tech-help.astro`; the homepage, navigation and footer link to it. Its inquiry buttons open the existing `levi@hekswerk.com` mailbox through a mail link. It introduces no form endpoint or provider. The full site check covers the route, mobile layout, accessibility, pricing boundaries and email destination, including reading and inquiries without JavaScript. Deployment and live page checks are still required before describing a local build as published.
+`https://www.hekswerk.com/tech-help` is an Astro page served by the existing main-site Worker. The service terms and copy live in `site/pages/tech-help.astro`; the homepage, navigation and footer link to it. Visitors can reach Levi via WhatsApp, direct email (`levi@hekswerk.com`), or `/contact?topic=tech-help` (the default topic on `/contact`). The full site check covers the route, mobile layout, accessibility, pricing boundaries and inquiry paths, including reading and inquiries without JavaScript. Deployment and live page checks are still required before describing a local build as published.
 
 ## English and Dutch
 
-`npm run build` generates English pages at the existing URLs and Dutch pages under `/nl`, including the contact form, privacy page and custom error page. It also generates `https://move.hekswerk.com/nl`. Each page's EN/NL links lead to its counterpart; the main-site script retains the current query string and fragment. Internal navigation and links between the main and relocation sites retain the selected language. Selection is represented in the URL, with no cookie or browser storage.
+`npm run build` generates English pages at the existing URLs and Dutch pages under `/nl`, including `/relocation`, the contact form, privacy page and custom error page. Each page's EN/NL links lead to its counterpart; the main-site script retains the current query string and fragment. Internal navigation retains the selected language. Selection is represented in the URL, with no cookie or browser storage.
 
 English source copy stays in the existing Astro and React files. `src/data/nl.js` holds reviewed Dutch translations. `scripts/build-languages.mjs` generates the static counterparts, localized metadata, hreflang links, compatibility redirects and sitemap entries. It fails the build if a visible source segment lacks a Dutch translation. Add or revise the corresponding translation whenever English copy changes. Proper names and technical code can remain unchanged explicitly.
 
@@ -59,12 +59,9 @@ The local preview server now reads the built `_redirects` file. Its previous har
 
 This recovery isolates the observed failure to the original Worker/deployment path. It does not establish the underlying Cloudflare backend cause or promise that error 10013 cannot recur.
 
-## Relocation subdomain
+## Relocation subdomain redirect
 
-`move.hekswerk.com` has its own Static Assets Worker in `workers/move/`. Edit the copy and
-styles there. `npm run build` builds the page with the repository’s locally bundled fonts.
-`npm run move:check` validates the built Worker package. The existing production workflow deploys the subdomain after
-the shared site checks. Inquiries use the existing Hekswerk email address through a mail link.
+Relocation planning now lives directly under the shared main-site layout at `https://www.hekswerk.com/relocation` and `https://www.hekswerk.com/nl/relocation`. `move.hekswerk.com` runs a lightweight 301 redirect Worker in `workers/move/` (`move.hekswerk.com` → `https://www.hekswerk.com/relocation`, and `/nl*` → `https://www.hekswerk.com/nl/relocation`, preserving query strings). `npm run move:check` validates the Worker package, and `.github/workflows/deploy-cloudflare.yml` deploys it after the shared site checks.
 
 ## Local commands
 

@@ -1,6 +1,6 @@
 # Cloudflare dashboard inventory for Hekswerk intake
 
-Status: active deployment verified from the Cloudflare dashboard on 2026-08-12.
+Status: active deployment verified from Wrangler on 2026-12-16 (dashboard inventory baseline captured 2026-08-12).
 
 Captured by: Levi Banks
 
@@ -21,9 +21,9 @@ Secret and binding names are wanted. Replace any displayed secret value with `[s
 
 ## Active repository deployment
 
-- Active deployment date and time: `2026-08-12T14:56:12.973Z`
-- Active version created: `2026-08-12T14:56:12.469Z`
-- Active version ID: `38993525-645b-4f65-a541-d18aaa143719`
+- Active deployment date and time: `2026-12-16T07:05:45.123Z`
+- Active version created: `2026-12-16T07:05:44.129Z`
+- Active version ID: `bf985138-bdf6-47e4-aa6b-b19a2ebf4376`
 - Traffic percentage for that version: `100%`
 - Deployment command: `npm run worker:deploy` with Wrangler 4.121.0 from this repository
 - Source shown by `wrangler deployments list`: `Unknown (deployment)`

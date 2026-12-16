@@ -37,6 +37,10 @@ describe('cookieless metric dimensions', () => {
   });
 
   it('maps unknown paths to a non-identifying bucket', () => {
+    expect(normalizePage('/tech-help/')).toBe('/tech-help');
+    expect(normalizePage('/nl/tech-help')).toBe('/tech-help');
+    expect(normalizePage('/relocation')).toBe('/relocation');
+    expect(normalizePage('/nl/relocation')).toBe('/relocation');
     expect(normalizePage('/work/')).toBe('/work');
     expect(normalizePage('/nl/work/')).toBe('/work');
     expect(normalizePage('/nl/contact')).toBe('/contact');
@@ -44,18 +48,29 @@ describe('cookieless metric dimensions', () => {
     expect(normalizePage('/private-looking-value')).toBe('other');
   });
 
-  it('constructs only the fixed metric schema', () => {
+  it('constructs only the fixed metric schema across all offer topics', () => {
     expect(
-      metricPayload('automation_form_submitted', {
+      metricPayload('inquiry_form_submitted', {
         page: '/contact',
         source: 'outreach.linkedin',
-        topic: 'automation',
+        topic: 'tech-help',
       }),
     ).toEqual({
-      event: 'automation_form_submitted',
+      event: 'inquiry_form_submitted',
       page: '/contact',
       source: 'outreach.linkedin',
-      topic: 'automation',
+      topic: 'tech-help',
+    });
+    expect(
+      metricPayload('tech_help_view', {
+        page: '/tech-help',
+        source: 'direct',
+      }),
+    ).toEqual({
+      event: 'tech_help_view',
+      page: '/tech-help',
+      source: 'direct',
+      topic: 'none',
     });
     expect(metricPayload('message_contents', {page: '/contact', source: 'direct', topic: 'automation'})).toBeNull();
   });

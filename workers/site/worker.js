@@ -1,22 +1,26 @@
 const EVENTS = new Set([
+  'tech_help_view',
   'work_view',
-  'selected_work_view',
+  'relocation_view',
   'contact_cta_click',
+  'inquiry_form_started',
+  'inquiry_form_submitted',
   'automation_form_started',
   'automation_form_submitted',
 ]);
 const PAGES = new Set([
   '/',
+  '/tech-help',
   '/work',
   '/work/brief',
-  '/work/selected-work',
+  '/relocation',
   '/research',
   '/about',
   '/contact',
   '/privacy',
   'other',
 ]);
-const TOPICS = new Set(['none', 'automation', 'research', 'general', 'relocation']);
+const TOPICS = new Set(['none', 'tech-help', 'automation', 'research', 'general', 'relocation']);
 const SOURCE_PATTERN =
   /^(?:direct|internal|outreach\.(?:[a-z0-9][a-z0-9._-]{0,47}|other)|referrer\.(?:[a-z0-9][a-z0-9.-]{0,62}|other))$/;
 const MAX_BODY_BYTES = 512;

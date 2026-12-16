@@ -5,6 +5,7 @@ import {
   englishRoutes,
   englishPath,
   isTranslated,
+  localizedHref,
   localizedPath,
   normalizeText,
   translate,
@@ -56,8 +57,6 @@ function href(value, locale, origin) {
   const url = new URL(value, origin + '/');
   if (url.origin === 'https://www.hekswerk.com' && englishRoutes.includes(englishPath(url.pathname))) {
     url.pathname = localizedPath(url.pathname, locale);
-  } else if (url.origin === 'https://move.hekswerk.com' && ['/', '/nl', '/nl/'].includes(url.pathname)) {
-    url.pathname = locale === 'nl' ? '/nl' : '/';
   }
   return url.origin === origin ? `${url.pathname}${url.search}${url.hash}` : url.href;
 }
@@ -138,14 +137,6 @@ for (const route of [...englishRoutes, '/404']) {
     await writeFile(path.join('build/nl', file), nl);
   }
 }
-const moveSource = await readFile('build-move/index.html', 'utf8');
-for (const locale of ['en', 'nl']) {
-  const html = transform(moveSource, '/', locale, 'https://move.hekswerk.com', 'relocation');
-  if (!inventoryOnly) {
-    await mkdir('build-move/nl', {recursive: true});
-    await writeFile(locale === 'nl' ? 'build-move/nl/index.html' : 'build-move/index.html', html);
-  }
-}
 await writeFile('/tmp/hekswerk-language-inventory.json', JSON.stringify(inventory, null, 2));
 if (inventoryOnly) {
   console.log(
@@ -169,7 +160,7 @@ if (inventoryOnly) {
     .filter((line) => line.startsWith('/'))
     .map((line) => {
       const [from, to, status] = line.split(/\s+/);
-      return `/nl${from} ${localizedPath(to, 'nl')} ${status}`;
+      return `/nl${from} ${localizedHref(to, 'nl')} ${status}`;
     });
   await writeFile('build/_redirects', original + '\n# Dutch compatibility routes\n' + localized.join('\n') + '\n');
   const sitemap = await readFile('build/sitemap-0.xml', 'utf8');
@@ -185,7 +176,5 @@ if (inventoryOnly) {
         .join('') + '</urlset>',
     ),
   );
-  console.log(
-    `Built complete English and Dutch pages for ${englishRoutes.length} main-site routes, the error page and relocation site.`,
-  );
+  console.log(`Built complete English and Dutch pages for ${englishRoutes.length} routes and the error page.`);
 }

@@ -1,16 +1,8 @@
 import {expect, test} from '@playwright/test';
 import {blockExternalAssets, contrastRatio, expectKeyboardFocus, publicRoutes} from './helpers';
 
-const navDestinations = ['/tech-help', '/work', '/work/selected-work', '/research', '/about', '/contact'];
-const footerDestinations = [
-  '/tech-help',
-  '/work',
-  '/contact',
-  '/work/selected-work',
-  '/about',
-  '/privacy',
-  '/research',
-];
+const navDestinations = ['/tech-help', '/work', '/relocation', '/research', '/about', '/contact'];
+const footerDestinations = ['/tech-help', '/work', '/relocation', '/about', '/contact', '/privacy', '/research'];
 const repositoryLinks = [
   'https://github.com/libardo667',
   'https://github.com/libardo667/evogen',
@@ -54,22 +46,35 @@ test('pages make no unapproved automatic third-party requests', async ({page}) =
   }
 });
 
-test('conversion events contain only the approved aggregate dimensions', async ({page}) => {
+test('conversion events contain only the approved aggregate dimensions across offers', async ({page}) => {
   const events = [];
   await page.route('**/_metrics', async (route) => {
     events.push(route.request().postDataJSON());
     await route.fulfill({status: 204});
   });
 
+  await page.goto('/tech-help?utm_source=card');
+  await expect.poll(() => events.some(({event}) => event === 'tech_help_view')).toBe(true);
+  expect(events).toContainEqual({event: 'tech_help_view', page: '/tech-help', source: 'outreach.card', topic: 'none'});
+
+  await page.goto('/relocation?utm_source=workshop');
+  await expect.poll(() => events.some(({event}) => event === 'relocation_view')).toBe(true);
+  expect(events).toContainEqual({
+    event: 'relocation_view',
+    page: '/relocation',
+    source: 'outreach.workshop',
+    topic: 'none',
+  });
+
   await page.goto('/work?utm_source=linkedin');
-  await expect.poll(() => events.length).toBeGreaterThanOrEqual(1);
-  expect(events[0]).toEqual({event: 'work_view', page: '/work', source: 'outreach.linkedin', topic: 'none'});
+  await expect.poll(() => events.some(({event}) => event === 'work_view')).toBe(true);
+  expect(events).toContainEqual({event: 'work_view', page: '/work', source: 'outreach.linkedin', topic: 'none'});
 
   const contactLink = page.getByRole('link', {name: 'Start an automation inquiry'}).first();
   await expect(contactLink).toHaveAttribute('href', '/contact?topic=automation&source=outreach.linkedin');
   await contactLink.click();
   await expect(page).toHaveURL(/\/contact\?topic=automation&source=outreach\.linkedin$/);
-  await expect.poll(() => events.some(({event}) => event === 'automation_form_started')).toBe(true);
+  await expect.poll(() => events.some(({event}) => event === 'inquiry_form_started')).toBe(true);
 
   expect(events).toContainEqual({
     event: 'contact_cta_click',
@@ -78,34 +83,29 @@ test('conversion events contain only the approved aggregate dimensions', async (
     topic: 'automation',
   });
   expect(events).toContainEqual({
-    event: 'automation_form_started',
+    event: 'inquiry_form_started',
     page: '/contact',
     source: 'outreach.linkedin',
     topic: 'automation',
-  });
-
-  await page.goto('/work/selected-work?utm_source=referral');
-  await expect.poll(() => events.some(({event}) => event === 'selected_work_view')).toBe(true);
-  expect(events).toContainEqual({
-    event: 'selected_work_view',
-    page: '/work/selected-work',
-    source: 'outreach.referral',
-    topic: 'none',
   });
   for (const event of events) expect(Object.keys(event).sort()).toEqual(['event', 'page', 'source', 'topic']);
 });
 
 test('homepage commercial and research paths resolve', async ({page}) => {
   await page.goto('/');
-  await page.getByRole('link', {name: 'See local tech help'}).first().click();
+  await page.locator('main').getByRole('link', {name: 'See local tech help'}).first().click();
   await expect(page).toHaveURL(/\/tech-help$/);
 
   await page.goto('/');
-  await page.getByRole('link', {name: 'Workflow automation', exact: true}).click();
+  await page.locator('main').getByRole('link', {name: 'Workflow automation', exact: true}).click();
   await expect(page).toHaveURL(/\/work$/);
 
   await page.goto('/');
-  await page.getByRole('link', {name: 'Start an inquiry'}).click();
+  await page.locator('main').getByRole('link', {name: 'See relocation planning', exact: true}).click();
+  await expect(page).toHaveURL(/\/relocation$/);
+
+  await page.goto('/');
+  await page.locator('main').getByRole('link', {name: 'Start an inquiry'}).click();
   await expect(page).toHaveURL(/\/contact\?topic=automation&source=direct$/);
 });
 
@@ -132,10 +132,12 @@ test('work pricing distinguishes inquiry, scoping, the sprint, and custom work',
   await expect(page).toHaveURL(/\/contact\?topic=automation&source=direct$/);
 });
 
-test('referral brief is self-contained and print-ready', async ({page}) => {
+test('referral brief is self-contained, bidirectional on screen, and print-ready', async ({page}) => {
   await page.goto('/work/brief');
   const brief = page.locator('.referral-brief');
+  const returnLink = page.locator('.brief-return').getByRole('link', {name: '← Back to Workflow automation'});
 
+  await expect(returnLink).toBeVisible();
   await expect(brief.getByRole('heading', {level: 1})).toHaveText('Make the manual chain reliable.');
   await expect(brief.locator('.brief-example')).toHaveCount(4);
   await expect(brief.locator('.brief-price strong')).toHaveText('€5,500');
@@ -152,9 +154,14 @@ test('referral brief is self-contained and print-ready', async ({page}) => {
   await page.emulateMedia({media: 'print'});
   await expect(page.locator('.navbar')).toBeHidden();
   await expect(page.locator('.footer')).toBeHidden();
+  await expect(page.locator('.brief-return')).toBeHidden();
   await expect(brief).toHaveCSS('box-shadow', 'none');
   const printHeight = await brief.evaluate((element) => element.getBoundingClientRect().height);
   expect(printHeight).toBeLessThan(950);
+
+  await page.emulateMedia({media: 'screen'});
+  await returnLink.click();
+  await expect(page).toHaveURL(/\/work$/);
 });
 
 test('navigation and footer expose every intended internal destination', async ({page, request}, testInfo) => {
@@ -261,14 +268,7 @@ test('mobile menu opens with every option visible and usable', async ({page}, te
   await expect.poll(async () => (await sidebar.boundingBox())?.x).toBe(0);
   const box = await sidebar.boundingBox();
   expect(box.width).toBeGreaterThanOrEqual(300);
-  for (const label of [
-    'Tech help',
-    'Contract Work',
-    'Selected Work',
-    'Engineering & Research',
-    'About',
-    'Start a conversation',
-  ]) {
+  for (const label of ['Tech help', 'Automation', 'Relocation', 'Research', 'About', 'Contact']) {
     const link = sidebar.getByRole('link', {name: label});
     await expect(link).toBeVisible();
     const linkBox = await link.boundingBox();
@@ -280,7 +280,7 @@ test('mobile menu opens with every option visible and usable', async ({page}, te
 test('footer keeps the current two-group hierarchy', async ({page}) => {
   await page.goto('/');
   const footer = page.locator('footer');
-  await expect(footer.locator('.footer__title')).toHaveText(['Contract work', 'Engineering and research']);
+  await expect(footer.locator('.footer__title')).toHaveText(['Services and practice', 'Engineering and research']);
   const engineeringLinks = (
     await footer.locator('.footer__col').nth(1).locator('.footer__link-item').allTextContents()
   ).map((text) => text.trim());
@@ -296,11 +296,11 @@ test('footer keeps the current two-group hierarchy', async ({page}) => {
 test('keyboard focus is visible across navigation, actions, links, and controls', async ({page}, testInfo) => {
   test.skip(testInfo.project.name.startsWith('mobile'), 'desktop keyboard path');
   await page.goto('/');
-  await expectKeyboardFocus(page, page.getByRole('link', {name: 'Contract Work'}));
+  await expectKeyboardFocus(page, page.getByRole('link', {name: 'Automation', exact: true}));
   await page.goto('/');
   await expectKeyboardFocus(page, page.getByRole('link', {name: 'See local tech help'}).first());
   await page.goto('/');
-  await expectKeyboardFocus(page, page.getByRole('link', {name: 'Review selected work'}));
+  await expectKeyboardFocus(page, page.getByRole('link', {name: 'About Levi and background'}));
   await page.goto('/contact');
   await expectKeyboardFocus(page, page.getByRole('textbox', {name: 'Name'}));
 });
@@ -308,10 +308,11 @@ test('keyboard focus is visible across navigation, actions, links, and controls'
 test('primary, outline, and text links retain readable interactive states', async ({page}, testInfo) => {
   test.skip(testInfo.project.name.startsWith('mobile'), 'desktop pointer and keyboard states');
   await page.goto('/');
+  const main = page.locator('main');
   const targets = [
-    page.getByRole('link', {name: 'See local tech help'}).first(),
-    page.getByRole('link', {name: 'Workflow automation', exact: true}),
-    page.getByRole('link', {name: 'Review selected work'}),
+    main.getByRole('link', {name: 'See local tech help'}).first(),
+    main.getByRole('link', {name: 'Workflow automation', exact: true}),
+    main.getByRole('link', {name: 'About Levi and background'}),
   ];
   for (const target of targets) {
     expect(await contrastRatio(target)).toBeGreaterThanOrEqual(4.5);

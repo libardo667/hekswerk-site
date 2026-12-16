@@ -1152,4 +1152,154 @@ export default {
   'Have a workflow you want off your plate?': 'Een werkproces dat je uit handen wilt geven?',
   'Send a few sentences about what starts it, what tools it touches, and where it keeps breaking.':
     'Stuur een paar zinnen over wat het proces start, welke tools erbij horen en waar het steeds misgaat.',
+  Relocation: 'Verhuizing',
+  Research: 'Onderzoek',
+  Contact: 'Contact',
+  'About Levi': 'Over Levi',
+  'About Levi and background': 'Over Levi en achtergrond',
+  'Services and practice': 'Diensten en praktijk',
+  'or use the': 'of gebruik het',
+  'contact form': 'contactformulier',
+  '← Back to Workflow automation': '← Terug naar Procesautomatisering',
+  'Relocation planning | Hekswerk': 'Verhuisplanning | Hekswerk',
+  'Practical international relocation planning and coordination, currently offered as a free four-week pilot.':
+    'Praktische planning en coördinatie voor een internationale verhuizing, momenteel aangeboden als gratis pilot van vier weken.',
+  'Hekswerk · Relocation planning': 'Hekswerk · Verhuisplanning',
+  'Housing, visas, travel, pets, healthcare, banking. Built from our own move from the US to The Hague, I help you map what depends on what and work the next useful action forward.':
+    'Wonen, verblijfsvergunning, reis, huisdieren, zorg en bankzaken. Opgebouwd vanuit onze eigen verhuizing vanuit de VS naar Den Haag help ik je in kaart brengen wat waarvan afhangt en de eerstvolgende zinvolle stap te zetten.',
+  'Ask about the free pilot': 'Vraag naar de gratis pilot',
+  'Free relocation pilot overview': 'Overzicht gratis verhuispilot',
+  'Current format': 'Huidige vorm',
+  'Free pilot': 'Gratis pilot',
+  'Four weeks of structured planning and check-ins for one household with an active move.':
+    'Vier weken gestructureerde planning en check-ins voor één huishouden met een actieve verhuizing.',
+  'for 28 calendar days': 'voor 28 kalenderdagen',
+  'Written handoff': 'Schriftelijke overdracht',
+  'you keep when the pilot ends': 'die van jou blijft na afloop',
+  'Three steps instead of a 400-item panic list': 'Drie stappen in plaats van een panieklijst van 400 punten',
+  'Untangle the dependencies': 'Ontwar de afhankelijkheden',
+  'See what can move forward today, what is waiting on a reply, and what shifts if a date slips.':
+    'Zie wat vandaag kan gebeuren, wat wacht op een antwoord en wat verschuift als een datum verandert.',
+  'Research and prepare next steps': 'Zoek uit en bereid vervolgstappen voor',
+  'Check primary sources, draft clear questions, and identify when a licensed professional needs to weigh in.':
+    'Controleer primaire bronnen, stel heldere vragen op en bepaal wanneer een erkende adviseur nodig is.',
+  'Keep one current thread': 'Houd één actueel overzicht',
+  'As answers arrive, update the plan so you are never reconstructing your move from scattered emails and tabs.':
+    'Werk het plan bij zodra antwoorden binnenkomen, zodat je je verhuizing niet uit losse mails en tabbladen hoeft te reconstrueren.',
+  'Clear limits': 'Duidelijke grenzen',
+  'What relocation coordination covers': 'Wat verhuiscoördinatie wel en niet inhoudt',
+  'Who is the free four-week pilot for?': 'Voor wie is de gratis pilot van vier weken?',
+  'Individuals, couples, or families planning an active international move who want help organizing the moving parts. The pilot runs for 28 calendar days with no obligation or required testimonial at the end.':
+    'Individuen, stellen of gezinnen met een actieve internationale verhuizing die overzicht willen in alle bewegende onderdelen. De pilot duurt 28 kalenderdagen zonder verdere verplichting of verplichte aanbeveling achteraf.',
+  'Where does coordination stop?': 'Waar stopt de coördinatie?',
+  'Hekswerk is not a housing agent, immigration lawyer, tax adviser, or moving company. Hekswerk does not make legal, immigration, tax, medical, or financial determinations.':
+    'Hekswerk is geen makelaar, immigratieadvocaat, belastingadviseur of verhuisbedrijf. Hekswerk doet geen juridische, immigratierechtelijke, fiscale, medische of financiële beoordelingen.',
+  'Hekswerk does not submit forms on your behalf, log into your accounts, hold your funds, or make payments for you. Hekswerk cannot guarantee approval, timing, cost, or any third-party decision.':
+    'Hekswerk dient geen formulieren namens jou in, logt niet in op je accounts, beheert geen geld en doet geen betalingen voor je. Hekswerk kan geen goedkeuring, doorlooptijd, kosten of beslissingen van derden garanderen.',
+  'How do you handle privacy and AI tools?': 'Hoe ga je om met privacy en AI-tools?',
+  'Before starting, we agree on what information is needed and any limits on AI-assisted research. Leave addresses, identity numbers, medical records, and financial files out of your initial inquiry.':
+    'Voor de start spreken we af welke informatie nodig is en welke grenzen gelden bij AI-ondersteund uitzoekwerk. Laat adressen, identiteitsnummers, medische dossiers en financiële stukken weg uit je eerste bericht.',
+  'Start with a short note': 'Begin met een kort bericht',
+  'Tell me where your move stands.': 'Vertel waar je verhuizing nu staat.',
+  'A few sentences are enough: where you are moving from and to, rough timing, and what feels hardest to untangle right now.':
+    'Een paar zinnen zijn genoeg: vanwaar en waarheen je verhuist, je globale planning en wat nu het lastigst te overzien is.',
+  'Start a relocation inquiry': 'Stuur een verhuisvraag',
+  'Open engineering and research': 'Open ontwikkeling en onderzoek',
+  'Independent agent-system and verification repositories built in public. These are open research projects, separate from Hekswerk client services.':
+    'Onafhankelijke openbare codebases rond agentsystemen en verificatie. Dit zijn open onderzoeksprojecten, los van klantopdrachten van Hekswerk.',
+  'Browse GitHub profile': 'Bekijk GitHub-profiel',
+  'Runnable alpha': 'Uitvoerbare alfa',
+  'Outer-loop evaluation and capability-engineering harness for autonomous agents, built with AI coding agents under my review.':
+    'Evaluatie- en testharnas voor autonome agents, gebouwd met AI-codeeragents onder mijn beoordeling.',
+  'Includes one deterministic end-to-end prototype; does not yet prove a live game integration.':
+    'Bevat één deterministisch end-to-end prototype; bewijst nog geen live game-integratie.',
+  'Experimental runtime': 'Experimentele runtime',
+  'Supervised runtime letting a language model act inside Kenshi while keeping model choice, action validity, and engine state separate.':
+    'Begeleide runtime waarmee een taalmodel in Kenshi handelt, met strikte scheiding tussen modelkeuze, geldigheid en gamestatus.',
+  'Built for supervised runs with disposable saves, not a general-purpose game bot.':
+    'Gebouwd voor begeleide sessies met tijdelijke saves, geen algemene game-bot.',
+  'AGPL-3.0 open research': 'AGPL-3.0 open onderzoek',
+  'Persistent world engine where AI residents keep continuous state and a deterministic engine decides whether an action succeeded.':
+    'Persistente wereldengine waarin AI-bewoners doorlopende status houden en een deterministische engine bepaalt of een actie slaagt.',
+  'Open research software, not a hosted product or client sprint deliverable.':
+    'Open onderzoekssoftware, geen gehost product of onderdeel van een klantsprint.',
+  'Read documentation': 'Lees documentatie',
+  Source: 'Broncode',
+  Collaborations: 'Samenwerking',
+  'Questions or research notes': 'Vragen of onderzoeksnotities',
+  'Have a technical question about one of these repositories? Open an issue on GitHub or send a short note through the':
+    'Heb je een technische vraag over een van deze repositories? Open een issue op GitHub of stuur een kort bericht via de',
+  'research contact option': 'contactoptie voor onderzoek',
+  'Hekswerk is my one-person practice in The Hague, Netherlands. I help local small businesses untangle everyday tech problems, build bounded workflow automations, and coordinate international relocations.':
+    'Hekswerk is mijn eenpersoonspraktijk in Den Haag. Ik help lokale kleine bedrijven met dagelijkse IT-problemen, bouw afgebakende procesautomatiseringen en coördineer internationale verhuizingen.',
+  'Based in The Hague, Netherlands.': 'Gevestigd in Den Haag.',
+  Languages: 'Talen',
+  'English, Dutch, and Spanish': 'Engels, Nederlands en Spaans',
+  'Tech help, automation, relocation': 'IT-hulp, automatisering, verhuizing',
+  Posture: 'Werkwijze',
+  'My background spans five years of healthcare and legal data operations, paid AI evaluation and Python code review, and Computer Science and Psychology training.':
+    'Mijn achtergrond omvat vijf jaar operationeel en datagericht werk in de zorg en juridische sector, betaalde AI-evaluatie en Python-codereview, en opleidingen in informatica en psychologie.',
+  'Paid employer work · Hand-written by Levi': 'Betaald werk in loondienst · Handgeschreven door Levi',
+  'Healthcare workflow automation': 'Procesautomatisering in de zorg',
+  'In a healthcare data-quality role, I used Python, Selenium, Excel VBA, and Power BI to automate recurring reporting and reconcile records across separate operational exports.':
+    'In een functie rond datakwaliteit in de zorg gebruikte ik Python, Selenium, Excel VBA en Power BI om terugkerende rapportages te automatiseren en gegevens tussen systemen af te stemmen.',
+  'Paid employer work, not a Hekswerk client result. A runnable sanitized sample uses synthetic data.':
+    'Betaald werk in loondienst, geen klantresultaat van Hekswerk. Een uitvoerbaar geanonimiseerd voorbeeld gebruikt synthetische data.',
+  'Inspect the sanitized Python sample': 'Bekijk het geanonimiseerde Python-voorbeeld',
+  'Frontier AI evaluation · Since April 2024': 'AI-evaluatie · Sinds april 2024',
+  'Code verification and failure analysis': 'Codeverificatie en foutanalyse',
+  'Paid technical evaluation work debugging AI-generated Python and SQL, writing reference solutions, and auditing multi-step reasoning against strict rubrics.':
+    'Betaald technisch evaluatiewerk: debuggen van AI-gegenereerde Python en SQL, schrijven van referentieoplossingen en toetsen van redeneerstappen aan strikte criteria.',
+  'See open engineering and research': 'Bekijk open ontwikkeling en onderzoek',
+  'AI-assisted build, human-accountable result': 'Gebouwd met AI-hulp, menselijk verantwoordelijk',
+  'I build with AI coding agents that run under my direction and review, and I am accountable for the design, testing, and correctness of everything I deliver. Clients keep ownership of their accounts, credentials, and systems.':
+    'Ik bouw met AI-codeeragents die onder mijn regie en beoordeling werken, en ik blijf verantwoordelijk voor het ontwerp, het testen en de juistheid van wat ik oplever. Klanten houden eigendom over hun accounts, inloggegevens en systemen.',
+  'Passwords, payment details, and confidential client records are not shared with AI tools. By default I work from public documentation and synthetic or redacted examples.':
+    'Wachtwoorden, betaalgegevens en vertrouwelijke klantdossiers worden niet met AI-tools gedeeld. Standaard werk ik met openbare documentatie en synthetische of geanonimiseerde voorbeelden.',
+  'Contact Hekswerk about local tech help in The Hague, workflow automation, relocation planning, or research.':
+    'Neem contact op met Hekswerk over lokale IT-hulp in Den Haag, procesautomatisering, verhuisplanning of onderzoek.',
+  'Tell me what you need help with.': 'Vertel waarbij je hulp kunt gebruiken.',
+  'Pick a topic below and send a short first note. I read every message myself and reply directly during business hours.':
+    'Kies hieronder een onderwerp en stuur een kort eerste bericht. Ik lees elk bericht zelf en antwoord tijdens kantooruren.',
+  'Direct routes': 'Direct contact',
+  'WhatsApp, email, or the form': 'WhatsApp, e-mail of het formulier',
+  'For local tech help in The Hague, you can message me on WhatsApp at':
+    'Voor lokale IT-hulp in Den Haag kun je mij een WhatsApp-bericht sturen op',
+  '. Prefer email? Write to': '. Liever mailen? Schrijf naar',
+  'Leave out passwords, access tokens, customer data, medical records, legal files, and payment details in your first message.':
+    'Laat wachtwoorden, toegangstokens, klantgegevens, medische dossiers, juridische stukken en betaalgegevens weg uit je eerste bericht.',
+  'Local tech help (The Hague)': 'Lokale IT-hulp (Den Haag)',
+  'Prefer WhatsApp? Message': 'Sneller via WhatsApp? Stuur een bericht naar',
+  'directly, or send a short note below.': 'of gebruik het korte formulier hieronder.',
+  'Business or neighborhood': 'Bedrijf of wijk',
+  'What is not working, and when are you available?': 'Wat werkt er niet, en wanneer ben je beschikbaar?',
+  'Plain language is fine. Describe what happens now rather than trying to design the solution.':
+    'Gewone taal is prima. Beschrijf hoe het nu loopt in plaats van zelf al de oplossing te ontwerpen.',
+  'Keep this high-level. Where you are moving from and to, plus rough timing, are plenty. Do not include an address, identity number, immigration file, medical detail, or financial record.':
+    'Houd het op hoofdlijnen. Vanwaar en waarheen je verhuist en je globale planning zijn genoeg. Voeg geen adres, identiteitsnummer, immigratiedossier, medisch detail of financieel stuk toe.',
+  "Hekswerk is Levi Banks's one-person systems practice in The Hague for local tech help, workflow automation, relocation planning, and open research.":
+    'Hekswerk is de eenpersoonspraktijk van Levi Banks in Den Haag voor lokale IT-hulp, procesautomatisering, verhuisplanning en open onderzoek.',
+  'Workflow automation | Hekswerk': 'Procesautomatisering | Hekswerk',
+  'Workflow automation in systems your team controls. Most Operations Automation Sprints start at €5,500 (excl. VAT).':
+    'Procesautomatisering in systemen die je zelf beheert. De meeste Automatiseringssprints beginnen vanaf €5.500 (excl. btw).',
+  "About Levi Banks in The Hague, the working method behind Hekswerk, and the practice's paid background and open systems work.":
+    'Over Levi Banks in Den Haag, de werkwijze achter Hekswerk en de betaalde praktijkervaring en openbare systeemontwikkeling.',
+  'The page may have moved, or the address may be incomplete. Current services and background pages remain available below.':
+    'De pagina is misschien verplaatst of het adres is onvolledig. Het huidige aanbod en de achtergrondpagina’s vind je hieronder.',
+  'Selected work is now part of': 'Uitgelicht werk staat nu onder',
+  ', relocation planning lives under': ', verhuisplanning staat onder',
+  ', and public repositories are listed under': ', en openbare codebases staan onder',
+  'Operational background': 'Operationele achtergrond',
+  'Site implementation updated December 16, 2026; provider documentation checked August 18, 2026.':
+    'Uitvoering op de site bijgewerkt op 16 december 2026; documentatie van aanbieders gecontroleerd op 18 augustus 2026.',
+  'The site also sends six bounded conversion events to its own':
+    'De site verstuurt ook zes afgebakende conversiegebeurtenissen naar het eigen',
+  "path: views of the local tech-help, workflow automation, and relocation pages, contact-link clicks, contact-form opens, and successful inquiry submissions. The site Worker stores the event time and name, a fixed page and topic, and a source bucket in Cloudflare Workers Analytics Engine for three months. A source is direct, internal, a short outreach label, or an external referrer's hostname. It never includes a referrer path or full address.":
+    'adres: weergaven van de pagina’s voor lokale IT-hulp, procesautomatisering en verhuisplanning, klikken op contactlinks, het openen van het contactformulier en geslaagde aanvragen. De site-Worker bewaart tijd en naam van de gebeurtenis, een vaste pagina en onderwerp en een broncategorie gedurende drie maanden in Cloudflare Workers Analytics Engine. Een bron is direct, intern, een kort outreachlabel of de hostnaam van een verwijzende website. Die bevat nooit het pad of volledige adres van een verwijzende pagina.',
+  'Every inquiry asks for a name, email address, and topic. Local tech-help inquiries ask what is not working and when you are available, with an optional business or neighborhood line. Workflow automation inquiries ask for a high-level description of one repeating process, whether it may involve sensitive or regulated information, and optional organization and tools or systems involved. Relocation inquiries ask for one high-level note rather than separate household, address, or document details. Research and general inquiries ask for one message.':
+    'Elke aanvraag vraagt om naam, e-mailadres en onderwerp. Bij lokale IT-hulp vraag ik wat er niet werkt en wanneer je beschikbaar bent, met optioneel je bedrijf of wijk. Bij procesautomatisering vraag ik een korte beschrijving van één terugkerend proces, of er mogelijk gevoelige of gereguleerde informatie bij betrokken is, en optioneel je organisatie en betrokken tools of systemen. Bij verhuisplanning vraag ik één kort bericht op hoofdlijnen zonder aparte adres-, huishoud- of documentgegevens. Onderzoeks- en algemene vragen vragen om één bericht.',
+  'Analytics and inquiry contents are separate. The metrics endpoint never receives a name, email address, organization, message, workflow description, form answer, or sensitive-information selection. A successful inquiry submission with an empty spam trap records only the fixed success event and topic after the intake endpoint accepts the form.':
+    'Analysegegevens en de inhoud van aanvragen blijven gescheiden. Het meetpunt ontvangt nooit naam, e-mailadres, organisatie, bericht, procesbeschrijving, formulierantwoord of keuze over gevoelige informatie. Een geslaagde aanvraag met een lege spamval legt alleen de vaste succesgebeurtenis en het onderwerp vast nadat het aanvraagpunt het formulier accepteert.',
+  'If European data-protection law applies, you may also complain to the authority where you live or work. Hekswerk is based in The Hague, Netherlands, where the supervisory authority is the':
+    'Als het Europese gegevensbeschermingsrecht geldt, kun je ook klagen bij de toezichthouder waar je woont of werkt. Hekswerk is gevestigd in Den Haag; de Nederlandse toezichthouder is de',
 };

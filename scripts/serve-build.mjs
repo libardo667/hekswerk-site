@@ -60,7 +60,9 @@ createServer((request, response) => {
     const destination = new URL(redirect.to.replace(':splat', splat), url);
     if (!destination.search) destination.search = url.search;
     const location =
-      destination.origin === url.origin ? `${destination.pathname}${destination.search}` : destination.href;
+      destination.origin === url.origin
+        ? `${destination.pathname}${destination.search}${destination.hash}`
+        : destination.href;
     response.writeHead(redirect.status, {...securityHeaders, Location: location});
     response.end();
     return;

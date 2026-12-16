@@ -14,15 +14,16 @@ export function reportingDays(argumentsList) {
 export function weeklyQuery(days) {
   return `SELECT
   blob3 AS source,
+  SUM(if(blob1 = 'tech_help_view', _sample_interval, 0)) AS tech_help_views,
   SUM(if(blob1 = 'work_view', _sample_interval, 0)) AS work_views,
-  SUM(if(blob1 = 'selected_work_view', _sample_interval, 0)) AS selected_work_views,
+  SUM(if(blob1 = 'relocation_view', _sample_interval, 0)) AS relocation_views,
   SUM(if(blob1 = 'contact_cta_click', _sample_interval, 0)) AS contact_clicks,
-  SUM(if(blob1 = 'automation_form_started', _sample_interval, 0)) AS automation_intake_reaches,
-  SUM(if(blob1 = 'automation_form_submitted', _sample_interval, 0)) AS successful_inquiries
+  SUM(if(blob1 IN ('inquiry_form_started', 'automation_form_started'), _sample_interval, 0)) AS intake_reaches,
+  SUM(if(blob1 IN ('inquiry_form_submitted', 'automation_form_submitted'), _sample_interval, 0)) AS successful_inquiries
 FROM ${dataset}
 WHERE timestamp >= NOW() - INTERVAL '${days}' DAY
 GROUP BY source
-ORDER BY work_views DESC
+ORDER BY (tech_help_views + work_views + relocation_views) DESC
 FORMAT JSON`;
 }
 
@@ -42,14 +43,17 @@ function percentage(numerator, denominator) {
 export function reportTables(rows, days) {
   const normalized = rows.map((row) => ({
     Source: String(row.source || 'unknown'),
+    'Tech help views': count(row.tech_help_views),
     'Work views': count(row.work_views),
-    'Selected work': count(row.selected_work_views),
+    'Relocation views': count(row.relocation_views),
     'Contact clicks': count(row.contact_clicks),
-    'Intake reached': count(row.automation_intake_reaches),
+    'Intake reached': count(row.intake_reaches),
     'Successful inquiries': count(row.successful_inquiries),
   }));
+  const techHelpViews = total(normalized, 'Tech help views');
   const workViews = total(normalized, 'Work views');
-  const selectedWorkViews = total(normalized, 'Selected work');
+  const relocationViews = total(normalized, 'Relocation views');
+  const offerViews = techHelpViews + workViews + relocationViews;
   const contactClicks = total(normalized, 'Contact clicks');
   const intakeReaches = total(normalized, 'Intake reached');
   const successfulInquiries = total(normalized, 'Successful inquiries');
@@ -58,8 +62,9 @@ export function reportTables(rows, days) {
     title: `Hekswerk conversion events, trailing ${days} day${days === 1 ? '' : 's'} (UTC)`,
     totals: [
       {
+        'Tech help views': techHelpViews,
         'Work views': workViews,
-        'Selected work': selectedWorkViews,
+        'Relocation views': relocationViews,
         'Contact clicks': contactClicks,
         'Intake reached': intakeReaches,
         'Successful inquiries': successfulInquiries,
@@ -68,7 +73,7 @@ export function reportTables(rows, days) {
     sources: normalized,
     rates: [
       {
-        'Work to contact': percentage(contactClicks, workViews),
+        'Offer to contact': percentage(contactClicks, offerViews),
         'Contact to intake': percentage(intakeReaches, contactClicks),
         'Intake to success': percentage(successfulInquiries, intakeReaches),
       },

@@ -9,11 +9,12 @@ test.beforeEach(async ({page}) => {
 });
 
 for (const [query, topic] of [
-  ['', 'automation'],
+  ['', 'tech-help'],
+  ['?topic=tech-help', 'tech-help'],
   ['?topic=automation', 'automation'],
   ['?topic=research', 'research'],
   ['?topic=relocation', 'relocation'],
-  ['?topic=unknown', 'automation'],
+  ['?topic=unknown', 'tech-help'],
 ]) {
   test(`contact topic ${query || 'defaults safely'}`, async ({page}) => {
     await page.goto(`/contact${query}`);
@@ -22,19 +23,21 @@ for (const [query, topic] of [
 }
 
 test('each topic reveals only its intended fields', async ({page}) => {
-  await page.goto('/contact?topic=automation');
+  await page.goto('/contact');
+  await expect(page.getByLabel('Business or neighborhood Optional')).toBeVisible();
+  await expect(page.getByLabel('What is not working, and when are you available?')).toBeVisible();
+  await expect(page.getByLabel('What process repeats?')).toHaveCount(0);
+
+  await page.getByLabel('What is this about?').selectOption('automation');
   for (const label of [
     'Organization Optional',
     'What process repeats?',
     'What tools or systems are involved? Optional',
-    'What currently takes too long, gets missed, or fails? Optional',
-    'Approximate frequency Optional',
-    'Desired timing Optional',
     'Does this workflow involve sensitive or regulated information?',
   ]) {
     await expect(page.getByLabel(label)).toBeVisible();
   }
-  await expect(page.getByLabel('What would you like to explore or discuss?')).toHaveCount(0);
+  await expect(page.getByLabel('What is not working, and when are you available?')).toHaveCount(0);
 
   await page.getByLabel('What is this about?').selectOption('research');
   await expect(page.getByLabel('What would you like to explore or discuss?')).toBeVisible();
@@ -76,6 +79,35 @@ test('native validation protects the shared and automation-required fields', asy
   expect(emailValidity.message.length).toBeGreaterThan(0);
 });
 
+test('tech-help submission carries only its concise payload', async ({page}) => {
+  let payload;
+  await page.route(endpoint, async (route) => {
+    payload = route.request().postDataJSON();
+    await route.fulfill({status: 200, contentType: 'application/json', body: JSON.stringify({ok: true})});
+  });
+  await page.goto('/contact');
+  await page.getByLabel('Name').fill('Ada');
+  await page.getByLabel('Email').fill('ada@example.com');
+  await page.getByLabel('Business or neighborhood Optional').fill('Weimarstraat bike shop');
+  await page
+    .getByLabel('What is not working, and when are you available?')
+    .fill('Card reader drops Wi-Fi around noon. Free Tuesday morning.');
+  await page.getByRole('checkbox').check();
+  await page.getByRole('button', {name: 'Send inquiry'}).click();
+  await expect(page.getByRole('status')).toHaveText('Thank you. Your inquiry has been sent.');
+  expect(payload).toEqual({
+    schema_version: 2,
+    form_type: 'tech-help',
+    name: 'Ada',
+    email: 'ada@example.com',
+    topic: 'Local tech help (The Hague)',
+    privacy_acknowledged: true,
+    website: '',
+    business_or_area: 'Weimarstraat bike shop',
+    message: 'Card reader drops Wi-Fi around noon. Free Tuesday morning.',
+  });
+});
+
 test('automation submission carries only its intended fields and honeypot', async ({page}) => {
   const metricEvents = [];
   await page.route('**/_metrics', async (route) => {
@@ -96,11 +128,6 @@ test('automation submission carries only its intended fields and honeypot', asyn
   await page.getByLabel('Organization Optional').fill('Example practice');
   await page.getByLabel('What process repeats?').fill('Intake gets copied by hand.');
   await page.getByLabel('What tools or systems are involved? Optional').fill('Email and Sheets');
-  await page
-    .getByLabel('What currently takes too long, gets missed, or fails? Optional')
-    .fill('Follow-ups get missed.');
-  await page.getByLabel('Approximate frequency Optional').selectOption('Daily');
-  await page.getByLabel('Desired timing Optional').selectOption('Within one month');
   await page.getByLabel('Does this workflow involve sensitive or regulated information?').selectOption('Unsure');
   await page.getByRole('checkbox').check();
   await page.getByRole('button', {name: 'Send inquiry'}).click();
@@ -110,20 +137,20 @@ test('automation submission carries only its intended fields and honeypot', asyn
     form_type: 'automation',
     name: 'Ada',
     email: 'ada@example.com',
-    topic: 'Operations Automation Sprint',
+    topic: 'Workflow automation',
     privacy_acknowledged: true,
     website: '',
     organization: 'Example practice',
     repeating_process: 'Intake gets copied by hand.',
     systems_involved: 'Email and Sheets',
-    current_problem: 'Follow-ups get missed.',
-    approximate_frequency: 'Daily',
-    desired_timing: 'Within one month',
+    current_problem: '',
+    approximate_frequency: '',
+    desired_timing: '',
     sensitive_or_regulated: 'Unsure',
   });
-  await expect.poll(() => metricEvents.some(({event}) => event === 'automation_form_submitted')).toBe(true);
+  await expect.poll(() => metricEvents.some(({event}) => event === 'inquiry_form_submitted')).toBe(true);
   expect(metricEvents).toContainEqual({
-    event: 'automation_form_submitted',
+    event: 'inquiry_form_submitted',
     page: '/contact',
     source: 'outreach.directory',
     topic: 'automation',
@@ -156,8 +183,8 @@ test('honeypot acceptance is not counted as a successful inquiry', async ({page}
   await page.getByRole('checkbox').check();
   await page.getByRole('button', {name: 'Send inquiry'}).click();
   await expect(page.getByRole('status')).toHaveText('Thank you. Your inquiry has been sent.');
-  await expect.poll(() => metricEvents.some(({event}) => event === 'automation_form_started')).toBe(true);
-  expect(metricEvents.some(({event}) => event === 'automation_form_submitted')).toBe(false);
+  await expect.poll(() => metricEvents.some(({event}) => event === 'inquiry_form_started')).toBe(true);
+  expect(metricEvents.some(({event}) => event === 'inquiry_form_submitted')).toBe(false);
 });
 
 test('switching topics excludes stale conditional fields from the payload', async ({page}) => {
@@ -177,7 +204,6 @@ test('switching topics excludes stale conditional fields from the payload', asyn
   expect(payload.form_type).toBe('research');
   expect(payload.message).toBe('A research question');
   expect(payload).not.toHaveProperty('repeating_process');
-  expect(payload).not.toHaveProperty('current_location');
 });
 
 test('relocation submission contains only the intended conditional payload', async ({page}) => {
@@ -204,8 +230,6 @@ test('relocation submission contains only the intended conditional payload', asy
     website: '',
   });
   expect(payload).not.toHaveProperty('repeating_process');
-  expect(payload).not.toHaveProperty('current_location');
-  expect(payload).not.toHaveProperty('household');
 });
 
 test('the form states the relationship boundary before submission', async ({page}) => {

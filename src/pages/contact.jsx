@@ -3,41 +3,41 @@ import Layout from '../components/PageContent';
 import {BoundaryBox, Hero} from '../components/SitePrimitives';
 import {contactEmail} from '../data/site';
 
+const whatsappUrl = 'https://wa.me/31633003077';
+
 export default function Contact({locale = 'en'}) {
   return (
     <Layout
       locale={locale}
       title="Contact"
-      description="Contact Hekswerk about an Operations Automation Sprint, research, or another inquiry."
+      description="Contact Hekswerk about local tech help in The Hague, workflow automation, relocation planning, or research."
     >
       <main>
         <Hero
           compact
           eyebrow="Contact Hekswerk"
-          title="Start with the work as it happens now."
-          lede="For an automation inquiry, describe the recurring process and where it breaks down. You do not need to design the solution before getting in touch."
+          title="Tell me what you need help with."
+          lede="Pick a topic below and send a short first note. I read every message myself and reply directly during business hours."
         />
 
         <section className="section-block contact-section">
           <div className="shell contact-grid">
             <div>
-              <span className="eyebrow">Initial inquiry</span>
-              <h2>Send a short first note</h2>
+              <span className="eyebrow">Direct routes</span>
+              <h2>WhatsApp, email, or the form</h2>
               <p className="section-copy">
-                Choose a topic and the form will ask only for the context that fits it. I read every inquiry myself and
-                reply directly.
+                For local tech help in The Hague, you can message me on WhatsApp at{' '}
+                <a href={whatsappUrl} rel="noreferrer">
+                  +31 6 3300 3077
+                </a>
+                . Prefer email? Write to <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
               </p>
               <BoundaryBox title="Do not send secrets">
                 <p>
-                  Do not include passwords, access tokens, production data, medical records, legal files, full financial
-                  identifiers, or other secrets in this first message.
+                  Leave out passwords, access tokens, customer data, medical records, legal files, and payment details
+                  in your first message.
                 </p>
               </BoundaryBox>
-              <p className="contact-alternative">
-                Prefer email? Write to <a href={`mailto:${contactEmail}`}>{contactEmail}</a>. Messages sent from a
-                Proton Mail account are end-to-end encrypted automatically. From another provider, keep the first note
-                as low-risk as the form.
-              </p>
             </div>
             <ContactForm />
           </div>

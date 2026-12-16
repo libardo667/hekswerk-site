@@ -1,10 +1,11 @@
-export const defaultTopic = 'automation';
+export const defaultTopic = 'tech-help';
 
 export const topicOptions = [
-  {label: 'Operations Automation Sprint', value: defaultTopic},
+  {label: 'Local tech help (The Hague)', value: 'tech-help'},
+  {label: 'Workflow automation', value: 'automation'},
+  {label: 'Relocation planning', value: 'relocation'},
   {label: 'Research collaboration', value: 'research'},
   {label: 'Something else', value: 'general'},
-  {label: 'Relocation planning', value: 'relocation'},
 ];
 
 const topicLabels = Object.fromEntries(topicOptions.map(({label, value}) => [value, label]));
@@ -33,15 +34,23 @@ function sharedPayload(form, topic) {
 export function payloadFromForm(form, topic) {
   const shared = sharedPayload(form, topic);
 
+  if (topic === 'tech-help') {
+    return {
+      ...shared,
+      business_or_area: form.get('business_or_area') || '',
+      message: form.get('message'),
+    };
+  }
+
   if (topic === 'automation') {
     return {
       ...shared,
-      organization: form.get('organization'),
+      organization: form.get('organization') || '',
       repeating_process: form.get('repeating_process'),
-      systems_involved: form.get('systems_involved'),
-      current_problem: form.get('current_problem'),
-      approximate_frequency: form.get('approximate_frequency'),
-      desired_timing: form.get('desired_timing'),
+      systems_involved: form.get('systems_involved') || '',
+      current_problem: '',
+      approximate_frequency: '',
+      desired_timing: '',
       sensitive_or_regulated: form.get('sensitive_or_regulated'),
     };
   }

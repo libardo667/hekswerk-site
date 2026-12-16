@@ -19,6 +19,11 @@ export default function WorkBrief() {
         }}
       />
       <main className="brief-main">
+        <div className="shell brief-return">
+          <Link className="text-link" to="/work">
+            ← Back to Workflow automation
+          </Link>
+        </div>
         <article className="referral-brief" aria-labelledby="brief-title">
           <header className="brief-header">
             <div className="brief-brandline">
@@ -38,7 +43,7 @@ export default function WorkBrief() {
                 </p>
               </div>
               <aside className="brief-price" aria-label="Starting price">
-                <span>Starting price</span>
+                <span>Starting price (excl. VAT)</span>
                 <strong>{offer.pricing.standard.price}</strong>
                 <p>Most Operations Automation Sprints start here.</p>
               </aside>
@@ -107,7 +112,7 @@ export default function WorkBrief() {
 
           <section className="brief-proof" aria-labelledby="brief-proof-title">
             <div className="brief-proof-label">
-              <span>Selected-work proof</span>
+              <span>Operational background</span>
               <h2 id="brief-proof-title">A real operational workflow, with the claim boundary attached</h2>
             </div>
             <div className="brief-proof-copy">

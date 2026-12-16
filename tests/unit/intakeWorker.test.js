@@ -2,6 +2,7 @@ import {afterEach, describe, expect, it, vi} from 'vitest';
 import worker from '../../workers/intake/worker';
 
 const origin = 'https://www.hekswerk.com';
+const releaseOrigin = 'https://hekswerk-site-release.levi-020.workers.dev';
 const stagingOrigin = 'https://hekswerk-site.levi-020.workers.dev';
 const endpoint = 'https://hekswerk-intake.levi-020.workers.dev/';
 
@@ -49,10 +50,12 @@ describe('intake Worker boundary', () => {
     expect(response.headers.get('Cache-Control')).toBe('no-store');
   });
 
-  it('permits the named static-site migration origin', async () => {
-    const response = await worker.fetch(workerRequest(null, {method: 'OPTIONS', origin: stagingOrigin}), {});
-    expect(response.status).toBe(204);
-    expect(response.headers.get('Access-Control-Allow-Origin')).toBe(stagingOrigin);
+  it('permits the named static-site release and migration origins', async () => {
+    for (const allowed of [releaseOrigin, stagingOrigin]) {
+      const response = await worker.fetch(workerRequest(null, {method: 'OPTIONS', origin: allowed}), {});
+      expect(response.status).toBe(204);
+      expect(response.headers.get('Access-Control-Allow-Origin')).toBe(allowed);
+    }
   });
 
   it('rejects a disallowed browser origin before delivery', async () => {
@@ -93,6 +96,31 @@ describe('intake Worker boundary', () => {
     expect(email.text).toContain('What process repeats:\nIntake gets copied by hand.');
     expect(email.text).toContain('Privacy acknowledgement: Yes');
     expect(email.text).not.toContain('Attribution:');
+  });
+
+  it('validates and delivers the local tech-help contract', async () => {
+    const delivery = vi.fn().mockResolvedValue(new Response('{}', {status: 200}));
+    vi.stubGlobal('fetch', delivery);
+    const response = await worker.fetch(
+      workerRequest({
+        schema_version: 2,
+        form_type: 'tech-help',
+        name: 'Ada',
+        email: 'ada@example.com',
+        topic: 'Local tech help (The Hague)',
+        business_or_area: 'Weimarstraat bike shop',
+        message: 'Card reader drops connection every afternoon.',
+        privacy_acknowledged: true,
+        website: '',
+      }),
+      {resend_api_key: 'withheld-test-value'},
+    );
+    expect(response.status).toBe(200);
+    const [, request] = delivery.mock.calls[0];
+    const email = JSON.parse(request.body);
+    expect(email.subject).toBe('Tech help inquiry from Ada');
+    expect(email.text).toContain('Business or neighborhood:\nWeimarstraat bike shop');
+    expect(email.text).toContain('Card reader drops connection every afternoon.');
   });
 
   it('rejects the retired pre-versioned contact payload', async () => {

@@ -5,7 +5,7 @@ export const englishRoutes = [
   '/tech-help',
   '/work',
   '/work/brief',
-  '/work/selected-work',
+  '/relocation',
   '/research',
   '/about',
   '/contact',

@@ -8,6 +8,7 @@ function formData(values) {
 describe('contact topic selection', () => {
   it.each([
     ['', defaultTopic],
+    ['?topic=tech-help', 'tech-help'],
     ['?topic=automation', 'automation'],
     ['?topic=research', 'research'],
     ['?topic=relocation', 'relocation'],
@@ -18,6 +19,32 @@ describe('contact topic selection', () => {
 });
 
 describe('contact payloads', () => {
+  it('builds a concise tech-help payload by default', () => {
+    expect(
+      payloadFromForm(
+        formData({
+          name: 'Ada',
+          email: 'ada@example.com',
+          business_or_area: 'Zeeheldenkwartier cafe',
+          message: 'Receipt printer keeps dropping off Wi-Fi.',
+          privacy_acknowledged: 'on',
+          website: '',
+        }),
+        'tech-help',
+      ),
+    ).toEqual({
+      schema_version: 2,
+      form_type: 'tech-help',
+      name: 'Ada',
+      email: 'ada@example.com',
+      topic: 'Local tech help (The Hague)',
+      privacy_acknowledged: true,
+      website: '',
+      business_or_area: 'Zeeheldenkwartier cafe',
+      message: 'Receipt printer keeps dropping off Wi-Fi.',
+    });
+  });
+
   it('builds the versioned automation payload with the honeypot', () => {
     expect(
       payloadFromForm(
@@ -27,9 +54,6 @@ describe('contact payloads', () => {
           organization: 'Example practice',
           repeating_process: 'Intake arrives by email and gets copied into three systems.',
           systems_involved: 'Email, Sheets, and a CRM',
-          current_problem: 'Follow-ups get missed.',
-          approximate_frequency: 'Daily',
-          desired_timing: 'Within one month',
           sensitive_or_regulated: 'Unsure',
           privacy_acknowledged: 'on',
           website: 'leave-me-empty',
@@ -41,15 +65,15 @@ describe('contact payloads', () => {
       form_type: 'automation',
       name: 'Ada',
       email: 'ada@example.com',
-      topic: 'Operations Automation Sprint',
+      topic: 'Workflow automation',
       privacy_acknowledged: true,
       website: 'leave-me-empty',
       organization: 'Example practice',
       repeating_process: 'Intake arrives by email and gets copied into three systems.',
       systems_involved: 'Email, Sheets, and a CRM',
-      current_problem: 'Follow-ups get missed.',
-      approximate_frequency: 'Daily',
-      desired_timing: 'Within one month',
+      current_problem: '',
+      approximate_frequency: '',
+      desired_timing: '',
       sensitive_or_regulated: 'Unsure',
     });
   });

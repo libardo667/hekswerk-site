@@ -56,7 +56,7 @@ test('the Dutch form hydrates in Dutch, validates in Dutch and submits canonical
     payloads.push(route.request().postDataJSON());
     await route.fulfill({status: 200, contentType: 'application/json', body: JSON.stringify({ok: true})});
   });
-  await page.goto('/nl/contact');
+  await page.goto('/nl/contact?topic=automation');
   await expect(page.getByRole('button', {name: 'Aanvraag versturen', exact: true})).toBeVisible();
   await page.getByRole('button', {name: 'Aanvraag versturen', exact: true}).click();
   expect(payloads).toEqual([]);
@@ -76,8 +76,10 @@ test('the Dutch form hydrates in Dutch, validates in Dutch and submits canonical
   expect(payloads[0]).toMatchObject({
     form_type: 'automation',
     sensitive_or_regulated: 'No',
-    topic: 'Operations Automation Sprint',
+    topic: 'Workflow automation',
   });
+  await page.getByRole('combobox', {name: 'Waar gaat het over?', exact: true}).selectOption('tech-help');
+  await expect(page.getByLabel('Wat werkt er niet, en wanneer ben je beschikbaar?', {exact: true})).toBeVisible();
   await page.getByRole('combobox', {name: 'Waar gaat het over?', exact: true}).selectOption('research');
   await expect(page.getByLabel('Wat wil je onderzoeken of bespreken?', {exact: true})).toBeVisible();
   await page.getByRole('combobox', {name: 'Waar gaat het over?', exact: true}).selectOption('relocation');
@@ -133,17 +135,19 @@ test('unknown Dutch routes retain HTTP 404 and a Dutch error page', async ({page
   await expect(page.getByRole('heading', {level: 1})).toHaveText('Op dit adres staat geen pagina.');
 });
 
-test('the relocation site has complete Dutch copy and working language switches', async ({page}) => {
-  const origin = process.env.PLAYWRIGHT_MOVE_URL || 'http://127.0.0.1:4174/';
-  await page.goto(new URL('/nl', origin).href);
+test('the relocation route under /nl/relocation has complete Dutch copy and working language switches', async ({
+  page,
+}) => {
+  await page.goto('/nl/relocation');
   await expect(page.locator('html')).toHaveAttribute('lang', 'nl');
   await expect(page.getByRole('heading', {level: 1})).toHaveText('Breng de onderdelen van je verhuizing bij elkaar.');
   await page.getByText('Waar stopt de coördinatie?', {exact: true}).click();
   await expect(page.getByText('Hekswerk doet geen juridische,', {exact: false})).toBeVisible();
-  await expect(page.getByRole('link', {name: 'Mail Levi', exact: true})).toHaveAttribute('href', /^mailto:/);
   await page.locator('a[data-language="en"]').click();
+  await expect(page).toHaveURL(/\/relocation$/);
   await expect(page.getByRole('heading', {level: 1})).toHaveText('Bring the pieces of your move together.');
   await page.locator('a[data-language="nl"]').click();
+  await expect(page).toHaveURL(/\/nl\/relocation$/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'nl');
 });
 
