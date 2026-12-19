@@ -18,7 +18,7 @@ const routes = [
     file: 'tech-help.html',
     title: 'Local tech help in The Hague | Hekswerk',
     description:
-      'Friendly tech help for small businesses in The Hague. Troubleshooting, practical fixes and help with suppliers. First session: €95 plus VAT for up to one hour.',
+      'Friendly tech help for small businesses in The Hague. Troubleshooting, website problems and help with suppliers. First session: €95 plus VAT for up to one hour.',
   },
   {
     route: '/work',

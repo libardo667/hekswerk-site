@@ -8,7 +8,7 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
 
 <SiteLayout
   title="Local tech help in The Hague | Hekswerk"
-  description="Friendly tech help for small businesses in The Hague. Troubleshooting, practical fixes and help with suppliers. First session: €95 plus VAT for up to one hour."
+  description="Friendly tech help for small businesses in The Hague. Troubleshooting, website problems and help with suppliers. First session: €95 plus VAT for up to one hour."
   canonicalPath="/tech-help"
 >
   <main class="tech-help">
@@ -18,8 +18,8 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
           <span class="eyebrow">Hekswerk · Local tech help · The Hague</span>
           <h1>Tech trouble?<br />Let’s figure it out.</h1>
           <p class="hero-lede">
-            I’m Levi. I help small businesses in The Hague with Wi-Fi, printers, card-reader connections and other
-            everyday tech problems, including dealing with suppliers.
+            I’m Levi. I help small businesses in The Hague with Wi-Fi, printers, card-reader connections, websites and
+            other everyday tech problems, including dealing with suppliers.
           </p>
           <p class="tech-languages">I speak Dutch and English.</p>
           <div class="hero-actions">
@@ -53,21 +53,26 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
         <div class="tech-examples">
           <article>
             <span class="tech-example-number" aria-hidden="true">01</span>
+            <h3>Websites and domains</h3>
+            <p>Find out why a site won’t load, shows a security warning or sends visitors to the wrong page.</p>
+          </article>
+          <article>
+            <span class="tech-example-number" aria-hidden="true">02</span>
             <h3>Wi-Fi and connections</h3>
             <p>Find out why a printer, network or card reader keeps disconnecting.</p>
           </article>
           <article>
-            <span class="tech-example-number" aria-hidden="true">02</span>
+            <span class="tech-example-number" aria-hidden="true">03</span>
             <h3>Devices and accounts</h3>
             <p>Get help with a computer, email account or business app.</p>
           </article>
           <article>
-            <span class="tech-example-number" aria-hidden="true">03</span>
+            <span class="tech-example-number" aria-hidden="true">04</span>
             <h3>Supplier support</h3>
             <p>Explain the fault, work through support’s questions and follow up.</p>
           </article>
           <article>
-            <span class="tech-example-number" aria-hidden="true">04</span>
+            <span class="tech-example-number" aria-hidden="true">05</span>
             <h3>Everyday work</h3>
             <p>Make a repetitive task easier with a small setup or workflow change.</p>
           </article>
@@ -105,6 +110,17 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
             <p>
               The follow-up checks whether the result held. Further troubleshooting or another visit costs extra, agreed
               with you first.
+            </p>
+          </details>
+          <details>
+            <summary>What do you need from me for a website problem?</summary>
+            <p>
+              Usually access to where your website or domain name is managed, such as your hosting or domain provider.
+              You log in yourself or give me temporary access, and you can change the password afterwards.
+            </p>
+            <p>
+              If nobody has the login anymore, recovering access is often the first step. That time counts towards the
+              hour.
             </p>
           </details>
           <details>
@@ -224,7 +240,7 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
 
   .tech-examples {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 1.7rem;
   }
 
@@ -293,6 +309,12 @@ const inquiry = `mailto:${email}?subject=${encodeURIComponent('Tech help for my 
     margin: 0.5rem 0 0;
     color: var(--heks-muted);
     font-size: 0.95rem;
+  }
+
+  @media (max-width: 1200px) {
+    .tech-examples {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
   }
 
   @media (max-width: 1000px) {
