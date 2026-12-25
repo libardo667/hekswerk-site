@@ -79,8 +79,8 @@ export default function PocketNote({children}) {
             <p>
               While I was working on this page, an AI agent checked that fix against the code again. You can also make a
               note by trying something. What you wrote could then end up in the state of the note. So if you mentioned
-              it later, the words went along after all. And if you had just picked a note up, its words went along even
-              if you didn’t mention it. The test didn’t cover either of those.
+              it later, the words went along after all. And if anybody there had just picked a note up, its words went
+              along whatever you tried. The test didn’t cover either of those.
             </p>
             <p>
               This time it was open in the city people visit, for about two hours. Only two things had been tried there
@@ -97,16 +97,17 @@ export default function PocketNote({children}) {
             <ul>
               <li>
                 If you write something by trying it, those words are sent at that moment, because they’re part of what
-                you try. If it was out of the ordinary, a description of it can go along again with whatever anybody
-                tries later.
+                you try. If it was out of the ordinary, a description of it can go along again when anybody tries
+                something like it, and sometimes when it isn’t alike. Quotes are taken out first, but other words you
+                wrote can still be in it.
               </li>
               <li>
-                The name of a note does go along. Some writing is cut off it, such as quotes, but not everything. So
-                what you put in the name can get out.
+                The name of a note does go along, so what you put in it gets out. If you made the note by trying, an AI
+                makes up the name. What’s written on the note is cut off that name, but some of it can slip through.
               </li>
               <li>
-                If you use a word that’s also on the note, the other company can find out that it’s on there. That
-                happens when my own small model misses that there’s writing on it.
+                If you use a word that’s also on the note, the other company can find out that it’s on there. That only
+                happens if both my own small model and a check in the code miss that there’s writing on it.
               </li>
               <li>
                 Something you picked up on the same spot within the last hour can go along without you mentioning it,

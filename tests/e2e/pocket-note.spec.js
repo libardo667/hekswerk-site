@@ -101,7 +101,7 @@ test('the story lists what the fix does not cover, in both languages', async ({p
       'What the fix doesn’t cover',
       [
         'those words are sent at that moment',
-        'what you put in the name can get out',
+        'what you put in it gets out',
         'can find out that it’s on there',
         'but not what’s written on it',
         'goes along with what it says',
@@ -112,7 +112,7 @@ test('the story lists what the fix does not cover, in both languages', async ({p
       'Wat de oplossing niet dekt',
       [
         'worden die woorden op dat moment verstuurd',
-        'Wat je in de naam zet, kan dus naar buiten komen',
+        'wat je daarin zet, komt naar buiten',
         'erachter komen dat het erop staat',
         'maar niet wat erop staat',
         'gaat mee met wat erop staat',
@@ -152,5 +152,8 @@ test('the homepage and the story say where the second leak was open, and what wa
   ]) {
     await page.goto(path);
     for (const sentence of sentences) await expect(page.getByRole('main')).toContainText(sentence);
+    // That sentence reassures more than it proves, so it only stands in the story, next to what wasn't checked.
+    const reassurance = page.getByRole('main').getByText(/Only two things had been tried|twee dingen geprobeerd/);
+    await expect(reassurance).toHaveCount(path.endsWith('/pocket-note') ? 1 : 0);
   }
 });
