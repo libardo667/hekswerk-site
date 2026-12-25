@@ -4,10 +4,17 @@ import {attempts, firstVersion, fixedVersion, keepsThePromise, longestNote} from
 
 const exampleNote = 'Surprise party on Friday. Don’t tell Sam.';
 
-function Message({title, message, words, t}) {
-  const kept = keepsThePromise(message, words);
+const verdicts = {
+  blank: 'There’s nothing on the note yet.',
+  kept: 'Promise kept. The words on the note aren’t in here.',
+  broken: 'Promise broken. The words on the note are in here.',
+};
+
+function Message({title, version, words, attempt, t}) {
+  const message = version(words, attempt);
+  const verdict = !words.trim() ? 'blank' : keepsThePromise(version, words, attempt) ? 'kept' : 'broken';
   return (
-    <section className={`pocket-message pocket-message--${kept ? 'kept' : 'broken'}`}>
+    <section className={`pocket-message pocket-message--${verdict}`}>
       <h3>{t(title)}</h3>
       <dl>
         <div>
@@ -30,11 +37,7 @@ function Message({title, message, words, t}) {
         ))}
       </dl>
       <p className="pocket-message__verdict" role="status">
-        {t(
-          kept
-            ? 'Promise kept. The words on the note aren’t in here.'
-            : 'Promise broken. The words on the note are in here.',
-        )}
+        {t(verdicts[verdict])}
       </p>
     </section>
   );
@@ -72,8 +75,8 @@ export default function PocketNoteExample({locale = 'en'}) {
       </div>
       <p className="pocket-example__label">{t('What the other company would get:')}</p>
       <div className="pocket-example__messages">
-        <Message title="The first version" message={firstVersion(words, attempt)} words={words} t={t} />
-        <Message title="After the fix" message={fixedVersion(words, attempt)} words={words} t={t} />
+        <Message title="The first version" version={firstVersion} words={words} attempt={attempt} t={t} />
+        <Message title="After the fix" version={fixedVersion} words={words} attempt={attempt} t={t} />
       </div>
       <noscript>
         <p>{t('Changing the note needs JavaScript. The example above still shows the difference.')}</p>

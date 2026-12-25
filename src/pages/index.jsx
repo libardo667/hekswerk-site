@@ -61,8 +61,8 @@ export default function Home() {
               note were in there.
             </p>
             <p>
-              It was fixed before that part was switched on in the city people visit. What’s in your pocket now stays
-              there unless you mention it, and even then the words on the note aren’t sent.
+              It was fixed before that part was switched on in the city people visit. A note you carry around now stays
+              in your pocket. If you mention it, its name goes along, but not what’s written on it.
             </p>
             <div className="work-questions">
               <details>
@@ -87,7 +87,7 @@ export default function Home() {
             </div>
             <p>
               <Link className="text-link" to="/pocket-note">
-                See how it went wrong, and try it yourself
+                See how it went wrong, what the fix doesn’t cover, and try it yourself
               </Link>
             </p>
           </div>
@@ -138,7 +138,7 @@ export default function Home() {
             <p>
               It’s called Hekswerk Assured, and it’s free and open source. It still misses things, and I publish those
               too. It can ask for a check but can’t force one. In its published trials, four out of six pieces of work
-              passed both tests. One that had been reviewed still had a mistake in it.
+              held up. One that had been reviewed still had a mistake in it.
             </p>
             <div className="link-row">
               <Link className="text-link" to={assuredUrl}>

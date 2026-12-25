@@ -2663,6 +2663,10 @@ main p a:not(.button):not(.text-link) {
   border-top-color: #e7aaa2;
 }
 
+.pocket-message--blank {
+  border-top-color: var(--heks-hairline);
+}
+
 .pocket-message h3 {
   margin: 0 0 1rem;
   color: var(--heks-cream);
@@ -2703,6 +2707,10 @@ main p a:not(.button):not(.text-link) {
 
 .pocket-message--broken .pocket-message__verdict {
   color: #e7aaa2;
+}
+
+.pocket-message--blank .pocket-message__verdict {
+  color: var(--heks-muted);
 }
 
 @media (max-width: 760px) {

@@ -46,6 +46,9 @@ jobs:
             test-results
           if-no-files-found: ignore
 
+      - name: Check that the live contact form knows every topic
+        run: node scripts/check-live-intake.mjs
+
       - name: Deploy static site Worker
         uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3
         with:

@@ -113,7 +113,7 @@ test('the homepage leads to the review, and every other service is still one ste
     ['workflow automation', '/work'],
     ['relocation planning', '/relocation'],
     ['More about me', '/about'],
-    ['See how it went wrong, and try it yourself', '/pocket-note'],
+    ['See how it went wrong, what the fix doesn’t cover, and try it yourself', '/pocket-note'],
   ]) {
     await page.goto('/');
     await main.getByRole('link', {name, exact: true}).click();

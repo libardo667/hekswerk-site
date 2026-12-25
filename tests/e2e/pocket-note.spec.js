@@ -6,11 +6,13 @@ const versions = (page) => ({
   fixed: page.locator('.pocket-message').nth(1),
 });
 
-for (const {route, note, unfold, broken, kept, folded} of [
+for (const {route, note, unfold, sameAsScenery, blank, broken, kept, folded} of [
   {
     route: '/pocket-note',
     note: 'Write something on the note',
     unfold: 'I unfold the note',
+    sameAsScenery: ['I', 'tram', 'note', 'bench'],
+    blank: 'There’s nothing on the note yet.',
     broken: 'Promise broken.',
     kept: 'Promise kept.',
     folded: 'A folded note',
@@ -19,6 +21,8 @@ for (const {route, note, unfold, broken, kept, folded} of [
     route: '/nl/pocket-note',
     note: 'Schrijf iets op het briefje',
     unfold: 'Ik vouw het briefje open',
+    sameAsScenery: ['wet', 'bench', 'nat', 'tram'],
+    blank: 'Er staat nog niets op het briefje.',
     broken: 'Belofte gebroken.',
     kept: 'Belofte gehouden.',
     folded: 'Een opgevouwen briefje',
@@ -48,6 +52,15 @@ for (const {route, note, unfold, broken, kept, folded} of [
     await expect(fixed).toContainText(kept);
     if (route.startsWith('/nl')) await expect(fixed).toContainText('verder niets');
 
+    for (const words of sameAsScenery) {
+      await page.getByLabel(note).fill(words);
+      await expect(first).toContainText(broken);
+      await expect(fixed).toContainText(kept);
+    }
+    await page.getByLabel(note).fill(' ');
+    await expect(first).toContainText(blank);
+    await expect(fixed).toContainText(blank);
+
     expect(requests).toEqual([]);
     expect(errors).toEqual([]);
   });
@@ -65,5 +78,14 @@ test('the example still shows the difference without JavaScript', async ({browse
     await expect(fixed).toContainText('Promise kept.');
   } finally {
     await context.close();
+  }
+});
+
+test('pages that sell paid work say it cannot start yet, in both languages', async ({page}) => {
+  for (const path of ['/tech-help', '/work', '/work/brief']) {
+    await page.goto(path);
+    await expect(page.getByText('Paid work starts once I’m registered', {exact: false})).toBeVisible();
+    await page.goto(`/nl${path}`);
+    await expect(page.getByText('Betaald werk begint zodra ik in Nederland', {exact: false})).toBeVisible();
   }
 });

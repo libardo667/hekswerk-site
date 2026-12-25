@@ -37,6 +37,7 @@ export default function Work() {
               <span className="eyebrow">Starting price (excl. VAT)</span>
               <strong>{offer.pricing.standard.price}</strong>
               <p>One workflow across 1 to 3 systems, tested and handed off.</p>
+              <p>Paid work starts once I’m registered as a business in the Netherlands. You can already write to me.</p>
               <div className="offer-quick-facts">
                 <span>
                   <b>{offer.pricing.scoping.price}</b> optional scoping (credited toward the build)

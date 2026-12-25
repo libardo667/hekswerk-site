@@ -70,17 +70,31 @@ export default function PocketNote({children}) {
 
             <h2>What changed</h2>
             <p>
-              What’s in your pocket is no longer on the list unless you mention it. If you do, only its name goes along.
-              The words on it stay behind.
+              A note you carry around is no longer on the list unless you mention it. If you do, its name goes along,
+              and the state it’s in, such as “torn”. What’s written on it stays behind.
             </p>
             <p>
               There’s also a test now that puts a note in a pocket, tries things, and fails if the words on it get out.
             </p>
 
+            <h2>What the fix doesn’t cover</h2>
+            <p>
+              Something you picked up on the same spot within the last hour still goes along in full. That’s on purpose:
+              anybody there could have seen you take it.
+            </p>
+            <p>
+              An AI describes the state a thing is in. If it ever repeated the words on a note there, they would go
+              along too. I haven’t ruled that out.
+            </p>
+
             <h2>What you can’t check</h2>
             <p>
-              The original code is private, so for the story you have to take my word. This is also one promise in one
-              project. It doesn’t show that everything else in there is right. The small copy you can read for yourself.
+              The code of this city is private, and separate from the public WorldWeaver project. So for the story you
+              have to take my word. I also haven’t traced what was sent from the test city before the fix.
+            </p>
+            <p>
+              This is one promise in one project. It doesn’t show that everything else in there is right. The small copy
+              you can read for yourself.
             </p>
             <div className="link-row">
               <Link className="text-link" to={sourceUrl}>

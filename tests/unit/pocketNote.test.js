@@ -14,7 +14,11 @@ const [wave, unfold] = attempts;
 
 describe('the pocket-note example', () => {
   it.each(notes)('shows the first version breaking the promise for %j, whatever is tried', (words) => {
-    for (const attempt of attempts) expect(keepsThePromise(firstVersion(words, attempt), words)).toBe(false);
+    for (const attempt of attempts) expect(keepsThePromise(firstVersion, words, attempt)).toBe(false);
+  });
+
+  it.each(notes)('shows the fixed version keeping it for %j, also when the scenery uses the same words', (words) => {
+    for (const attempt of attempts) expect(keepsThePromise(fixedVersion, words, attempt)).toBe(true);
   });
 
   it('never lets the fixed version depend on what is written, whatever is tried', () => {
@@ -30,11 +34,10 @@ describe('the pocket-note example', () => {
     expect(names(unfold)).toEqual(['A bench', 'A folded note']);
   });
 
-  it('finds the words wherever in the message they end up', () => {
-    const clean = fixedVersion('secret', wave);
-    expect(keepsThePromise(clean, 'secret')).toBe(true);
-    expect(keepsThePromise({...clean, place: 'Near a secret door'}, 'secret')).toBe(false);
-    expect(keepsThePromise({...clean, things: [{name: 'A bench', looks: 'secret'}]}, 'secret')).toBe(false);
+  it('notices the words wherever in the message they end up', () => {
+    const leaksInPlace = (words, attempt) => ({...fixedVersion(words, attempt), place: `Near ${words}`});
+    const leaksItsLength = (words, attempt) => ({...fixedVersion(words, attempt), size: words.length});
+    for (const leak of [leaksInPlace, leaksItsLength]) expect(keepsThePromise(leak, 'secret', wave)).toBe(false);
   });
 
   it('sends no more than the original did', () => {

@@ -1,4 +1,26 @@
 export default {
+  'It was fixed before that part was switched on in the city people visit. A note you carry around now stays in your pocket. If you mention it, its name goes along, but not what’s written on it.':
+    'Het was opgelost voordat dat deel aanging in de stad waar mensen komen. Een briefje dat je bij je draagt, blijft nu in je zak. Noem je het zelf, dan gaat de naam mee, maar niet wat erop staat.',
+  'See how it went wrong, what the fix doesn’t cover, and try it yourself':
+    'Bekijk hoe het misging en wat de oplossing niet dekt, en probeer het zelf',
+  'It’s called Hekswerk Assured, and it’s free and open source. It still misses things, and I publish those too. It can ask for a check but can’t force one. In its published trials, four out of six pieces of work held up. One that had been reviewed still had a mistake in it.':
+    'De tool heet Hekswerk Assured en is gratis en open source. Hij mist nog steeds dingen, en die publiceer ik ook. Hij kan om een controle vragen, maar die niet afdwingen. In de gepubliceerde proeven bleven vier van de zes stukken werk overeind. In een stuk dat wel was gecontroleerd, zat toch nog een fout.',
+  'A note you carry around is no longer on the list unless you mention it. If you do, its name goes along, and the state it’s in, such as “torn”. What’s written on it stays behind.':
+    'Een briefje dat je bij je draagt, staat niet meer op de lijst, tenzij je het zelf noemt. Dan gaat de naam mee, en de staat waarin het is, zoals “gescheurd”. Wat erop staat, blijft achter.',
+  'What the fix doesn’t cover': 'Wat de oplossing niet dekt',
+  'Something you picked up on the same spot within the last hour still goes along in full. That’s on purpose: anybody there could have seen you take it.':
+    'Iets wat je het afgelopen uur op dezelfde plek hebt opgepakt, gaat nog wel helemaal mee. Dat is met opzet: iedereen daar kon zien dat je het pakte.',
+  'An AI describes the state a thing is in. If it ever repeated the words on a note there, they would go along too. I haven’t ruled that out.':
+    'Een AI omschrijft in welke staat iets is. Als die daar ooit de woorden op een briefje zou herhalen, gaan ze toch mee. Dat heb ik niet uitgesloten.',
+  'The code of this city is private, and separate from the public WorldWeaver project. So for the story you have to take my word. I also haven’t traced what was sent from the test city before the fix.':
+    'De code van deze stad is niet openbaar en staat los van het openbare WorldWeaver-project. Voor het verhaal moet je me dus op mijn woord geloven. Ik heb ook niet nagetrokken wat er vóór de oplossing vanuit de teststad is verstuurd.',
+  'This is one promise in one project. It doesn’t show that everything else in there is right. The small copy you can read for yourself.':
+    'Dit is één belofte in één project. Het laat niet zien dat al het andere daar klopt. De kleine kopie kun je zelf lezen.',
+  'There’s nothing on the note yet.': 'Er staat nog niets op het briefje.',
+  'Paid work starts once I’m registered as a business in the Netherlands. You can already write to me.':
+    'Betaald werk begint zodra ik in Nederland als bedrijf ben ingeschreven. Je kunt me nu al schrijven.',
+  'Paid work starts once I’m registered as a business in the Netherlands.':
+    'Betaald werk begint zodra ik in Nederland als bedrijf ben ingeschreven.',
   'Does it really do what it says? | Hekswerk': 'Doet het echt wat het belooft? | Hekswerk',
   'You built something with AI and people are going to rely on it. Name the one promise it has to keep, and I’ll try to prove that it doesn’t. Free, with a report in plain language.':
     'Je hebt iets met AI gemaakt en mensen gaan erop vertrouwen. Noem de ene belofte die het moet houden, dan probeer ik te bewijzen dat het niet klopt. Gratis, met een verslag in gewone taal.',
@@ -19,8 +41,6 @@ export default {
     'Ik bouw aan een kleine verzonnen stad waar mensen in rond kunnen lopen. Je kunt er dingen meenemen, zoals een opgevouwen briefje in je jaszak. Probeer je iets ongewoons, dan helpt een AI-model van een ander bedrijf bepalen wat er gebeurt. De belofte was dat dit bedrijf alleen te zien kreeg wat iedereen op straat kon zien.',
   'One AI agent built that part. Then a second agent, which hadn’t seen the work being made, went looking for mistakes. It put a note in a pocket, tried something, and looked at what would be sent. The words on the note were in there.':
     'Eén AI-agent bouwde dat deel. Daarna ging een tweede agent, die niet had gezien hoe het was gemaakt, op zoek naar fouten. Die stopte een briefje in een jaszak, probeerde iets en keek wat er verstuurd zou worden. De woorden op het briefje stonden erbij.',
-  'It was fixed before that part was switched on in the city people visit. What’s in your pocket now stays there unless you mention it, and even then the words on the note aren’t sent.':
-    'Het was opgelost voordat dat deel aanging in de stad waar mensen komen. Wat in je zak zit, blijft daar nu, tenzij je het zelf noemt. En ook dan worden de woorden op het briefje niet verstuurd.',
   'Why does that matter?': 'Waarom maakt dat uit?',
   'Because you wouldn’t notice. Something can work perfectly well and still send out what it shouldn’t. To find out, you have to put something private in and look at what comes out.':
     'Omdat je het niet zou merken. Iets kan prima werken en toch versturen wat niet de bedoeling is. Om daarachter te komen, moet je er iets geheims in stoppen en kijken wat eruit komt.',
@@ -30,7 +50,6 @@ export default {
     'De mensen die je app gebruiken, kunnen dit niet controleren. Ze moeten jou op je woord geloven. En als je zelf geen code kunt lezen, geloof jij de AI op z’n woord.',
   'So I don’t stop at whether it runs. I take the promise and go looking for the situation where it breaks.':
     'Daarom stop ik niet zodra iets werkt. Ik neem de belofte en ga op zoek naar de situatie waarin die breekt.',
-  'See how it went wrong, and try it yourself': 'Bekijk hoe het misging en probeer het zelf',
   'Free, one promise at a time': 'Gratis, één belofte per keer',
   'You name the promise': 'Jij noemt de belofte',
   'What does it have to get right? “Only I can see my photos.” “Nobody gets charged twice.” One is enough.':
@@ -55,8 +74,6 @@ export default {
     'Ik bouw het liefst eerst wat ik echt wil hebben, vanaf de basis, en werk daarna alles af wat stukgaat. In mijn ervaring hebben AI-agenten moeite met dat tweede deel. Ze bouwen in één keer door naar wat ze denken dat je wilt, en onderweg kijkt er niemand anders mee. Daar zorgt de tool voor: bouwen, een frisse agent laten proberen het stuk te maken, oplossen, opnieuw controleren.',
   'That last step isn’t a formality. On the day it caught the note, later rounds found mistakes that earlier fixes had caused.':
     'Die laatste stap is geen formaliteit. Op de dag dat het briefje werd ontdekt, vonden latere rondes fouten die door eerdere oplossingen waren ontstaan.',
-  'It’s called Hekswerk Assured, and it’s free and open source. It still misses things, and I publish those too. It can ask for a check but can’t force one. In its published trials, four out of six pieces of work passed both tests. One that had been reviewed still had a mistake in it.':
-    'De tool heet Hekswerk Assured en is gratis en open source. Hij mist nog steeds dingen, en die publiceer ik ook. Hij kan om een controle vragen, maar die niet afdwingen. In de gepubliceerde proeven slaagden vier van de zes stukken werk voor beide tests. In een stuk dat wel was gecontroleerd, zat toch nog een fout.',
   'See the tool on GitHub': 'Bekijk de tool op GitHub',
   'Read the trials, misses included': 'Lees de proeven, ook wat er is gemist',
   'To be honest': 'Eerlijk is eerlijk',
@@ -149,13 +166,9 @@ export default {
   'The mistake was already in a test city with made-up people. It was fixed the same morning, before that part was switched on in the city people visit.':
     'De fout zat al in een teststad met verzonnen mensen. Dezelfde ochtend was die opgelost, voordat dat deel aanging in de stad waar mensen komen.',
   'What changed': 'Wat er is veranderd',
-  'What’s in your pocket is no longer on the list unless you mention it. If you do, only its name goes along. The words on it stay behind.':
-    'Wat in je zak zit, staat niet meer op de lijst, tenzij je het zelf noemt. Dan gaat alleen de naam mee. De woorden die erop staan, blijven achter.',
   'There’s also a test now that puts a note in a pocket, tries things, and fails if the words on it get out.':
     'Er is nu ook een test die een briefje in een zak stopt, dingen probeert en mislukt als de woorden naar buiten komen.',
   'What you can’t check': 'Wat je niet kunt nagaan',
-  'The original code is private, so for the story you have to take my word. This is also one promise in one project. It doesn’t show that everything else in there is right. The small copy you can read for yourself.':
-    'De oorspronkelijke code is niet openbaar, dus voor het verhaal moet je me op mijn woord geloven. Dit is ook maar één belofte in één project. Het laat niet zien dat al het andere daar klopt. De kleine kopie kun je zelf lezen.',
   'Read the code of the small copy': 'Lees de code van de kleine kopie',
   'Why this matters': 'Waarom dit uitmaakt',
   'The page may have moved, or the address may be incomplete. You can start again from the homepage, or write to me.':

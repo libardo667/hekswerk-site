@@ -51,6 +51,9 @@ jobs:
             test-results
           if-no-files-found: ignore
 
+      - name: Check that the live contact form knows every topic
+        run: node scripts/check-live-intake.mjs
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:

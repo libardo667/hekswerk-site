@@ -1,7 +1,8 @@
 // A small copy of a real mistake, made for /pocket-note. The original code is private.
 //
 // The promise: the outside AI model is only sent what anybody in the street could see.
-// `firstVersion` breaks it the way the original did. `fixedVersion` keeps it the way the fix does.
+// `firstVersion` breaks it the way the original did. `fixedVersion` does what the fix does for a note
+// somebody has been carrying around. The page lists what the fix doesn't cover.
 // Nothing here sends anything anywhere. Both functions only return what would have been sent.
 
 export const longestNote = 90;
@@ -43,10 +44,8 @@ export function fixedVersion(words, attempt) {
   };
 }
 
-// Looks at the whole message, not at the one field where the words are expected.
-export function keepsThePromise(message, words) {
-  const secret = words.trim().slice(0, longestNote);
-  if (!secret) return true;
-  const values = (value) => (value && typeof value === 'object' ? Object.values(value).flatMap(values) : [value]);
-  return !values(message).some((value) => String(value).includes(secret));
+// Would the other company get the same message if the note were blank? Then nothing on it got out.
+// Looking for the typed words in the message would not do: "tram" is in there without any note.
+export function keepsThePromise(version, words, attempt) {
+  return JSON.stringify(version(words, attempt)) === JSON.stringify(version('', attempt));
 }

@@ -109,7 +109,8 @@ comprehension correction was warranted.
 
 Deploy the intake Worker first (`npm run worker:deploy`), then push the site to `main`. A site that offers a topic the
 deployed Worker does not know gets HTTP 400 on every such message. This applies to the `review` topic, which is also the
-form's default. For a site rollback, leave the newer Worker in place: it still accepts every older topic.
+form's default. Both deploy workflows run `scripts/check-live-intake.mjs` first and stop if the live Worker refuses a
+topic. It fills in the spam field, so no email is sent. For a site rollback, leave the newer Worker in place: it still accepts every older topic.
 
 ### Website rollback
 

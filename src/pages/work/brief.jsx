@@ -46,6 +46,7 @@ export default function WorkBrief() {
                 <span>Starting price (excl. VAT)</span>
                 <strong>{offer.pricing.standard.price}</strong>
                 <p>Most Operations Automation Sprints start here.</p>
+                <p>Paid work starts once I’m registered as a business in the Netherlands.</p>
               </aside>
             </div>
           </header>
