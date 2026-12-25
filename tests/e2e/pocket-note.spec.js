@@ -100,10 +100,10 @@ test('the story lists what the fix does not cover, in both languages', async ({p
       '/pocket-note',
       'What the fix doesn’t cover',
       [
-        'those words are sent at that moment',
-        'what’s in the name gets out',
+        'your words can still be in there',
+        'what’s in the name gets out. If you made the note by trying, an AI makes up that name, and your words can end up in it.',
         'can sometimes find out that it’s on there',
-        'but not what’s written on it',
+        'its name does, but not what else is written on it',
         'goes along with what it says',
       ],
     ],
@@ -111,10 +111,10 @@ test('the story lists what the fix does not cover, in both languages', async ({p
       '/nl/pocket-note',
       'Wat de oplossing niet dekt',
       [
-        'worden die woorden op dat moment verstuurd',
-        'wat in de naam staat, komt naar buiten',
+        'daar kunnen jouw woorden nog in staan',
+        'wat in de naam staat, komt naar buiten. Heb je het briefje gemaakt door iets te proberen, dan bedenkt een AI die naam, en daar kunnen jouw woorden in terechtkomen.',
         'er soms achter komen dat het erop staat',
-        'maar niet wat erop staat',
+        'de naam wel, maar niet wat er verder op staat',
         'gaat mee met wat erop staat',
       ],
     ],
@@ -142,12 +142,12 @@ test('the homepage and the story say where the second leak was open, and what th
     [
       '/pocket-note',
       'This time it was open in the city people visit, for about two hours.',
-      'nobody there had just picked one up either.',
+      'That same agent looked it up in the city’s own records: nobody there had just picked one up either. So as far as those show, no words from a note in anybody’s hands or pocket went out there.',
     ],
     [
       '/nl/pocket-note',
       'Deze keer stond het open in de stad waar mensen komen, ongeveer twee uur lang.',
-      'niemand daar had er net een opgepakt.',
+      'Diezelfde agent heeft het opgezocht in de gegevens van de stad zelf: niemand daar had er net een opgepakt. Voor zover daaruit blijkt, zijn er daar dus geen woorden naar buiten gegaan van een briefje dat iemand in handen of op zak had.',
     ],
   ]) {
     await page.goto(path);

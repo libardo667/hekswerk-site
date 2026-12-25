@@ -84,9 +84,9 @@ export default function PocketNote({children}) {
             </p>
             <p>
               This time it was open in the city people visit, for about two hours. Only two things had been tried there
-              by then, both by an AI agent testing it, and neither was a note. An AI agent looked it up in the city’s
-              own records: nobody there had just picked one up either. So as far as those show, no words from a note in
-              anybody’s hands or pocket went out there.
+              by then, both by an AI agent testing it, and neither was a note. That same agent looked it up in the
+              city’s own records: nobody there had just picked one up either. So as far as those show, no words from a
+              note in anybody’s hands or pocket went out there.
             </p>
             <p>
               It was fixed the same day. About something in anybody’s hands, the other company now gets its name and a
@@ -110,8 +110,8 @@ export default function PocketNote({children}) {
                 sometimes find out that it’s on there.
               </li>
               <li>
-                Something you picked up on the same spot within the last hour can go along without you mentioning it,
-                but not what’s written on it. Anybody there could have seen you take it.
+                Something you picked up on the same spot within the last hour can go along without you mentioning it:
+                its name does, but not what else is written on it. Anybody there could have seen you take it.
               </li>
               <li>Something lying in the open goes along with what it says. Anybody there could read it.</li>
             </ul>
