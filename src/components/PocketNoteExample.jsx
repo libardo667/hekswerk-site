@@ -76,7 +76,7 @@ export default function PocketNoteExample({locale = 'en'}) {
       <p className="pocket-example__label">{t('What the other company would get:')}</p>
       <div className="pocket-example__messages">
         <Message title="The first version" version={firstVersion} words={words} attempt={attempt} t={t} />
-        <Message title="After the fix" version={fixedVersion} words={words} attempt={attempt} t={t} />
+        <Message title="After the first fix" version={fixedVersion} words={words} attempt={attempt} t={t} />
       </div>
       <noscript>
         <p>{t('Changing the note needs JavaScript. The example above still shows the difference.')}</p>

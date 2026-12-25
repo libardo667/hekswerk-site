@@ -47,8 +47,8 @@ export default function PocketNote({children}) {
               <span className="eyebrow">Try it</span>
               <h2>Put a note in your pocket</h2>
               <p>
-                This is a small copy of the mistake, made for this page. It runs in your browser, and what you type
-                isn’t sent anywhere.
+                This is a small copy of the first mistake, made for this page. It runs in your browser, and what you
+                type isn’t sent anywhere.
               </p>
             </div>
             {children}
@@ -70,27 +70,54 @@ export default function PocketNote({children}) {
 
             <h2>What changed</h2>
             <p>
-              A note you carry around is no longer on the list unless you mention it. If you do, its name goes along,
-              and the state it’s in, such as “torn”. What’s written on it stays behind.
+              The first fix kept a note you carry around off the list, unless you mentioned it. If you did, its name
+              went along, and the state it was in, such as “torn”. What’s written on it was meant to stay behind.
+            </p>
+            <p>There was a test too. It put a note in a pocket, tried things, and failed if the words on it got out.</p>
+
+            <h2>That wasn’t enough</h2>
+            <p>
+              While I was working on this page, an AI agent checked that fix against the code again. You can also make a
+              note by trying something. What you wrote could then end up in the state of the note. So if you mentioned
+              it later, the words went along after all. And if you had just picked a note up, its words went along even
+              if you didn’t mention it. The test didn’t cover either of those.
             </p>
             <p>
-              There’s also a test now that puts a note in a pocket, tries things, and fails if the words on it get out.
+              This time it was open in the city people visit, for about two hours. Only two things had been tried there
+              by then, both by an AI agent testing it, and neither was a note.
+            </p>
+            <p>
+              It was fixed the same day. About something in anybody’s hands, the other company now gets its name and a
+              few words from a fixed list, such as “folded” or “lit”. The agent tried again on a temporary copy, with
+              notes made in different ways. What was written on them stayed in, apart from what’s below.
             </p>
 
             <h2>What the fix doesn’t cover</h2>
-            <p>
-              Something you picked up on the same spot within the last hour still goes along in full. That’s on purpose:
-              anybody there could have seen you take it.
-            </p>
-            <p>
-              An AI describes the state a thing is in. If it ever repeated the words on a note there, they would go
-              along too. I haven’t ruled that out.
-            </p>
+            <ul>
+              <li>
+                If you write something by trying it, those words are sent at that moment, because they’re part of what
+                you try. If it was out of the ordinary, a description of it can go along again with whatever anybody
+                tries later.
+              </li>
+              <li>
+                The name of a note does go along. Some writing is cut off it, such as quotes, but not everything. So
+                what you put in the name can get out.
+              </li>
+              <li>
+                If you use a word that’s also on the note, the other company can find out that it’s on there. That
+                happens when my own small model misses that there’s writing on it.
+              </li>
+              <li>
+                Something you picked up on the same spot within the last hour can go along without you mentioning it,
+                but not what’s written on it. Anybody there could have seen you take it.
+              </li>
+              <li>Something lying in the open goes along with what it says. Anybody there could read it.</li>
+            </ul>
 
             <h2>What you can’t check</h2>
             <p>
               The code of this city is private, and separate from the public WorldWeaver project. So for the story you
-              have to take my word. I also haven’t traced what was sent from the test city before the fix.
+              have to take my word. I also haven’t traced what was sent from the test city before these fixes.
             </p>
             <p>
               This is one promise in one project. It doesn’t show that everything else in there is right. The small copy

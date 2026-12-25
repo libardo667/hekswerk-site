@@ -1,19 +1,32 @@
 export default {
-  'It was fixed before that part was switched on in the city people visit. A note you carry around now stays in your pocket. If you mention it, its name goes along, but not what’s written on it.':
-    'Het was opgelost voordat dat deel aanging in de stad waar mensen komen. Een briefje dat je bij je draagt, blijft nu in je zak. Noem je het zelf, dan gaat de naam mee, maar niet wat erop staat.',
+  'It was fixed before that part was switched on in the city people visit. But some notes could still get out another way, and that was open there for about two hours. Only two things had been tried there by then, both by an AI agent testing it, and neither was a note. That’s fixed now too.':
+    'Het was opgelost voordat dat deel aanging in de stad waar mensen komen. Maar sommige briefjes konden nog op een andere manier naar buiten, en dat stond daar ongeveer twee uur open. Er waren toen pas twee dingen geprobeerd, allebei door een AI-agent die het testte, en geen van beide was een briefje. Dat is nu ook opgelost.',
   'See how it went wrong, what the fix doesn’t cover, and try it yourself':
     'Bekijk hoe het misging en wat de oplossing niet dekt, en probeer het zelf',
   'It’s called Hekswerk Assured, and it’s free and open source. It still misses things, and I publish those too. It can ask for a check but can’t force one. In its published trials, four out of six pieces of work held up. One that had been reviewed still had a mistake in it.':
     'De tool heet Hekswerk Assured en is gratis en open source. Hij mist nog steeds dingen, en die publiceer ik ook. Hij kan om een controle vragen, maar die niet afdwingen. In de gepubliceerde proeven bleven vier van de zes stukken werk overeind. In een stuk dat wel was gecontroleerd, zat toch nog een fout.',
-  'A note you carry around is no longer on the list unless you mention it. If you do, its name goes along, and the state it’s in, such as “torn”. What’s written on it stays behind.':
-    'Een briefje dat je bij je draagt, staat niet meer op de lijst, tenzij je het zelf noemt. Dan gaat de naam mee, en de staat waarin het is, zoals “gescheurd”. Wat erop staat, blijft achter.',
+  'The first fix kept a note you carry around off the list, unless you mentioned it. If you did, its name went along, and the state it was in, such as “torn”. What’s written on it was meant to stay behind.':
+    'De eerste oplossing hield een briefje dat je bij je draagt van de lijst, tenzij je het zelf noemde. Dan ging de naam mee, en de staat waarin het was, zoals “gescheurd”. Wat erop staat, moest achterblijven.',
+  'That wasn’t enough': 'Dat was niet genoeg',
+  'While I was working on this page, an AI agent checked that fix against the code again. You can also make a note by trying something. What you wrote could then end up in the state of the note. So if you mentioned it later, the words went along after all. And if you had just picked a note up, its words went along even if you didn’t mention it. The test didn’t cover either of those.':
+    'Terwijl ik aan deze pagina werkte, vergeleek een AI-agent die oplossing nog eens met de code. Je kunt ook een briefje maken door iets te proberen. Wat je schreef, kon dan in de staat van het briefje terechtkomen. Noemde je het later, dan gingen de woorden toch mee. En had je een briefje net opgepakt, dan gingen de woorden zelfs mee als je het niet noemde. De test keek naar geen van beide.',
+  'This time it was open in the city people visit, for about two hours. Only two things had been tried there by then, both by an AI agent testing it, and neither was a note.':
+    'Deze keer stond het open in de stad waar mensen komen, ongeveer twee uur lang. Er waren toen pas twee dingen geprobeerd, allebei door een AI-agent die het testte, en geen van beide was een briefje.',
+  'It was fixed the same day. About something in anybody’s hands, the other company now gets its name and a few words from a fixed list, such as “folded” or “lit”. The agent tried again on a temporary copy, with notes made in different ways. What was written on them stayed in, apart from what’s below.':
+    'Dezelfde dag was het opgelost. Van iets dat iemand in handen heeft, krijgt het andere bedrijf nu de naam en een paar woorden uit een vaste lijst, zoals “opgevouwen” of “aangestoken”. De agent probeerde het opnieuw op een tijdelijke kopie, met briefjes die op verschillende manieren waren gemaakt. Wat erop stond, bleef binnen, op wat hieronder staat na.',
   'What the fix doesn’t cover': 'Wat de oplossing niet dekt',
-  'Something you picked up on the same spot within the last hour still goes along in full. That’s on purpose: anybody there could have seen you take it.':
-    'Iets wat je het afgelopen uur op dezelfde plek hebt opgepakt, gaat nog wel helemaal mee. Dat is met opzet: iedereen daar kon zien dat je het pakte.',
-  'An AI describes the state a thing is in. If it ever repeated the words on a note there, they would go along too. I haven’t ruled that out.':
-    'Een AI omschrijft in welke staat iets is. Als die daar ooit de woorden op een briefje zou herhalen, gaan ze toch mee. Dat heb ik niet uitgesloten.',
-  'The code of this city is private, and separate from the public WorldWeaver project. So for the story you have to take my word. I also haven’t traced what was sent from the test city before the fix.':
-    'De code van deze stad is niet openbaar en staat los van het openbare WorldWeaver-project. Voor het verhaal moet je me dus op mijn woord geloven. Ik heb ook niet nagetrokken wat er vóór de oplossing vanuit de teststad is verstuurd.',
+  'If you write something by trying it, those words are sent at that moment, because they’re part of what you try. If it was out of the ordinary, a description of it can go along again with whatever anybody tries later.':
+    'Schrijf je iets door het te proberen, dan worden die woorden op dat moment verstuurd, want ze horen bij wat je probeert. Was het iets ongewoons, dan kan een omschrijving ervan opnieuw meegaan met wat wie dan ook later probeert.',
+  'The name of a note does go along. Some writing is cut off it, such as quotes, but not everything. So what you put in the name can get out.':
+    'De naam van een briefje gaat wel mee. Sommige tekst wordt eraf geknipt, zoals citaten, maar niet alles. Wat je in de naam zet, kan dus naar buiten komen.',
+  'If you use a word that’s also on the note, the other company can find out that it’s on there. That happens when my own small model misses that there’s writing on it.':
+    'Gebruik je een woord dat ook op het briefje staat, dan kan het andere bedrijf erachter komen dat het erop staat. Dat gebeurt als mijn eigen kleine model mist dat er iets op geschreven is.',
+  'Something you picked up on the same spot within the last hour can go along without you mentioning it, but not what’s written on it. Anybody there could have seen you take it.':
+    'Iets wat je het afgelopen uur op dezelfde plek hebt opgepakt, kan meegaan zonder dat je het noemt, maar niet wat erop staat. Iedereen daar kon zien dat je het pakte.',
+  'Something lying in the open goes along with what it says. Anybody there could read it.':
+    'Iets wat open en bloot ligt, gaat mee met wat erop staat. Iedereen daar kan het lezen.',
+  'The code of this city is private, and separate from the public WorldWeaver project. So for the story you have to take my word. I also haven’t traced what was sent from the test city before these fixes.':
+    'De code van deze stad is niet openbaar en staat los van het openbare WorldWeaver-project. Voor het verhaal moet je me dus op mijn woord geloven. Ik heb ook niet nagetrokken wat er vóór deze oplossingen vanuit de teststad is verstuurd.',
   'This is one promise in one project. It doesn’t show that everything else in there is right. The small copy you can read for yourself.':
     'Dit is één belofte in één project. Het laat niet zien dat al het andere daar klopt. De kleine kopie kun je zelf lezen.',
   'There’s nothing on the note yet.': 'Er staat nog niets op het briefje.',
@@ -139,8 +152,8 @@ export default {
     'Er zat een controle bij de deur. Die keek wat voor soort vraag er werd gesteld. Die keek niet wat er in de vraag stond, dus het briefje ging mee.',
   'Try it': 'Probeer het',
   'Put a note in your pocket': 'Stop een briefje in je zak',
-  'This is a small copy of the mistake, made for this page. It runs in your browser, and what you type isn’t sent anywhere.':
-    'Dit is een kleine kopie van de fout, gemaakt voor deze pagina. Hij werkt in je browser, en wat je typt wordt nergens naartoe gestuurd.',
+  'This is a small copy of the first mistake, made for this page. It runs in your browser, and what you type isn’t sent anywhere.':
+    'Dit is een kleine kopie van de eerste fout, gemaakt voor deze pagina. Hij werkt in je browser, en wat je typt wordt nergens naartoe gestuurd.',
   'Write something on the note': 'Schrijf iets op het briefje',
   'Then do something': 'Doe daarna iets',
   'I wave at the tram': 'Ik zwaai naar de tram',
@@ -155,7 +168,7 @@ export default {
   'A folded note': 'Een opgevouwen briefje',
   'Surprise party on Friday. Don’t tell Sam.': 'Vrijdag verrassingsfeest. Niks tegen Sam zeggen.',
   'Promise broken. The words on the note are in here.': 'Belofte gebroken. De woorden op het briefje staan hierin.',
-  'After the fix': 'Na de oplossing',
+  'After the first fix': 'Na de eerste oplossing',
   'Promise kept. The words on the note aren’t in here.':
     'Belofte gehouden. De woorden op het briefje staan hier niet in.',
   'Changing the note needs JavaScript. The example above still shows the difference.':
@@ -166,8 +179,8 @@ export default {
   'The mistake was already in a test city with made-up people. It was fixed the same morning, before that part was switched on in the city people visit.':
     'De fout zat al in een teststad met verzonnen mensen. Dezelfde ochtend was die opgelost, voordat dat deel aanging in de stad waar mensen komen.',
   'What changed': 'Wat er is veranderd',
-  'There’s also a test now that puts a note in a pocket, tries things, and fails if the words on it get out.':
-    'Er is nu ook een test die een briefje in een zak stopt, dingen probeert en mislukt als de woorden naar buiten komen.',
+  'There was a test too. It put a note in a pocket, tried things, and failed if the words on it got out.':
+    'Er was ook een test. Die stopte een briefje in een zak, probeerde dingen en mislukte als de woorden naar buiten kwamen.',
   'What you can’t check': 'Wat je niet kunt nagaan',
   'Read the code of the small copy': 'Lees de code van de kleine kopie',
   'Why this matters': 'Waarom dit uitmaakt',

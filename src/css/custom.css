@@ -2541,6 +2541,7 @@ main p a:not(.button):not(.text-link) {
 }
 
 .plain-copy p + h2,
+.plain-copy ul + h2,
 .plain-copy .link-row + h2 {
   margin-top: 3rem;
 }

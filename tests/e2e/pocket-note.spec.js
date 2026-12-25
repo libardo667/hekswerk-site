@@ -89,3 +89,51 @@ test('pages that sell paid work say it cannot start yet, in both languages', asy
     await expect(page.getByText('Betaald werk begint zodra ik in Nederland', {exact: false})).toBeVisible();
   }
 });
+
+// This keeps the list complete in both languages. Whether it is true is checked against the private code (POC-08).
+test('the story lists what the fix does not cover, in both languages', async ({page}) => {
+  for (const [path, heading, gaps] of [
+    [
+      '/pocket-note',
+      'What the fix doesn’t cover',
+      [
+        'those words are sent at that moment',
+        'what you put in the name can get out',
+        'can find out that it’s on there',
+        'but not what’s written on it',
+        'goes along with what it says',
+      ],
+    ],
+    [
+      '/nl/pocket-note',
+      'Wat de oplossing niet dekt',
+      [
+        'worden die woorden op dat moment verstuurd',
+        'Wat je in de naam zet, kan dus naar buiten komen',
+        'erachter komen dat het erop staat',
+        'maar niet wat erop staat',
+        'gaat mee met wat erop staat',
+      ],
+    ],
+  ]) {
+    await page.goto(path);
+    const list = page
+      .getByRole('heading', {name: heading})
+      .locator('xpath=following-sibling::*[1]')
+      .getByRole('listitem');
+    await expect(list).toHaveCount(gaps.length);
+    for (const [index, gap] of gaps.entries()) await expect(list.nth(index)).toContainText(gap);
+  }
+});
+
+test('the homepage and the story both say it was open in the city people visit', async ({page}) => {
+  for (const [paths, words] of [
+    [['/', '/pocket-note'], 'about two hours'],
+    [['/nl', '/nl/pocket-note'], 'ongeveer twee uur'],
+  ]) {
+    for (const path of paths) {
+      await page.goto(path);
+      await expect(page.getByRole('main')).toContainText(words);
+    }
+  }
+});

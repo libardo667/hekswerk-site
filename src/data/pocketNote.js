@@ -1,8 +1,9 @@
 // A small copy of a real mistake, made for /pocket-note. The original code is private.
 //
 // The promise: the outside AI model is only sent what anybody in the street could see.
-// `firstVersion` breaks it the way the original did. `fixedVersion` does what the fix does for a note
-// somebody has been carrying around. The page lists what the fix doesn't cover.
+// `firstVersion` breaks it the way the original did. `fixedVersion` does what the first fix did for a note
+// somebody has been carrying around, with its words in the usual place. That fix also sent the state a thing was in,
+// and for some notes the words were in there. The page tells about that, and lists what the second fix doesn't cover.
 // Nothing here sends anything anywhere. Both functions only return what would have been sent.
 
 export const longestNote = 90;
