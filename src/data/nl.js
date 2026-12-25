@@ -21,8 +21,8 @@ export default {
     'De naam van een briefje gaat wel mee, dus wat in de naam staat, komt naar buiten. Heb je het briefje gemaakt door iets te proberen, dan bedenkt een AI die naam, en daar kunnen jouw woorden in terechtkomen.',
   'If you use a word that’s also on the note, or describe the note by what’s on it, the other company can sometimes find out that it’s on there.':
     'Gebruik je een woord dat ook op het briefje staat, of omschrijf je het briefje met wat erop staat, dan kan het andere bedrijf er soms achter komen dat het erop staat.',
-  'Something you picked up on the same spot within the last hour can go along without you mentioning it: its name does, but not what else is written on it. Anybody there could have seen you take it.':
-    'Iets wat je het afgelopen uur op dezelfde plek hebt opgepakt, kan meegaan zonder dat je het noemt: de naam wel, maar niet wat er verder op staat. Iedereen daar kon zien dat je het pakte.',
+  'Something that came into your hands within the last hour can go along without you mentioning it: its name does, but not what else is written on it.':
+    'Iets wat je het afgelopen uur in handen hebt gekregen, kan meegaan zonder dat je het noemt: de naam wel, maar niet wat er verder op staat.',
   'Something lying in the open goes along with what it says. Anybody there could read it.':
     'Iets wat open en bloot ligt, gaat mee met wat erop staat. Iedereen daar kan het lezen.',
   'The code of this city is private, and separate from the public WorldWeaver project. So for the story you have to take my word. I also haven’t traced what was sent from the test city before these fixes.':

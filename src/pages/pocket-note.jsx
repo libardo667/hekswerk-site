@@ -110,8 +110,8 @@ export default function PocketNote({children}) {
                 sometimes find out that it’s on there.
               </li>
               <li>
-                Something you picked up on the same spot within the last hour can go along without you mentioning it:
-                its name does, but not what else is written on it. Anybody there could have seen you take it.
+                Something that came into your hands within the last hour can go along without you mentioning it: its
+                name does, but not what else is written on it.
               </li>
               <li>Something lying in the open goes along with what it says. Anybody there could read it.</li>
             </ul>
