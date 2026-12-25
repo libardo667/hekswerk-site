@@ -31,8 +31,8 @@ export default {
   'Close-up of a green crocheted sweater with a pattern of white crosses and a braided cord at the neck.':
     'Close-up van een groene gehaakte trui met een patroon van witte kruisjes en een gevlochten koord bij de hals.',
   'A sweater I crocheted.': 'Een trui die ik heb gehaakt.',
-  'On and off since April 2024, I’ve also done paid work evaluating AI. I checked whether its answers were right, and I found and fixed mistakes in Python it wrote. I can’t say whose AI it was.':
-    'Sinds april 2024 heb ik ook, met tussenpozen, betaald werk gedaan waarbij ik AI beoordeelde. Ik controleerde of de antwoorden klopten, en ik zocht en verbeterde fouten in Python-code die de AI had geschreven. Van wie die AI was, kan ik niet zeggen.',
+  'On and off between 2024 and 2026, I was also paid to evaluate AI. I checked whether its answers were right, and I found and fixed mistakes in Python it wrote. I can’t say whose AI it was.':
+    'Tussen 2024 en 2026 werd ik ook, met onderbrekingen, betaald om AI te beoordelen. Ik controleerde of de antwoorden klopten, en ik zocht en verbeterde fouten in Python-code die de AI had geschreven. Van wie die AI was, kan ik niet zeggen.',
   'I have two degrees from universities in Portland, Oregon. One is in Psychology. The other is in General Studies, with a lot of computer science in it. In 2015 I studied in Granada, Spain, and passed the C1 exam in Spanish there.':
     'Ik heb twee bachelordiploma’s van universiteiten in Portland, Oregon. Het ene is in psychologie. Het andere is een brede studie, General Studies, met veel informatica erin. In 2015 studeerde ik in Granada, in Spanje, en haalde ik daar het C1-examen Spaans.',
   'I build with AI agents. I’m the one responsible.': 'Ik bouw met AI-agenten. Ik ben verantwoordelijk.',
@@ -140,8 +140,8 @@ export default {
     'Ik mag pas betaald werk doen als ik in Nederland als bedrijf ben ingeschreven. Dat geldt ook voor de andere diensten op deze site.',
   'A review looks at one promise. It can’t tell you that everything else is fine, and it isn’t a security certificate.':
     'Een test gaat over één belofte. Die zegt niet dat al het andere goed is, en het is geen beveiligingscertificaat.',
-  'What I have done: paid AI-evaluation work, on and off since April 2024, including debugging and revising AI-generated Python.':
-    'Wat ik wel heb gedaan: betaald werk in AI-evaluatie, met tussenpozen sinds april 2024, waaronder het opsporen en verbeteren van fouten in Python-code die door AI is gemaakt.',
+  'What I have done: paid AI-evaluation work, on and off between 2024 and 2026, including debugging and revising AI-generated Python.':
+    'Wat ik wel heb gedaan: betaald werk in AI-evaluatie, met onderbrekingen, tussen 2024 en 2026, waaronder het opsporen en verbeteren van fouten in Python-code die door AI is gemaakt.',
   'More about me': 'Meer over mij',
   'Your turn': 'Nu jij',
   'Tell me what you made.': 'Vertel wat je hebt gemaakt.',

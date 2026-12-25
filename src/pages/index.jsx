@@ -168,8 +168,8 @@ export default function Home() {
               </li>
             </ul>
             <p>
-              What I have done: paid AI-evaluation work, on and off since April 2024, including debugging and revising
-              AI-generated Python.
+              What I have done: paid AI-evaluation work, on and off between 2024 and 2026, including debugging and
+              revising AI-generated Python.
             </p>
             <p>
               <Link className="text-link" to="/about">

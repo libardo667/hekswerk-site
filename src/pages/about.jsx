@@ -116,7 +116,7 @@ export default function About() {
               </Link>
             </p>
             <p>
-              On and off since April 2024, I’ve also done paid work evaluating AI. I checked whether its answers were
+              On and off between 2024 and 2026, I was also paid to evaluate AI. I checked whether its answers were
               right, and I found and fixed mistakes in Python it wrote. I can’t say whose AI it was.
             </p>
             <p>

@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto';
 import {readdirSync, readFileSync, statSync} from 'node:fs';
 import path from 'node:path';
 import {englishPath, localizedPath, translate} from '../src/data/language.js';
@@ -452,14 +453,28 @@ if (image.toString('ascii', 1, 4) !== 'PNG' || image.readUInt32BE(16) !== 1200 |
   fail('social image must be a 1200x630 PNG');
 }
 
-// Phone photos can carry the place they were taken, so no published picture may hold hidden data.
-const hiddenChunks = {webp: ['EXIF', 'XMP '], png: ['eXIf', 'iTXt', 'tEXt', 'zTXt']};
+// Phone photos can carry the place they were taken, or show something private. So a published picture may hold only
+// the parts needed to draw it, with nothing after its end, and it must be the exact file somebody looked at.
+// After changing a picture, look at it enlarged and only then update its fingerprint here.
+const drawingParts = {
+  webp: ['VP8 ', 'VP8L', 'VP8X', 'ALPH'],
+  png: ['IHDR', 'PLTE', 'tRNS', 'gAMA', 'cHRM', 'sRGB', 'pHYs', 'IDAT', 'IEND'],
+};
+const approvedPictures = {
+  'img/crocheted-sweater.webp': '01c4726b5d4b6315472bb311912ca21bfd8296b4e718819e28bd0e146bf3eb6c',
+  'img/hekswerk-social-card.png': 'eb08a99d86e46d60077e5dfbf5e37f842c1529fd18d0fade37f7c07cff3547eb',
+  'img/levi-and-pinto.webp': '8e7f97774f6976c5494560ef44dba77b00dd1d3da0b94394085a980ee24cafa3',
+  'img/levi-the-hague.webp': 'b9b5e6c5e5d80204454014ff38daf97af059960c8124483a2161436ae24e4f03',
+};
 for (const file of readdirSync(buildRoot, {recursive: true})) {
   const type = path.extname(file).slice(1).toLowerCase();
-  if (['jpg', 'jpeg', 'heic', 'heif', 'avif', 'gif', 'tif', 'tiff'].includes(type)) {
+  if (['jpg', 'jpeg', 'heic', 'heif', 'avif', 'gif', 'tif', 'tiff', 'bmp', 'ico'].includes(type)) {
     fail(`${file}: publish pictures as WebP or PNG, which are checked for hidden data`);
   }
-  if (!hiddenChunks[type]) continue;
+  if (type === 'svg' && /data:|<image\b/i.test(readFileSync(path.join(buildRoot, file), 'utf8'))) {
+    fail(`${file}: has another picture inside it, which is not checked for hidden data`);
+  }
+  if (!drawingParts[type]) continue;
   const picture = readFileSync(path.join(buildRoot, file));
   const png = type === 'png';
   const signature = png ? picture.toString('latin1', 1, 4) : picture.toString('latin1', 8, 12);
@@ -467,11 +482,17 @@ for (const file of readdirSync(buildRoot, {recursive: true})) {
     fail(`${file}: not a ${type} file`);
     continue;
   }
-  for (let at = png ? 8 : 12; at + 8 <= picture.length;) {
-    const name = png ? picture.toString('latin1', at + 4, at + 8) : picture.toString('latin1', at, at + 4);
+  const end = png ? picture.length : 8 + picture.readUInt32LE(4);
+  let at = png ? 8 : 12;
+  for (let name = ''; at + 8 <= end && name !== 'IEND';) {
+    name = png ? picture.toString('latin1', at + 4, at + 8) : picture.toString('latin1', at, at + 4);
     const size = png ? picture.readUInt32BE(at) : picture.readUInt32LE(at + 4);
-    if (hiddenChunks[type].includes(name)) fail(`${file}: carries hidden ${name.trim()} data`);
+    if (!drawingParts[type].includes(name)) fail(`${file}: carries hidden ${JSON.stringify(name)} data`);
     at += png ? 12 + size : 8 + size + (size % 2);
+  }
+  if (at !== picture.length) fail(`${file}: has data after the end of the picture`);
+  if (createHash('sha256').update(picture).digest('hex') !== approvedPictures[file.replaceAll('\\', '/')]) {
+    fail(`${file}: is not the approved picture; look at it enlarged, then update its fingerprint`);
   }
 }
 

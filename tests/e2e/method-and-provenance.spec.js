@@ -60,13 +60,12 @@ for (const [path, facts, offer] of [
   });
 }
 
-// The AI-evaluation work had a break in it, so a bare "since April 2024" claims too much (BIO-06).
-// It is described as work done, because the same page says Levi can't take paid work yet.
+// The AI-evaluation work had breaks in it and is dated as a finished period (BIO-06).
 for (const [path, wording] of [
-  ['/', /on and off since April 2024/i],
-  ['/about', /on and off since April 2024, I’ve also done paid work evaluating AI/i],
-  ['/nl', /met tussenpozen sinds april 2024/i],
-  ['/nl/about', /sinds april 2024 heb ik ook, met tussenpozen, betaald werk gedaan/i],
+  ['/', /on and off between 2024 and 2026/i],
+  ['/about', /on and off between 2024 and 2026, I was also paid to evaluate AI/i],
+  ['/nl', /met onderbrekingen, tussen 2024 en 2026/i],
+  ['/nl/about', /tussen 2024 en 2026 werd ik ook, met onderbrekingen, betaald/i],
 ]) {
   test(`${path} says the AI-evaluation work was on and off`, async ({page}) => {
     await page.goto(path);
