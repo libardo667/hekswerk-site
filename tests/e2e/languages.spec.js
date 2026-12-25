@@ -43,9 +43,7 @@ test('language switching keeps the page, query and anchor and navigation stays D
     : page.locator('.navbar__desktop-links');
   await nav.getByRole('link', {name: 'Over mij', exact: true}).click();
   await expect(page).toHaveURL(/\/nl\/about$/);
-  await expect(page.getByRole('heading', {level: 1})).toHaveText(
-    'Zorgvuldig gebouwde systemen, met een duidelijke overdracht.',
-  );
+  await expect(page.getByRole('heading', {level: 1})).toHaveText('Hoi, ik ben Levi.');
 });
 
 test('the Dutch form hydrates in Dutch, validates in Dutch and submits canonical field values', async ({page}) => {

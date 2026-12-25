@@ -1,4 +1,44 @@
 export default {
+  'I’m Levi Banks. I live in The Hague, and I test whether things people built with AI do what they promise. This is who I am, what I’ve done, and what I haven’t done yet.':
+    'Ik ben Levi Banks. Ik woon in Den Haag en test of dingen die mensen met AI hebben gemaakt, doen wat ze beloven. Dit is wie ik ben, wat ik heb gedaan en wat ik nog niet heb gedaan.',
+  'I take one review at a time.': 'Ik doe één test tegelijk.',
+  'I live in The Hague, and Hekswerk is just me. I test whether things people built with AI do what they promise.':
+    'Ik woon in Den Haag, en Hekswerk ben ik alleen. Ik test of dingen die mensen met AI hebben gemaakt, doen wat ze beloven.',
+  'In short': 'In het kort',
+  'I live in': 'Ik woon in',
+  'The Hague, Netherlands': 'Den Haag',
+  'I speak': 'Ik spreek',
+  'Dutch, English and Spanish': 'Nederlands, Engels en Spaans',
+  'I love': 'Ik hou van',
+  'Knitting and being outside': 'Breien en buiten zijn',
+  'A bit about me': 'Iets over mij',
+  'I enjoy watching beautiful things develop over time.': 'Ik geniet ervan om mooie dingen langzaam te zien ontstaan.',
+  'I love to knit, and I love to spend time outside.': 'Ik brei graag en ik ben graag buiten.',
+  'I also made a private app, with help from AI agents, where a few friends play board games together. When something goes wrong for them, I trace it back to the bug and fix it.':
+    'Ik heb ook een besloten app gemaakt, met hulp van AI-agenten, waarin een paar vrienden samen bordspellen spelen. Gaat er bij hen iets mis, dan zoek ik uit welke fout erachter zit en los ik die op.',
+  'What I did before': 'Wat ik hiervoor deed',
+  'I’ve cared for people, and I’ve checked data.': 'Ik heb voor mensen gezorgd, en ik heb gegevens gecontroleerd.',
+  'Between 2019 and 2025 I worked in healthcare in the US, and then at a legal services company. I started as a nursing assistant. Later I checked data for a healthcare organization, with Python, Excel and Power BI.':
+    'Tussen 2019 en 2025 werkte ik in de VS in de zorg, en daarna bij een juridisch dienstverlener. Ik begon als verpleeghulp. Later controleerde ik gegevens voor een zorgorganisatie, met Python, Excel en Power BI.',
+  'There I wrote a program by hand that gathered reports from separate systems and compared them. That was a job, not work for a Hekswerk client. I can’t show you that code, so I rebuilt a small version with made-up data.':
+    'Daar schreef ik met de hand een programma dat rapporten uit verschillende systemen verzamelde en met elkaar vergeleek. Dat was een baan, geen werk voor een klant van Hekswerk. Die code kan ik niet laten zien, dus heb ik een kleine versie nagebouwd met verzonnen gegevens.',
+  'See the small version on GitHub': 'Bekijk de kleine versie op GitHub',
+  'Me, smiling, beside a canal with a yellow willow behind me.':
+    'Ik, lachend, bij een gracht met een gele treurwilg achter me.',
+  'Me in a garden with my small brown and white dog, who has both front paws on my knee.':
+    'Ik in een tuin met mijn kleine bruin-witte hond, die met beide voorpoten op mijn knie staat.',
+  'Pinto and me.': 'Pinto en ik.',
+  'On and off since April 2024, I’ve also done paid work evaluating AI. I checked whether its answers were right, and I found and fixed mistakes in Python it wrote. I can’t say whose AI it was.':
+    'Sinds april 2024 heb ik ook, met tussenpozen, betaald werk gedaan waarbij ik AI beoordeelde. Ik controleerde of de antwoorden klopten, en ik zocht en verbeterde fouten in Python-code die de AI had geschreven. Van wie die AI was, kan ik niet zeggen.',
+  'I have two degrees from universities in Portland, Oregon. One is in Psychology. The other is in General Studies, with a lot of computer science in it. In 2015 I studied in Granada, Spain, and passed the C1 exam in Spanish there.':
+    'Ik heb twee bachelordiploma’s van universiteiten in Portland, Oregon. Het ene is in psychologie. Het andere is een brede studie, General Studies, met veel informatica erin. In 2015 studeerde ik in Granada, in Spanje, en haalde ik daar het C1-examen Spaans.',
+  'I build with AI agents. I’m the one responsible.': 'Ik bouw met AI-agenten. Ik ben verantwoordelijk.',
+  'I tell them what to make, I check what they did, and I decide what counts as proof. If something I deliver is wrong, that’s on me, not on the AI.':
+    'Ik zeg wat ze moeten maken, ik controleer wat ze hebben gedaan en ik bepaal wat als bewijs telt. Klopt er iets niet aan wat ik lever, dan ligt dat aan mij en niet aan de AI.',
+  'Your accounts and systems stay yours. I don’t give AI tools passwords, payment details or confidential customer data. Normally I work with public documentation and made-up examples. For a review, AI tools do read the code you share, so tell me first if that isn’t okay.':
+    'Je accounts en systemen blijven van jou. Ik geef AI-tools geen wachtwoorden, betaalgegevens of vertrouwelijke klantgegevens. Normaal werk ik met openbare documentatie en verzonnen voorbeelden. Bij een test lezen AI-tools wel de code die je deelt, dus laat het me eerst weten als dat niet mag.',
+  'Read about a promise of mine that broke': 'Lees over een belofte van mij die brak',
+  'See my open research': 'Bekijk mijn open onderzoek',
   'It was fixed before that part was switched on in the city people visit. But some notes could still get out other ways, and that was open there for about two hours. That’s fixed now too.':
     'Het was opgelost voordat dat deel aanging in de stad waar mensen komen. Maar sommige briefjes konden nog op andere manieren naar buiten, en dat stond daar ongeveer twee uur open. Dat is nu ook opgelost.',
   'See how it went wrong, what the fix doesn’t cover, and try it yourself':
@@ -97,8 +137,8 @@ export default {
     'Ik mag pas betaald werk doen als ik in Nederland als bedrijf ben ingeschreven. Dat geldt ook voor de andere diensten op deze site.',
   'A review looks at one promise. It can’t tell you that everything else is fine, and it isn’t a security certificate.':
     'Een test gaat over één belofte. Die zegt niet dat al het andere goed is, en het is geen beveiligingscertificaat.',
-  'What I have done: paid AI-evaluation work since April 2024, including debugging and revising AI-generated Python.':
-    'Wat ik wel heb gedaan: sinds april 2024 betaald werk in AI-evaluatie, waaronder het opsporen en verbeteren van fouten in Python-code die door AI is gemaakt.',
+  'What I have done: paid AI-evaluation work, on and off since April 2024, including debugging and revising AI-generated Python.':
+    'Wat ik wel heb gedaan: betaald werk in AI-evaluatie, met tussenpozen sinds april 2024, waaronder het opsporen en verbeteren van fouten in Python-code die door AI is gemaakt.',
   'More about me': 'Meer over mij',
   'Your turn': 'Nu jij',
   'Tell me what you made.': 'Vertel wat je hebt gemaakt.',
@@ -111,9 +151,6 @@ export default {
   'relocation planning': 'verhuisplanning',
   'The note that left the pocket': 'Het briefje dat uit de jaszak kwam',
   'Other things I do': 'Wat ik nog meer doe',
-  'Hekswerk is my one-person practice in The Hague, Netherlands. I test whether things built with AI keep the promises they make. I also help local small businesses with everyday tech problems, build bounded workflow automations, and coordinate international relocations.':
-    'Hekswerk is mijn eenpersoonspraktijk in Den Haag. Ik test of dingen die met AI zijn gemaakt hun beloftes houden. Ook help ik lokale kleine bedrijven met dagelijkse IT-problemen, bouw ik afgebakende procesautomatiseringen en coördineer ik internationale verhuizingen.',
-  'Reviews, tech help, automation, relocation': 'Tests, IT-hulp, automatisering, verhuizing',
   'Tell me about something you built with AI, or ask about local tech help in The Hague, workflow automation, relocation planning or research.':
     'Vertel me over iets dat je met AI hebt gemaakt, of vraag naar lokale IT-hulp in Den Haag, procesautomatisering, verhuisplanning of onderzoek.',
   'Tell me what you made, or what you need.': 'Vertel wat je hebt gemaakt, of wat je nodig hebt.',
@@ -480,7 +517,6 @@ export default {
   'How it runs': 'De werkwijze',
   'Four stages from current process to handoff': 'Vier stappen van het huidige proces tot de overdracht',
   'How the work is built': 'Hoe ik bouw',
-  'AI-assisted build, human-accountable': 'Bouwen met AI, verantwoordelijkheid bij mij',
   Method: 'Werkwijze',
   'AI helps me build; I stand behind the result': 'AI helpt bij het bouwen; ik sta voor het resultaat',
   'I build automations with the help of AI coding agents working under my direction and review. I am responsible for the design, the boundaries, the testing, and whether the result is correct. The client owns the finished system.':
@@ -836,31 +872,22 @@ export default {
     'Over Levi Banks, de werkwijze van Hekswerk en het werk aan systemen in opdracht en in het openbaar.',
   'Levi Banks': 'Levi Banks',
   Founder: 'Oprichter',
-  'About Levi Banks': 'Over Levi Banks',
-  'Careful systems work, with a clear handoff.': 'Zorgvuldig gebouwde systemen, met een duidelijke overdracht.',
   "Hekswerk is Levi Banks's one-person systems practice. My professional background spans operations, data analysis, automation, AI evaluation, and software systems.":
     'Hekswerk is de eenpersoonspraktijk van Levi Banks voor systeemontwikkeling. Mijn professionele achtergrond omvat uitvoerend werk, data-analyse, automatisering, AI-evaluatie en softwaresystemen.',
   'Discuss a workflow': 'Bespreek een werkproces',
   'See the sprint': 'Bekijk de sprint',
-  'Practice profile': 'Praktijkprofiel',
   'I am based in The Hague, Netherlands.': 'Ik woon en werk in Den Haag, Nederland.',
-  Practice: 'Praktijk',
   'One person': 'Eén persoon',
   'Commercial offer': 'Commercieel aanbod',
   'Working posture': 'Werkwijze',
-  'Bounded, documented, client-owned': 'Afgebakend, gedocumenteerd, onder beheer van de klant',
   'Relevant background': 'Relevante achtergrond',
-  'Operations experience alongside software work': 'Ervaring met uitvoering én software',
   'My paid technical work has included AI-output evaluation, Python code review, and operations data work. The public examples below stay within what the underlying records and repositories support.':
     'Mijn betaalde technische werk omvat de evaluatie van AI-uitvoer, controle van Python-code en werk met operationele gegevens. De openbare voorbeelden hieronder blijven binnen wat de onderliggende registraties en repositories ondersteunen.',
   'Operations and data': 'Uitvoering en gegevens',
   'Work close to the process': 'Dicht bij het echte proces werken',
   Automation: 'Automatisering',
   'Reconcile scattered records': 'Verspreide registraties vergelijken',
-  'AI evaluation': 'AI-evaluatie',
   'Review against explicit criteria': 'Aan expliciete criteria toetsen',
-  'I have done paid AI-evaluation work since April 2024. That work has included reviewing model responses for correctness and following detailed evaluation guidelines. It has also included debugging and revising AI-generated Python.':
-    'Sinds april 2024 heb ik betaald AI-evaluatiewerk gedaan. Dat omvatte het beoordelen van modelantwoorden op juistheid en het volgen van gedetailleerde evaluatierichtlijnen, en ook het debuggen en verbeteren van door AI gemaakte Python-code.',
   'Software systems': 'Softwaresystemen',
   'Build in public where I can': 'Openbaar bouwen waar dat kan',
   'The selected-work page separates inspectable public systems from commercial experience.':
@@ -879,7 +906,6 @@ export default {
   "WorldWeaver is part of Hekswerk's open research lane. It is visible evidence of systems work, not the service being sold.":
     'WorldWeaver is onderdeel van het open onderzoek van Hekswerk. Het is zichtbaar bewijs van systeemontwikkeling, geen dienst die hier wordt verkocht.',
   'See the evidence and its limits': 'Bekijk de onderbouwing en beperkingen',
-  'Working method': 'Werkwijze',
   'Start with the real process, not the tool': 'Begin met het echte proces',
   'I start by understanding the real process, including its owner, dependencies, exceptions, and intended result. I define a bounded solution and acceptance check, build it, verify it against expected paths and known failures, document it, and hand it back to the client.':
     'Ik begin met het begrijpen van het echte proces: de verantwoordelijke, afhankelijkheden, uitzonderingen en het beoogde resultaat. Ik bepaal een afgebakende oplossing en acceptatietest, bouw die, controleer de normale uitvoering en bekende fouten, documenteer het werk en draag het over aan de klant.',
@@ -1289,7 +1315,6 @@ export default {
   'Dutch & English': 'Nederlands & Engels',
   'By appointment': 'Op afspraak',
   'How I can help': 'Waarbij ik help',
-  Services: 'Diensten',
   'Three ways to work together': 'Drie manieren om samen te werken',
   'The Hague · €95 + VAT': 'Den Haag · €95 + btw',
   'Wi-Fi, printers, card-reader connections, business apps, and supplier support. Start with one problem for up to an hour.':
@@ -1304,7 +1329,6 @@ export default {
     'Praktische coördinatie voor een internationale verhuizing, opgebouwd vanuit onze eigen verhuizing naar Den Haag.',
   'See relocation planning': 'Bekijk verhuisplanning',
   'Background and open work': 'Achtergrond en open projecten',
-  Background: 'Achtergrond',
   'Inspectable work, clear boundaries': 'Inzichtelijk werk, heldere grenzen',
   'Technical background': 'Technische achtergrond',
   'Paid work in AI evaluation, Python code review, and healthcare operations automation (Python, Excel VBA, Power BI).':
@@ -1433,30 +1457,7 @@ export default {
   'research contact option': 'contactoptie voor onderzoek',
   'Hekswerk is my one-person practice in The Hague, Netherlands. I help local small businesses untangle everyday tech problems, build bounded workflow automations, and coordinate international relocations.':
     'Hekswerk is mijn eenpersoonspraktijk in Den Haag. Ik help lokale kleine bedrijven met dagelijkse IT-problemen, bouw afgebakende procesautomatiseringen en coördineer internationale verhuizingen.',
-  'Based in The Hague, Netherlands.': 'Gevestigd in Den Haag.',
-  Languages: 'Talen',
-  'English, Dutch, and Spanish': 'Engels, Nederlands en Spaans',
   'Tech help, automation, relocation': 'IT-hulp, automatisering, verhuizing',
-  Posture: 'Werkwijze',
-  'My background spans five years of healthcare and legal data operations, paid AI evaluation and Python code review, and Computer Science and Psychology training.':
-    'Mijn achtergrond omvat vijf jaar operationeel en datagericht werk in de zorg en juridische sector, betaalde AI-evaluatie en Python-codereview, en opleidingen in informatica en psychologie.',
-  'Paid employer work · Hand-written by Levi': 'Betaald werk in loondienst · Handgeschreven door Levi',
-  'Healthcare workflow automation': 'Procesautomatisering in de zorg',
-  'In a healthcare data-quality role, I used Python, Selenium, Excel VBA, and Power BI to automate recurring reporting and reconcile records across separate operational exports.':
-    'In een functie rond datakwaliteit in de zorg gebruikte ik Python, Selenium, Excel VBA en Power BI om terugkerende rapportages te automatiseren en gegevens tussen systemen af te stemmen.',
-  'Paid employer work, not a Hekswerk client result. A runnable sanitized sample uses synthetic data.':
-    'Betaald werk in loondienst, geen klantresultaat van Hekswerk. Een uitvoerbaar geanonimiseerd voorbeeld gebruikt synthetische data.',
-  'Inspect the sanitized Python sample': 'Bekijk het geanonimiseerde Python-voorbeeld',
-  'Frontier AI evaluation · Since April 2024': 'AI-evaluatie · Sinds april 2024',
-  'Code verification and failure analysis': 'Codeverificatie en foutanalyse',
-  'Paid technical evaluation work debugging AI-generated Python and SQL, writing reference solutions, and auditing multi-step reasoning against strict rubrics.':
-    'Betaald technisch evaluatiewerk: debuggen van AI-gegenereerde Python en SQL, schrijven van referentieoplossingen en toetsen van redeneerstappen aan strikte criteria.',
-  'See open engineering and research': 'Bekijk open ontwikkeling en onderzoek',
-  'AI-assisted build, human-accountable result': 'Gebouwd met AI-hulp, menselijk verantwoordelijk',
-  'I build with AI coding agents that run under my direction and review, and I am accountable for the design, testing, and correctness of everything I deliver. Clients keep ownership of their accounts, credentials, and systems.':
-    'Ik bouw met AI-codeeragents die onder mijn regie en beoordeling werken, en ik blijf verantwoordelijk voor het ontwerp, het testen en de juistheid van wat ik oplever. Klanten houden eigendom over hun accounts, inloggegevens en systemen.',
-  'Passwords, payment details, and confidential client records are not shared with AI tools. By default I work from public documentation and synthetic or redacted examples.':
-    'Wachtwoorden, betaalgegevens en vertrouwelijke klantdossiers worden niet met AI-tools gedeeld. Standaard werk ik met openbare documentatie en synthetische of geanonimiseerde voorbeelden.',
   'Contact Hekswerk about local tech help in The Hague, workflow automation, relocation planning, or research.':
     'Neem contact op met Hekswerk over lokale IT-hulp in Den Haag, procesautomatisering, verhuisplanning of onderzoek.',
   'Tell me what you need help with.': 'Vertel waarbij je hulp kunt gebruiken.',
@@ -1483,8 +1484,6 @@ export default {
   'Workflow automation | Hekswerk': 'Procesautomatisering | Hekswerk',
   'Workflow automation in systems your team controls. Most Operations Automation Sprints start at €5,500 (excl. VAT).':
     'Procesautomatisering in systemen die je zelf beheert. De meeste Automatiseringssprints beginnen vanaf €5.500 (excl. btw).',
-  "About Levi Banks in The Hague, the working method behind Hekswerk, and the practice's paid background and open systems work.":
-    'Over Levi Banks in Den Haag, de werkwijze achter Hekswerk en de betaalde praktijkervaring en openbare systeemontwikkeling.',
   'The page may have moved, or the address may be incomplete. Current services and background pages remain available below.':
     'De pagina is misschien verplaatst of het adres is onvolledig. Het huidige aanbod en de achtergrondpagina’s vind je hieronder.',
   'Selected work is now part of': 'Uitgelicht werk staat nu onder',

@@ -52,7 +52,7 @@ const routes = [
     file: 'about.html',
     title: 'About | Hekswerk',
     description:
-      "About Levi Banks in The Hague, the working method behind Hekswerk, and the practice's paid background and open systems work.",
+      'I’m Levi Banks. I live in The Hague, and I test whether things people built with AI do what they promise. This is who I am, what I’ve done, and what I haven’t done yet.',
   },
   {
     route: '/contact',
@@ -450,6 +450,29 @@ for (const [route, phrase, label] of requiredDisclaimers) {
 const image = readFileSync(path.join(buildRoot, 'img/hekswerk-social-card.png'));
 if (image.toString('ascii', 1, 4) !== 'PNG' || image.readUInt32BE(16) !== 1200 || image.readUInt32BE(20) !== 630) {
   fail('social image must be a 1200x630 PNG');
+}
+
+// Phone photos can carry the place they were taken, so no published picture may hold hidden data.
+const hiddenChunks = {webp: ['EXIF', 'XMP '], png: ['eXIf', 'iTXt', 'tEXt', 'zTXt']};
+for (const file of readdirSync(buildRoot, {recursive: true})) {
+  const type = path.extname(file).slice(1).toLowerCase();
+  if (['jpg', 'jpeg', 'heic', 'heif', 'avif', 'gif', 'tif', 'tiff'].includes(type)) {
+    fail(`${file}: publish pictures as WebP or PNG, which are checked for hidden data`);
+  }
+  if (!hiddenChunks[type]) continue;
+  const picture = readFileSync(path.join(buildRoot, file));
+  const png = type === 'png';
+  const signature = png ? picture.toString('latin1', 1, 4) : picture.toString('latin1', 8, 12);
+  if (signature !== (png ? 'PNG' : 'WEBP')) {
+    fail(`${file}: not a ${type} file`);
+    continue;
+  }
+  for (let at = png ? 8 : 12; at + 8 <= picture.length;) {
+    const name = png ? picture.toString('latin1', at + 4, at + 8) : picture.toString('latin1', at, at + 4);
+    const size = png ? picture.readUInt32BE(at) : picture.readUInt32LE(at + 4);
+    if (hiddenChunks[type].includes(name)) fail(`${file}: carries hidden ${name.trim()} data`);
+    at += png ? 12 + size : 8 + size + (size % 2);
+  }
 }
 
 for (const retiredPagesFile of ['CNAME', '.nojekyll', '.assetsignore']) {

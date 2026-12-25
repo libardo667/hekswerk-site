@@ -555,10 +555,49 @@ h3 {
 }
 
 .about-profile h2 {
-  margin: 0;
+  margin: 0 0 1.25rem;
   color: var(--heks-cream);
   font-size: clamp(2rem, 4vw, 2.8rem);
   font-weight: 500;
+}
+
+.about-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.about-profile .about-photo {
+  margin-bottom: 1.5rem;
+}
+
+.about-me {
+  display: grid;
+  max-width: 1040px;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 4.5rem);
+}
+
+.about-figure {
+  margin: 0;
+}
+
+.about-figure figcaption {
+  margin-top: 0.75rem;
+  color: var(--heks-muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 800px) {
+  .about-me {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-figure {
+    max-width: 420px;
+  }
 }
 
 .about-profile > p {
@@ -575,7 +614,7 @@ h3 {
 .about-profile dl > div {
   display: grid;
   padding: 0.8rem 0;
-  grid-template-columns: minmax(110px, 0.7fr) minmax(0, 1.3fr);
+  grid-template-columns: minmax(5.25rem, 0.6fr) minmax(0, 1.4fr);
   gap: 1rem;
   border-bottom: 1px solid var(--heks-hairline);
 }

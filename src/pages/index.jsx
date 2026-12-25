@@ -98,6 +98,7 @@ export default function Home() {
             <div className="section-heading">
               <span className="eyebrow">Free, one promise at a time</span>
               <h2>How a review works</h2>
+              <p>I take one review at a time.</p>
             </div>
             <div className="three-steps">
               <ProcessSteps steps={reviewSteps} />
@@ -167,8 +168,8 @@ export default function Home() {
               </li>
             </ul>
             <p>
-              What I have done: paid AI-evaluation work since April 2024, including debugging and revising AI-generated
-              Python.
+              What I have done: paid AI-evaluation work, on and off since April 2024, including debugging and revising
+              AI-generated Python.
             </p>
             <p>
               <Link className="text-link" to="/about">
