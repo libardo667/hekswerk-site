@@ -3,7 +3,7 @@
 // The promise: the outside AI model is only sent what anybody in the street could see.
 // `firstVersion` breaks it the way the original did. `fixedVersion` does what the first fix did for a note
 // somebody has been carrying around, with its words in the usual place. That fix also sent the state a thing was in,
-// and for some notes the words were in there. The page tells about that, and lists what the second fix doesn't cover.
+// and for some notes the words were in there. The page tells about that, and lists what the fixes don't cover.
 // Nothing here sends anything anywhere. Both functions only return what would have been sent.
 
 export const longestNote = 90;

@@ -101,8 +101,8 @@ test('the story lists what the fix does not cover, in both languages', async ({p
       'What the fix doesn’t cover',
       [
         'those words are sent at that moment',
-        'what you put in it gets out',
-        'can find out that it’s on there',
+        'what’s in the name gets out',
+        'can sometimes find out that it’s on there',
         'but not what’s written on it',
         'goes along with what it says',
       ],
@@ -112,8 +112,8 @@ test('the story lists what the fix does not cover, in both languages', async ({p
       'Wat de oplossing niet dekt',
       [
         'worden die woorden op dat moment verstuurd',
-        'wat je daarin zet, komt naar buiten',
-        'erachter komen dat het erop staat',
+        'wat in de naam staat, komt naar buiten',
+        'er soms achter komen dat het erop staat',
         'maar niet wat erop staat',
         'gaat mee met wat erop staat',
       ],
