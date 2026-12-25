@@ -129,7 +129,7 @@ test('the story lists what the fix does not cover, in both languages', async ({p
   }
 });
 
-test('the homepage and the story say where the second leak was open, and what was not checked', async ({page}) => {
+test('the homepage and the story say where the second leak was open, and what the records show', async ({page}) => {
   for (const [path, ...sentences] of [
     [
       '/',
@@ -142,17 +142,17 @@ test('the homepage and the story say where the second leak was open, and what wa
     [
       '/pocket-note',
       'This time it was open in the city people visit, for about two hours.',
-      'I haven’t checked whether somebody standing there had just picked one up.',
+      'nobody there had just picked one up either.',
     ],
     [
       '/nl/pocket-note',
       'Deze keer stond het open in de stad waar mensen komen, ongeveer twee uur lang.',
-      'Ik heb niet nagekeken of iemand die daar stond er net een had opgepakt.',
+      'niemand daar had er net een opgepakt.',
     ],
   ]) {
     await page.goto(path);
     for (const sentence of sentences) await expect(page.getByRole('main')).toContainText(sentence);
-    // That sentence reassures more than it proves, so it only stands in the story, next to what wasn't checked.
+    // On its own that sentence reassures more than it proves, so it only stands in the story, next to what the records show.
     const reassurance = page.getByRole('main').getByText(/Only two things had been tried|twee dingen geprobeerd/);
     await expect(reassurance).toHaveCount(path.endsWith('/pocket-note') ? 1 : 0);
   }

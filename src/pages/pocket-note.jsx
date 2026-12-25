@@ -84,8 +84,9 @@ export default function PocketNote({children}) {
             </p>
             <p>
               This time it was open in the city people visit, for about two hours. Only two things had been tried there
-              by then, both by an AI agent testing it, and neither was a note. I haven’t checked whether somebody
-              standing there had just picked one up.
+              by then, both by an AI agent testing it, and neither was a note. An AI agent looked it up in the city’s
+              own records: nobody there had just picked one up either. So as far as those show, no words from a note in
+              anybody’s hands or pocket went out there.
             </p>
             <p>
               It was fixed the same day. About something in anybody’s hands, the other company now gets its name and a
