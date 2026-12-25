@@ -334,13 +334,21 @@ export default {
   'WorldWeaver source': 'Broncode van WorldWeaver',
   'Copyright © 2026 Hekswerk.': 'Copyright © 2026 Hekswerk.',
   'Local tech help in The Hague | Hekswerk': 'Lokale IT-hulp in Den Haag | Hekswerk',
-  'Friendly tech help for small businesses in The Hague. Troubleshooting, practical fixes and help with suppliers. First session: €95 plus VAT for up to one hour.':
-    'Praktische IT-hulp voor kleine bedrijven in Den Haag. Problemen uitzoeken, oplossingen proberen en helpen met leveranciers. Eerste afspraak: €95 excl. btw voor maximaal één uur.',
+  'Friendly tech help for small businesses in The Hague. Troubleshooting, website problems and help with suppliers. First session: €95 plus VAT for up to one hour.':
+    'Praktische IT-hulp voor kleine bedrijven in Den Haag. Problemen uitzoeken, websiteproblemen aanpakken en helpen met leveranciers. Eerste afspraak: €95 excl. btw voor maximaal één uur.',
   'Hekswerk · The Hague': 'Hekswerk · Den Haag',
   'Local tech help.': 'Lokale IT-hulp.',
   'Like magic.': 'Net magie.',
-  'I’m Levi. I help small businesses in The Hague with Wi-Fi, printers, card-reader connections and other everyday tech problems, including dealing with suppliers.':
-    'Ik ben Levi. Ik help kleine bedrijven in Den Haag met wifi, printers, verbindingen van pinapparaten en andere dagelijkse IT-problemen, ook in het contact met leveranciers.',
+  'I’m Levi. I help small businesses in The Hague with Wi-Fi, printers, card-reader connections, websites and other everyday tech problems, including dealing with suppliers.':
+    'Ik ben Levi. Ik help kleine bedrijven in Den Haag met wifi, printers, verbindingen van pinapparaten, websites en andere dagelijkse IT-problemen, ook in het contact met leveranciers.',
+  'Websites and domains': 'Websites en domeinnamen',
+  'Find out why a site won’t load, shows a security warning or sends visitors to the wrong page.':
+    'Uitzoeken waarom een website niet laadt, een beveiligingswaarschuwing geeft of bezoekers naar de verkeerde pagina stuurt.',
+  'What do you need from me for a website problem?': 'Wat heb je van mij nodig bij een websiteprobleem?',
+  'Usually access to where your website or domain name is managed, such as your hosting or domain provider. You log in yourself or give me temporary access, and you can change the password afterwards.':
+    'Meestal toegang tot de plek waar je website of domeinnaam wordt beheerd, zoals je hostingpartij of domeinregistrar. Je logt zelf in of geeft me tijdelijk toegang, en je kunt het wachtwoord daarna wijzigen.',
+  'If nobody has the login anymore, recovering access is often the first step. That time counts towards the hour.':
+    'Heeft niemand de inloggegevens meer? Dan is toegang terugkrijgen vaak de eerste stap. Die tijd valt binnen het uur.',
   'I speak Dutch and English.': 'Ik spreek Nederlands en Engels.',
   'WhatsApp Levi': 'Stuur Levi een WhatsAppje',
   'WhatsApp:': 'WhatsApp:',
