@@ -6,7 +6,7 @@ const versions = (page) => ({
   fixed: page.locator('.pocket-message').nth(1),
 });
 
-for (const {route, note, unfold, sameAsScenery, blank, broken, kept, folded} of [
+for (const {route, note, unfold, sameAsScenery, blank, broken, kept, folded, label} of [
   {
     route: '/pocket-note',
     note: 'Write something on the note',
@@ -16,6 +16,7 @@ for (const {route, note, unfold, sameAsScenery, blank, broken, kept, folded} of 
     broken: 'Promise broken.',
     kept: 'Promise kept.',
     folded: 'A folded note',
+    label: 'After the first fix',
   },
   {
     route: '/nl/pocket-note',
@@ -26,6 +27,7 @@ for (const {route, note, unfold, sameAsScenery, blank, broken, kept, folded} of 
     broken: 'Belofte gebroken.',
     kept: 'Belofte gehouden.',
     folded: 'Een opgevouwen briefje',
+    label: 'Na de eerste oplossing',
   },
 ]) {
   test(`${route} shows the note leaking before the fix and staying put after it`, async ({page}) => {
@@ -38,6 +40,7 @@ for (const {route, note, unfold, sameAsScenery, blank, broken, kept, folded} of 
     const requests = [];
     page.on('request', (request) => requests.push(request.url()));
 
+    await expect(fixed.getByRole('heading')).toHaveText(label);
     await page.getByLabel(note).fill(secret);
     await expect(first).toContainText(secret);
     await expect(first).toContainText(broken);
@@ -126,14 +129,28 @@ test('the story lists what the fix does not cover, in both languages', async ({p
   }
 });
 
-test('the homepage and the story both say it was open in the city people visit', async ({page}) => {
-  for (const [paths, words] of [
-    [['/', '/pocket-note'], 'about two hours'],
-    [['/nl', '/nl/pocket-note'], 'ongeveer twee uur'],
+test('the homepage and the story say where the second leak was open, and what was not checked', async ({page}) => {
+  for (const [path, ...sentences] of [
+    [
+      '/',
+      'fixed before that part was switched on in the city people visit. But some notes could still get out other ways, and that was open there for about two hours.',
+    ],
+    [
+      '/nl',
+      'voordat dat deel aanging in de stad waar mensen komen. Maar sommige briefjes konden nog op andere manieren naar buiten, en dat stond daar ongeveer twee uur open.',
+    ],
+    [
+      '/pocket-note',
+      'This time it was open in the city people visit, for about two hours.',
+      'I haven’t checked whether somebody standing there had just picked one up.',
+    ],
+    [
+      '/nl/pocket-note',
+      'Deze keer stond het open in de stad waar mensen komen, ongeveer twee uur lang.',
+      'Ik heb niet nagekeken of iemand die daar stond er net een had opgepakt.',
+    ],
   ]) {
-    for (const path of paths) {
-      await page.goto(path);
-      await expect(page.getByRole('main')).toContainText(words);
-    }
+    await page.goto(path);
+    for (const sentence of sentences) await expect(page.getByRole('main')).toContainText(sentence);
   }
 });

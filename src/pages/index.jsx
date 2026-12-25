@@ -62,8 +62,7 @@ export default function Home() {
             </p>
             <p>
               It was fixed before that part was switched on in the city people visit. But some notes could still get out
-              another way, and that was open there for about two hours. Only two things had been tried there by then,
-              both by an AI agent testing it, and neither was a note. That’s fixed now too.
+              other ways, and that was open there for about two hours. That’s fixed now too.
             </p>
             <div className="work-questions">
               <details>

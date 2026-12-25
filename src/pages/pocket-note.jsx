@@ -84,7 +84,8 @@ export default function PocketNote({children}) {
             </p>
             <p>
               This time it was open in the city people visit, for about two hours. Only two things had been tried there
-              by then, both by an AI agent testing it, and neither was a note.
+              by then, both by an AI agent testing it, and neither was a note. I haven’t checked whether somebody
+              standing there had just picked one up.
             </p>
             <p>
               It was fixed the same day. About something in anybody’s hands, the other company now gets its name and a
