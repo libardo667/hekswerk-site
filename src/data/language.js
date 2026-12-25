@@ -10,6 +10,7 @@ export const englishRoutes = [
   '/about',
   '/contact',
   '/privacy',
+  '/pocket-note',
 ];
 export const normalizeText = (text) => text.replace(/\s+/g, ' ').trim();
 export function translate(text, locale = 'en') {

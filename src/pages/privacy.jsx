@@ -20,7 +20,7 @@ export default function Privacy() {
         <section className="section-block">
           <div className="shell narrow-shell privacy-copy">
             <p className="privacy-reviewed">
-              Site implementation updated December 16, 2026; provider documentation checked August 18, 2026.
+              Site implementation updated December 25, 2026; provider documentation checked August 18, 2026.
             </p>
 
             <section>
@@ -46,12 +46,12 @@ export default function Privacy() {
                 IP addresses. I do not receive raw request logs. Worker invocation logs are disabled.
               </p>
               <p>
-                The site also sends six bounded conversion events to its own <code>/_metrics</code> path: views of the
-                local tech-help, workflow automation, and relocation pages, contact-link clicks, contact-form opens, and
-                successful inquiry submissions. The site Worker stores the event time and name, a fixed page and topic,
-                and a source bucket in Cloudflare Workers Analytics Engine for three months. A source is direct,
-                internal, a short outreach label, or an external referrer&apos;s hostname. It never includes a referrer
-                path or full address.
+                The site also sends seven bounded conversion events to its own <code>/_metrics</code> path: views of the
+                home, local tech-help, workflow automation, and relocation pages, contact-link clicks, contact-form
+                opens, and successful inquiry submissions. The site Worker stores the event time and name, a fixed page
+                and topic, and a source bucket in Cloudflare Workers Analytics Engine for three months. A source is
+                direct, internal, a short outreach label, or an external referrer&apos;s hostname. It never includes a
+                referrer path or full address.
               </p>
               <p>
                 Cloudflare currently adds Network Error Logging instructions to its responses. If a supporting browser
@@ -66,6 +66,10 @@ export default function Privacy() {
                 session identifier and loads no third-party analytics script. Its styles, images, scripts, and two
                 typefaces are served with the page. The typefaces are bundled locally, so a page view does not contact
                 Google Fonts.
+              </p>
+              <p>
+                The example on the <Link to="/pocket-note">pocket note page</Link> runs in your browser. What you type
+                there is not sent or stored.
               </p>
               <p>
                 External project links do not send the Hekswerk page as a referrer. If you choose one, the destination,
@@ -112,12 +116,13 @@ export default function Privacy() {
             <section>
               <h2>What the contact form collects</h2>
               <p>
-                Every inquiry asks for a name, email address, and topic. Local tech-help inquiries ask what is not
-                working and when you are available, with an optional business or neighborhood line. Workflow automation
-                inquiries ask for a high-level description of one repeating process, whether it may involve sensitive or
-                regulated information, and optional organization and tools or systems involved. Relocation inquiries ask
-                for one high-level note rather than separate household, address, or document details. Research and
-                general inquiries ask for one message.
+                Every inquiry asks for a name, email address, and topic. If you want something you built reviewed, it
+                asks for one message about what you made, who uses it, and the promise it has to keep. Local tech-help
+                inquiries ask what is not working and when you are available, with an optional business or neighborhood
+                line. Workflow automation inquiries ask for a high-level description of one repeating process, whether
+                it may involve sensitive or regulated information, and optional organization and tools or systems
+                involved. Relocation inquiries ask for one high-level note rather than separate household, address, or
+                document details. Research and general inquiries ask for one message.
               </p>
               <p>
                 The form also includes a hidden <code>website</code> field as a spam trap. If it is filled, the Worker

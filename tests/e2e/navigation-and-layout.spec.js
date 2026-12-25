@@ -1,14 +1,19 @@
 import {expect, test} from '@playwright/test';
 import {blockExternalAssets, contrastRatio, expectKeyboardFocus, publicRoutes} from './helpers';
 
-const navDestinations = ['/tech-help', '/work', '/relocation', '/research', '/about', '/contact'];
-const footerDestinations = ['/tech-help', '/work', '/relocation', '/about', '/contact', '/privacy', '/research'];
-const repositoryLinks = [
-  'https://github.com/libardo667',
-  'https://github.com/libardo667/evogen',
-  'https://github.com/libardo667/kenshi-agent-env',
-  'https://github.com/libardo667/worldweaver',
+const navDestinations = ['/#how-it-works', '/about', '/contact?topic=review&source=direct'];
+const footerDestinations = [
+  '/#how-it-works',
+  '/pocket-note',
+  '/about',
+  '/contact?source=direct',
+  '/privacy',
+  '/tech-help',
+  '/work',
+  '/relocation',
+  '/research',
 ];
+const repositoryLinks = ['https://github.com/libardo667'];
 const siteOrigin = new URL(process.env.PLAYWRIGHT_BASE_URL || 'http://127.0.0.1:4173').origin;
 
 test.beforeEach(async ({page}) => {
@@ -53,6 +58,10 @@ test('conversion events contain only the approved aggregate dimensions across of
     await route.fulfill({status: 204});
   });
 
+  await page.goto('/?utm_source=meetup');
+  await expect.poll(() => events.some(({event}) => event === 'review_view')).toBe(true);
+  expect(events).toContainEqual({event: 'review_view', page: '/', source: 'outreach.meetup', topic: 'none'});
+
   await page.goto('/tech-help?utm_source=card');
   await expect.poll(() => events.some(({event}) => event === 'tech_help_view')).toBe(true);
   expect(events).toContainEqual({event: 'tech_help_view', page: '/tech-help', source: 'outreach.card', topic: 'none'});
@@ -91,22 +100,60 @@ test('conversion events contain only the approved aggregate dimensions across of
   for (const event of events) expect(Object.keys(event).sort()).toEqual(['event', 'page', 'source', 'topic']);
 });
 
-test('homepage commercial and research paths resolve', async ({page}) => {
-  await page.goto('/');
-  await page.locator('main').getByRole('link', {name: 'See local tech help'}).first().click();
-  await expect(page).toHaveURL(/\/tech-help$/);
+test('the homepage leads to the review, and every other service is still one step away', async ({page}) => {
+  const main = page.locator('main');
+  for (const name of ['Tell me what you made', 'Write to me']) {
+    await page.goto('/');
+    await main.getByRole('link', {name, exact: true}).click();
+    await expect(page).toHaveURL(/\/contact\?topic=review&source=direct$/);
+    await expect(page.getByLabel('What is this about?')).toHaveValue('review');
+  }
+  for (const [name, destination] of [
+    ['local tech help in The Hague', '/tech-help'],
+    ['workflow automation', '/work'],
+    ['relocation planning', '/relocation'],
+    ['More about me', '/about'],
+    ['See how it went wrong, and try it yourself', '/pocket-note'],
+  ]) {
+    await page.goto('/');
+    await main.getByRole('link', {name, exact: true}).click();
+    await expect(page).toHaveURL(new RegExp(`${destination}$`));
+  }
+});
 
+test('the homepage jumps to the story and the steps without hiding them under the menu', async ({page}, testInfo) => {
   await page.goto('/');
-  await page.locator('main').getByRole('link', {name: 'Workflow automation', exact: true}).click();
-  await expect(page).toHaveURL(/\/work$/);
+  await page.getByRole('link', {name: 'See a promise that broke'}).click();
+  const story = page.getByRole('heading', {name: 'It promised to keep a note private. It didn’t.'});
+  await expect(story).toBeInViewport();
 
-  await page.goto('/');
-  await page.locator('main').getByRole('link', {name: 'See relocation planning', exact: true}).click();
-  await expect(page).toHaveURL(/\/relocation$/);
+  await page.goto('/about');
+  if (testInfo.project.name.startsWith('mobile')) await page.locator('.navbar__toggle').click();
+  const nav = page.locator(testInfo.project.name.startsWith('mobile') ? '.navbar-sidebar' : '.navbar__desktop-links');
+  await nav.getByRole('link', {name: 'How a review works'}).click();
+  await expect(page).toHaveURL(/\/#how-it-works$/);
+  const steps = page.getByRole('heading', {name: 'How a review works'});
+  await expect(steps).toBeInViewport();
+  const bar = await page.locator('.navbar').boundingBox();
+  expect((await steps.boundingBox()).y).toBeGreaterThanOrEqual(bar.y + bar.height);
+});
 
+test('why the story matters opens from the keyboard and starts closed', async ({page}) => {
   await page.goto('/');
-  await page.locator('main').getByRole('link', {name: 'Start an inquiry'}).click();
-  await expect(page).toHaveURL(/\/contact\?topic=automation&source=direct$/);
+  const summary = page.getByText('Why does that matter?', {exact: true});
+  const reason = page.getByText('Here it was a made-up note.', {exact: false});
+  await expect(reason).toBeHidden();
+  await summary.focus();
+  await page.keyboard.press('Enter');
+  await expect(reason).toBeVisible();
+});
+
+test('the homepage says what has not been done yet', async ({page}) => {
+  await page.goto('/');
+  const limits = page.locator('#not-yet');
+  await expect(limits.getByText('I haven’t reviewed anybody else’s project yet.', {exact: false})).toBeVisible();
+  await expect(limits.getByText('I can’t take paid work until I’m registered', {exact: false})).toBeVisible();
+  await expect(limits.getByText('it isn’t a security certificate', {exact: false})).toBeVisible();
 });
 
 test('work pricing distinguishes inquiry, scoping, the sprint, and custom work', async ({page}) => {
@@ -177,7 +224,7 @@ test('navigation and footer expose every intended internal destination', async (
   const navHrefs = await navRoot
     .locator('a[href]:not([data-language])')
     .evaluateAll((links) => [
-      ...new Set(links.map((link) => new URL(link.href).pathname).filter((pathname) => pathname !== '/')),
+      ...new Set(links.map((link) => link.href.slice(link.origin.length)).filter((href) => href !== '/')),
     ]);
   expect(navHrefs).toEqual(navDestinations);
 
@@ -185,7 +232,7 @@ test('navigation and footer expose every intended internal destination', async (
   const footer = page.locator('footer');
   const footerInternal = await footer
     .locator('a[href^="/"]')
-    .evaluateAll((links) => links.map((link) => new URL(link.href).pathname));
+    .evaluateAll((links) => links.map((link) => link.href.slice(link.origin.length)));
   expect(footerInternal).toEqual(footerDestinations);
 
   for (const destination of [...new Set([...navDestinations, ...footerDestinations])]) {
@@ -268,7 +315,7 @@ test('mobile menu opens with every option visible and usable', async ({page}, te
   await expect.poll(async () => (await sidebar.boundingBox())?.x).toBe(0);
   const box = await sidebar.boundingBox();
   expect(box.width).toBeGreaterThanOrEqual(300);
-  for (const label of ['Tech help', 'Automation', 'Relocation', 'Research', 'About', 'Contact']) {
+  for (const label of ['How a review works', 'About', 'Contact']) {
     const link = sidebar.getByRole('link', {name: label});
     await expect(link).toBeVisible();
     const linkBox = await link.boundingBox();
@@ -280,27 +327,21 @@ test('mobile menu opens with every option visible and usable', async ({page}, te
 test('footer keeps the current two-group hierarchy', async ({page}) => {
   await page.goto('/');
   const footer = page.locator('footer');
-  await expect(footer.locator('.footer__title')).toHaveText(['Services and practice', 'Engineering and research']);
-  const engineeringLinks = (
-    await footer.locator('.footer__col').nth(1).locator('.footer__link-item').allTextContents()
-  ).map((text) => text.trim());
-  expect(engineeringLinks).toEqual([
-    'Overview',
-    'GitHub profile',
-    'EvoGen source',
-    'Kenshi Agent Environment source',
-    'WorldWeaver source',
-  ]);
+  await expect(footer.locator('.footer__title')).toHaveText(['Hekswerk', 'Other things I do']);
+  const otherLinks = (await footer.locator('.footer__col').nth(1).locator('.footer__link-item').allTextContents()).map(
+    (text) => text.trim(),
+  );
+  expect(otherLinks).toEqual(['Local tech help', 'Workflow automation', 'Relocation planning', 'Open research']);
 });
 
 test('keyboard focus is visible across navigation, actions, links, and controls', async ({page}, testInfo) => {
   test.skip(testInfo.project.name.startsWith('mobile'), 'desktop keyboard path');
   await page.goto('/');
-  await expectKeyboardFocus(page, page.getByRole('link', {name: 'Automation', exact: true}));
+  await expectKeyboardFocus(page, page.locator('.navbar').getByRole('link', {name: 'How a review works', exact: true}));
   await page.goto('/');
-  await expectKeyboardFocus(page, page.getByRole('link', {name: 'See local tech help'}).first());
+  await expectKeyboardFocus(page, page.getByRole('link', {name: 'Tell me what you made'}));
   await page.goto('/');
-  await expectKeyboardFocus(page, page.getByRole('link', {name: 'About Levi and background'}));
+  await expectKeyboardFocus(page, page.getByRole('link', {name: 'More about me'}));
   await page.goto('/contact');
   await expectKeyboardFocus(page, page.getByRole('textbox', {name: 'Name'}));
 });
@@ -310,9 +351,9 @@ test('primary, outline, and text links retain readable interactive states', asyn
   await page.goto('/');
   const main = page.locator('main');
   const targets = [
-    main.getByRole('link', {name: 'See local tech help'}).first(),
-    main.getByRole('link', {name: 'Workflow automation', exact: true}),
-    main.getByRole('link', {name: 'About Levi and background'}),
+    main.getByRole('link', {name: 'Tell me what you made'}),
+    main.getByRole('link', {name: 'See a promise that broke'}),
+    main.getByRole('link', {name: 'More about me'}),
   ];
   for (const target of targets) {
     expect(await contrastRatio(target)).toBeGreaterThanOrEqual(4.5);

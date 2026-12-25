@@ -3,7 +3,7 @@ import {expectKeyboardFocus} from './helpers';
 
 test('a nearby business can find the offer, understand the fee and start an email inquiry', async ({page}) => {
   await page.goto('/');
-  await page.getByRole('link', {name: 'See local tech help'}).first().click();
+  await page.getByRole('link', {name: 'local tech help in The Hague'}).click();
   await expect(page).toHaveURL(/\/tech-help$/);
   await expect(page.getByRole('heading', {level: 1})).toHaveText('Local tech help.Like magic.');
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://www.hekswerk.com/tech-help');

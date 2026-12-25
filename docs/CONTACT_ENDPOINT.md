@@ -43,10 +43,15 @@ upgrade and requires targeted testing against Cloudflare's compatibility changes
 
 ## Browser contract
 
-The browser sends `schema_version: 2` and one of five `form_type` values:
+The repository also accepts `review`, the form's default topic. **That version is not deployed yet.** The deployed Worker
+answers `review` with HTTP 400, so run `npm run worker:deploy` before the site that offers it goes live. The older site
+keeps working against the newer Worker, so this order never breaks a form.
+
+The browser sends `schema_version: 2` and one of six `form_type` values:
 
 | `form_type`  | Public topic                 | Required topic-specific fields                |
 | ------------ | ---------------------------- | --------------------------------------------- |
+| `review`     | Something you built with AI  | `message`                                     |
 | `tech-help`  | Local tech help (The Hague)  | `message` (`business_or_area` optional)       |
 | `automation` | Workflow automation          | `repeating_process`, `sensitive_or_regulated` |
 | `relocation` | Relocation planning          | `hardest_part`                                |
@@ -58,7 +63,7 @@ Every version 2 payload also includes:
 | Field                  | Type    | Requirement and limit                                     |
 | ---------------------- | ------- | --------------------------------------------------------- |
 | `schema_version`       | number  | Must be `2`                                               |
-| `form_type`            | string  | One of the five values above                              |
+| `form_type`            | string  | One of the six values above                               |
 | `name`                 | string  | Required, at most 120 characters                          |
 | `email`                | string  | Required, syntactically validated, at most 200 characters |
 | `topic`                | string  | Public display label, at most 120 characters              |

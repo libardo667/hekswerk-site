@@ -1,6 +1,7 @@
 import {expect, test} from '@playwright/test';
 import {blockExternalAssets} from './helpers';
 
+const reviewQuestion = 'What did you make, who uses it, and what’s the one promise it has to keep?';
 const endpoint = 'https://hekswerk-intake.levi-020.workers.dev/';
 
 test.beforeEach(async ({page}) => {
@@ -9,12 +10,13 @@ test.beforeEach(async ({page}) => {
 });
 
 for (const [query, topic] of [
-  ['', 'tech-help'],
+  ['', 'review'],
+  ['?topic=review', 'review'],
   ['?topic=tech-help', 'tech-help'],
   ['?topic=automation', 'automation'],
   ['?topic=research', 'research'],
   ['?topic=relocation', 'relocation'],
-  ['?topic=unknown', 'tech-help'],
+  ['?topic=unknown', 'review'],
 ]) {
   test(`contact topic ${query || 'defaults safely'}`, async ({page}) => {
     await page.goto(`/contact${query}`);
@@ -24,6 +26,11 @@ for (const [query, topic] of [
 
 test('each topic reveals only its intended fields', async ({page}) => {
   await page.goto('/contact');
+  await expect(page.getByLabel(reviewQuestion)).toBeVisible();
+  await expect(page.getByLabel('Business or neighborhood Optional')).toHaveCount(0);
+
+  await page.getByLabel('What is this about?').selectOption('tech-help');
+  await expect(page.getByLabel(reviewQuestion)).toHaveCount(0);
   await expect(page.getByLabel('Business or neighborhood Optional')).toBeVisible();
   await expect(page.getByLabel('What is not working, and when are you available?')).toBeVisible();
   await expect(page.getByLabel('What process repeats?')).toHaveCount(0);
@@ -79,13 +86,39 @@ test('native validation protects the shared and automation-required fields', asy
   expect(emailValidity.message.length).toBeGreaterThan(0);
 });
 
+test('a review request from the homepage carries one message', async ({page}) => {
+  let payload;
+  await page.route(endpoint, async (route) => {
+    payload = route.request().postDataJSON();
+    await route.fulfill({status: 200, contentType: 'application/json', body: JSON.stringify({ok: true})});
+  });
+  await page.goto('/');
+  await page.getByRole('link', {name: 'Tell me what you made'}).click();
+  await page.getByLabel('Name').fill('Ada');
+  await page.getByLabel('Email').fill('ada@example.com');
+  await page.getByLabel(reviewQuestion).fill('A photo album for my family. Nobody else can open it.');
+  await page.getByRole('checkbox').check();
+  await page.getByRole('button', {name: 'Send inquiry'}).click();
+  await expect(page.getByRole('status')).toHaveText('Thank you. Your inquiry has been sent.');
+  expect(payload).toEqual({
+    schema_version: 2,
+    form_type: 'review',
+    name: 'Ada',
+    email: 'ada@example.com',
+    topic: 'Something you built with AI',
+    privacy_acknowledged: true,
+    website: '',
+    message: 'A photo album for my family. Nobody else can open it.',
+  });
+});
+
 test('tech-help submission carries only its concise payload', async ({page}) => {
   let payload;
   await page.route(endpoint, async (route) => {
     payload = route.request().postDataJSON();
     await route.fulfill({status: 200, contentType: 'application/json', body: JSON.stringify({ok: true})});
   });
-  await page.goto('/contact');
+  await page.goto('/contact?topic=tech-help');
   await page.getByLabel('Name').fill('Ada');
   await page.getByLabel('Email').fill('ada@example.com');
   await page.getByLabel('Business or neighborhood Optional').fill('Weimarstraat bike shop');

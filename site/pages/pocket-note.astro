@@ -1,0 +1,15 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import PocketNote from '../../src/pages/pocket-note.jsx';
+import PocketNoteExample from '../../src/components/PocketNoteExample.jsx';
+---
+
+<SiteLayout
+  title="The note that left the pocket | Hekswerk"
+  description="How a privacy promise broke in one of my own projects, who caught it, what changed, and a small copy of the mistake that you can try."
+  canonicalPath="/pocket-note"
+>
+  <PocketNote>
+    <PocketNoteExample client:load />
+  </PocketNote>
+</SiteLayout>

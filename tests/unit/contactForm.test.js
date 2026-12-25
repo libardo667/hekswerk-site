@@ -19,7 +19,7 @@ describe('contact topic selection', () => {
 });
 
 describe('contact payloads', () => {
-  it('builds a concise tech-help payload by default', () => {
+  it('builds a concise tech-help payload', () => {
     expect(
       payloadFromForm(
         formData({

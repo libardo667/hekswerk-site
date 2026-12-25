@@ -1,4 +1,5 @@
 const EVENTS = new Set([
+  'review_view',
   'tech_help_view',
   'work_view',
   'relocation_view',
@@ -18,9 +19,10 @@ const PAGES = new Set([
   '/about',
   '/contact',
   '/privacy',
+  '/pocket-note',
   'other',
 ]);
-const TOPICS = new Set(['none', 'tech-help', 'automation', 'research', 'general', 'relocation']);
+const TOPICS = new Set(['none', 'review', 'tech-help', 'automation', 'research', 'general', 'relocation']);
 const SOURCE_PATTERN =
   /^(?:direct|internal|outreach\.(?:[a-z0-9][a-z0-9._-]{0,47}|other)|referrer\.(?:[a-z0-9][a-z0-9.-]{0,62}|other))$/;
 const MAX_BODY_BYTES = 512;

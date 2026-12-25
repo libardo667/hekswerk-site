@@ -10,13 +10,13 @@ export default function Contact({locale = 'en'}) {
     <Layout
       locale={locale}
       title="Contact"
-      description="Contact Hekswerk about local tech help in The Hague, workflow automation, relocation planning, or research."
+      description="Tell me about something you built with AI, or ask about local tech help in The Hague, workflow automation, relocation planning or research."
     >
       <main>
         <Hero
           compact
           eyebrow="Contact Hekswerk"
-          title="Tell me what you need help with."
+          title="Tell me what you made, or what you need."
           lede="Pick a topic below and send a short first note. I read every message myself and reply directly during business hours."
         />
 

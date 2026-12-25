@@ -10,19 +10,19 @@ export default function NotFound() {
           compact
           eyebrow="404 · Page not found"
           title="There is nothing at this address."
-          lede="The page may have moved, or the address may be incomplete. Current services and background pages remain available below."
+          lede="The page may have moved, or the address may be incomplete. You can start again from the homepage, or write to me."
           actions={[
             {label: 'Return to Hekswerk', to: '/', primary: true},
-            {label: 'See local tech help', to: '/tech-help'},
+            {label: 'Contact', to: '/contact'},
           ]}
         />
         <section className="section-block">
           <div className="shell narrow-shell">
-            <BoundaryBox title="Looking for a retired page?">
+            <BoundaryBox title="Looking for something else?">
               <p>
-                Selected work is now part of <Link to="/about">About</Link>, relocation planning lives under{' '}
-                <Link to="/relocation">Relocation</Link>, and public repositories are listed under{' '}
-                <Link to="/research">Research</Link>.
+                Selected work is now part of <Link to="/about">About</Link>. You can also go straight to{' '}
+                <Link to="/tech-help">local tech help in The Hague</Link>, <Link to="/work">workflow automation</Link>,{' '}
+                <Link to="/relocation">relocation planning</Link> or <Link to="/research">open research</Link>.
               </p>
             </BoundaryBox>
           </div>

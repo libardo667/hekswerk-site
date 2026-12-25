@@ -1,6 +1,7 @@
 export const metricEndpoint = '/_metrics';
 
 export const metricEvents = new Set([
+  'review_view',
   'tech_help_view',
   'work_view',
   'relocation_view',
@@ -19,8 +20,9 @@ const trackedPages = new Set([
   '/about',
   '/contact',
   '/privacy',
+  '/pocket-note',
 ]);
-const topics = new Set(['none', 'tech-help', 'automation', 'research', 'general', 'relocation']);
+const topics = new Set(['none', 'review', 'tech-help', 'automation', 'research', 'general', 'relocation']);
 const carriedSourcePattern =
   /^(?:direct|internal|outreach\.[a-z0-9][a-z0-9._-]{0,47}|referrer\.[a-z0-9][a-z0-9.-]{0,62})$/;
 const outreachPattern = /^[a-z0-9][a-z0-9._-]{0,47}$/;
@@ -84,8 +86,8 @@ export function sendMetric(event, {topic = 'none'} = {}) {
 }
 
 function contactTopic(url) {
-  const topic = url.searchParams.get('topic') || 'tech-help';
-  return topics.has(topic) && topic !== 'none' ? topic : 'tech-help';
+  const topic = url.searchParams.get('topic') || defaultTopic;
+  return topics.has(topic) && topic !== 'none' ? topic : defaultTopic;
 }
 
 function contactUrl(anchor) {
@@ -116,8 +118,10 @@ export function installMetrics() {
     if (url) sendMetric('contact_cta_click', {topic: contactTopic(url)});
   });
 
+  if (context.page === '/') sendMetric('review_view');
   if (context.page === '/tech-help') sendMetric('tech_help_view');
   if (context.page === '/work') sendMetric('work_view');
   if (context.page === '/relocation') sendMetric('relocation_view');
 }
+import {defaultTopic} from './contactForm';
 import {englishPath} from './language';

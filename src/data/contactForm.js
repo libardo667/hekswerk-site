@@ -1,6 +1,7 @@
-export const defaultTopic = 'tech-help';
+export const defaultTopic = 'review';
 
 export const topicOptions = [
+  {label: 'Something you built with AI', value: 'review'},
   {label: 'Local tech help (The Hague)', value: 'tech-help'},
   {label: 'Workflow automation', value: 'automation'},
   {label: 'Relocation planning', value: 'relocation'},

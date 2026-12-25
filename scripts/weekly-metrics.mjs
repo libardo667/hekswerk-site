@@ -14,6 +14,7 @@ export function reportingDays(argumentsList) {
 export function weeklyQuery(days) {
   return `SELECT
   blob3 AS source,
+  SUM(if(blob1 = 'review_view', _sample_interval, 0)) AS review_views,
   SUM(if(blob1 = 'tech_help_view', _sample_interval, 0)) AS tech_help_views,
   SUM(if(blob1 = 'work_view', _sample_interval, 0)) AS work_views,
   SUM(if(blob1 = 'relocation_view', _sample_interval, 0)) AS relocation_views,
@@ -23,7 +24,7 @@ export function weeklyQuery(days) {
 FROM ${dataset}
 WHERE timestamp >= NOW() - INTERVAL '${days}' DAY
 GROUP BY source
-ORDER BY (tech_help_views + work_views + relocation_views) DESC
+ORDER BY (review_views + tech_help_views + work_views + relocation_views) DESC
 FORMAT JSON`;
 }
 
@@ -43,6 +44,7 @@ function percentage(numerator, denominator) {
 export function reportTables(rows, days) {
   const normalized = rows.map((row) => ({
     Source: String(row.source || 'unknown'),
+    'Review views': count(row.review_views),
     'Tech help views': count(row.tech_help_views),
     'Work views': count(row.work_views),
     'Relocation views': count(row.relocation_views),
@@ -50,10 +52,11 @@ export function reportTables(rows, days) {
     'Intake reached': count(row.intake_reaches),
     'Successful inquiries': count(row.successful_inquiries),
   }));
+  const reviewViews = total(normalized, 'Review views');
   const techHelpViews = total(normalized, 'Tech help views');
   const workViews = total(normalized, 'Work views');
   const relocationViews = total(normalized, 'Relocation views');
-  const offerViews = techHelpViews + workViews + relocationViews;
+  const offerViews = reviewViews + techHelpViews + workViews + relocationViews;
   const contactClicks = total(normalized, 'Contact clicks');
   const intakeReaches = total(normalized, 'Intake reached');
   const successfulInquiries = total(normalized, 'Successful inquiries');
@@ -62,6 +65,7 @@ export function reportTables(rows, days) {
     title: `Hekswerk conversion events, trailing ${days} day${days === 1 ? '' : 's'} (UTC)`,
     totals: [
       {
+        'Review views': reviewViews,
         'Tech help views': techHelpViews,
         'Work views': workViews,
         'Relocation views': relocationViews,

@@ -1,130 +1,196 @@
 import Link from '../components/Link';
 import Layout from '../components/PageContent';
-import {Hero} from '../components/SitePrimitives';
+import {CallToAction, Hero, ProcessSteps} from '../components/SitePrimitives';
+
+const assuredUrl = 'https://github.com/libardo667/hekswerk-assured';
+const trialsUrl = `${assuredUrl}/blob/main/showcase/trials/verification.md`;
+
+const reviewSteps = [
+  {
+    title: 'You name the promise',
+    body: 'What does it have to get right? “Only I can see my photos.” “Nobody gets charged twice.” One is enough.',
+  },
+  {
+    title: 'I try to break it',
+    body: 'I use made-up data, and AI agents that had no part in building it. I check what they find before it reaches you.',
+  },
+  {
+    title: 'You get a plain report',
+    body: 'What I tried, what happened, and what I couldn’t check. If it holds up, I’ll say so.',
+  },
+];
 
 export default function Home() {
   return (
     <Layout
-      title="Local tech help and workflow automation in The Hague"
-      description="Friendly local tech help for small businesses in The Hague (€95 + VAT), plus bounded workflow automation when a recurring process needs a bigger fix."
+      title="Does it really do what it says?"
+      description="You built something with AI and people are going to rely on it. Name the one promise it has to keep, and I’ll try to prove that it doesn’t. Free, with a report in plain language."
     >
       <main>
         <Hero
           eyebrow="Hekswerk · The Hague"
-          title={
-            <>
-              Local tech help.
-              <br />
-              <em className="tech-tagline">Like magic.</em>
-            </>
-          }
-          lede="I’m Levi. I help small businesses in The Hague with everyday tech trouble, and build reliable automations when a bigger workflow needs fixing."
+          title="Does it really do what it says?"
+          lede="I’m Levi. You built something with AI, and now real people are going to rely on it. Tell me the one promise it has to keep, and I’ll try to prove that it doesn’t."
           actions={[
-            {label: 'See local tech help', to: '/tech-help', primary: true},
-            {label: 'Workflow automation', to: '/work'},
+            {label: 'Tell me what you made', to: '/contact?topic=review', primary: true},
+            {label: 'See a promise that broke', to: '/#broken-promise'},
           ]}
           aside={
-            <div className="aura-panel" aria-label="How Hekswerk works">
+            <div className="aura-panel" aria-label="About the review">
               <img src="/img/logo_aura.svg" alt="" />
-              <span>€95 + VAT · First hour</span>
+              <span>A free review</span>
+              <span>One promise at a time</span>
               <span>Dutch &amp; English</span>
-              <span>By appointment</span>
             </div>
           }
         />
 
-        <section className="section-block section-soft" aria-label="How I can help">
-          <div className="shell">
-            <div className="section-heading">
-              <span className="eyebrow">Services</span>
-              <h2>Three ways to work together</h2>
-            </div>
-            <div className="offer-lane-grid">
-              <article className="lane-card lane-card--commercial">
-                <span className="eyebrow">The Hague · €95 + VAT</span>
-                <h3>Local tech help</h3>
+        <section className="section-block section-soft" id="broken-promise">
+          <div className="shell narrow-shell plain-copy">
+            <span className="eyebrow">From one of my own projects</span>
+            <h2>It promised to keep a note private. It didn’t.</h2>
+            <p>
+              I’m building a small made-up city that people can walk around in. You can carry things there, like a
+              folded note in your coat pocket. When you try something unusual, an AI model run by another company helps
+              decide what happens. The promise was that this company would only be sent what anybody in the street could
+              see.
+            </p>
+            <p>
+              One AI agent built that part. Then a second agent, which hadn’t seen the work being made, went looking for
+              mistakes. It put a note in a pocket, tried something, and looked at what would be sent. The words on the
+              note were in there.
+            </p>
+            <p>
+              It was fixed before that part was switched on in the city people visit. What’s in your pocket now stays
+              there unless you mention it, and even then the words on the note aren’t sent.
+            </p>
+            <div className="work-questions">
+              <details>
+                <summary>Why does that matter?</summary>
                 <p>
-                  Wi-Fi, printers, card-reader connections, business apps, and supplier support. Start with one problem
-                  for up to an hour.
+                  Because you wouldn’t notice. Something can work perfectly well and still send out what it shouldn’t.
+                  To find out, you have to put something private in and look at what comes out.
                 </p>
-                <div className="lane-card__actions">
-                  <Link className="button button--primary" to="/tech-help">
-                    See local tech help
-                  </Link>
-                </div>
-              </article>
-
-              <article className="lane-card">
-                <span className="eyebrow">Larger builds · From €5,500</span>
-                <h3>Workflow automation</h3>
                 <p>
-                  Turn one recurring process across email, forms, or spreadsheets into a tested system your team owns.
+                  Here it was a made-up note. In your app it could be a customer’s address, a message to a doctor, or a
+                  photo of somebody’s child.
                 </p>
-                <div className="lane-card__actions">
-                  <Link className="text-link" to="/work">
-                    See workflow automation
-                  </Link>
-                  <Link className="text-link" to="/contact?topic=automation">
-                    Start an inquiry
-                  </Link>
-                </div>
-              </article>
-
-              <article className="lane-card">
-                <span className="eyebrow">Relocation · Pilot</span>
-                <h3>Moving to the Netherlands?</h3>
-                <p>Practical household relocation coordination, built from our own move from the US to The Hague.</p>
-                <div className="lane-card__actions">
-                  <Link className="text-link" to="/relocation">
-                    See relocation planning
-                  </Link>
-                </div>
-              </article>
+                <p>
+                  The people who use your app can’t check this. They have to take your word for it. And if you can’t
+                  read the code, you’re taking the AI’s word for it.
+                </p>
+                <p>
+                  So I don’t stop at whether it runs. I take the promise and go looking for the situation where it
+                  breaks.
+                </p>
+              </details>
             </div>
-            <p className="work-method-note">
-              I build with AI coding agents under my direction and review, and I am accountable for whether the result
-              is correct. You own the finished system.
+            <p>
+              <Link className="text-link" to="/pocket-note">
+                See how it went wrong, and try it yourself
+              </Link>
             </p>
           </div>
         </section>
 
-        <section className="section-block" id="research" aria-label="Background and open work">
+        <section className="section-block" id="how-it-works">
           <div className="shell">
             <div className="section-heading">
-              <span className="eyebrow">Background</span>
-              <h2>Inspectable work, clear boundaries</h2>
+              <span className="eyebrow">Free, one promise at a time</span>
+              <h2>How a review works</h2>
             </div>
-            <div className="lane-grid">
-              <article className="lane-card">
-                <span className="eyebrow">About Levi</span>
-                <h3>Technical background</h3>
-                <p>
-                  Paid work in AI evaluation, Python code review, and healthcare operations automation (Python, Excel
-                  VBA, Power BI).
-                </p>
-                <div className="lane-card__actions">
-                  <Link className="text-link" to="/about">
-                    About Levi and background
-                  </Link>
-                </div>
-              </article>
-              <article className="lane-card">
-                <span className="eyebrow">Open engineering &amp; research</span>
-                <h3>Public repositories</h3>
-                <p>
-                  EvoGen, Kenshi Agent Environment, and WorldWeaver: independent systems research, separate from client
-                  services.
-                </p>
-                <div className="lane-card__actions">
-                  <Link className="text-link" to="/research">
-                    Explore research
-                  </Link>
-                  <Link className="text-link" to="https://github.com/libardo667">
-                    GitHub profile
-                  </Link>
-                </div>
-              </article>
+            <div className="three-steps">
+              <ProcessSteps steps={reviewSteps} />
             </div>
+            <div className="plain-copy plain-copy--after">
+              <p>I’d like to publish the report, but only if you say yes. You can decide after you’ve read it.</p>
+              <p>
+                AI tools will read the code you share, so tell me first if that isn’t okay. Leave out passwords and
+                customer data. I only test things you’re allowed to let me test.
+              </p>
+              <p>
+                Later, once I can take paid work, I can also fix what the report found, and show you the same test
+                failing before and passing after.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className="section-block section-soft" id="the-tool">
+          <div className="shell narrow-shell plain-copy">
+            <span className="eyebrow">How I work</span>
+            <h2>I turned my habits into a tool.</h2>
+            <p>
+              I got tired of careful checking depending on whether an AI remembered to do it. So I turned the way I work
+              into a tool that asks for the check every time. AI agents wrote most of the code. I decided what counts as
+              proof.
+            </p>
+            <p>
+              I like to build the thing I actually want first, right at the root, and then work through whatever breaks.
+              In my experience, AI agents struggle with that second part. They build straight through to what they think
+              you want, and nobody offers another view along the way. So the tool brings one in: build it, let a fresh
+              agent try to break it, fix it, check again.
+            </p>
+            <p>
+              That last step isn’t a formality. On the day it caught the note, later rounds found mistakes that earlier
+              fixes had caused.
+            </p>
+            <p>
+              It’s called Hekswerk Assured, and it’s free and open source. It still misses things, and I publish those
+              too. It can ask for a check but can’t force one. In its published trials, four out of six pieces of work
+              passed both tests. One that had been reviewed still had a mistake in it.
+            </p>
+            <div className="link-row">
+              <Link className="text-link" to={assuredUrl}>
+                See the tool on GitHub
+              </Link>
+              <Link className="text-link" to={trialsUrl}>
+                Read the trials, misses included
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        <section className="section-block" id="not-yet">
+          <div className="shell narrow-shell plain-copy">
+            <span className="eyebrow">To be honest</span>
+            <h2>What I haven’t done yet</h2>
+            <ul>
+              <li>I haven’t reviewed anybody else’s project yet. Yours could be the first.</li>
+              <li>
+                I can’t take paid work until I’m registered as a business in the Netherlands. That goes for the other
+                services on this site too.
+              </li>
+              <li>
+                A review looks at one promise. It can’t tell you that everything else is fine, and it isn’t a security
+                certificate.
+              </li>
+            </ul>
+            <p>
+              What I have done: paid AI-evaluation work since April 2024, including debugging and revising AI-generated
+              Python.
+            </p>
+            <p>
+              <Link className="text-link" to="/about">
+                More about me
+              </Link>
+            </p>
+          </div>
+        </section>
+
+        <section className="section-block section-block--closing">
+          <div className="shell">
+            <CallToAction
+              eyebrow="Your turn"
+              title="Tell me what you made."
+              body="One short message is enough: what it is, who uses it, and the one promise it has to keep. Please leave out passwords and customer data."
+              label="Write to me"
+              to="/contact?topic=review"
+            />
+            <p className="quiet-links">
+              Looking for something else? I also offer <Link to="/tech-help">local tech help in The Hague</Link>,{' '}
+              <Link to="/work">workflow automation</Link> and <Link to="/relocation">relocation planning</Link>.
+            </p>
           </div>
         </section>
       </main>

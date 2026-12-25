@@ -27,10 +27,10 @@ export default function About() {
           compact
           eyebrow="About Levi Banks"
           title="Careful systems work, with a clear handoff."
-          lede="Hekswerk is my one-person practice in The Hague, Netherlands. I help local small businesses untangle everyday tech problems, build bounded workflow automations, and coordinate international relocations."
+          lede="Hekswerk is my one-person practice in The Hague, Netherlands. I test whether things built with AI keep the promises they make. I also help local small businesses with everyday tech problems, build bounded workflow automations, and coordinate international relocations."
           actions={[
-            {label: 'See local tech help', to: '/tech-help', primary: true},
-            {label: 'Workflow automation', to: '/work'},
+            {label: 'Tell me what you made', to: '/contact?topic=review', primary: true},
+            {label: 'How a review works', to: '/#how-it-works'},
           ]}
           aside={
             <aside className="about-profile">
@@ -44,7 +44,7 @@ export default function About() {
                 </div>
                 <div>
                   <dt>Services</dt>
-                  <dd>Tech help, automation, relocation</dd>
+                  <dd>Reviews, tech help, automation, relocation</dd>
                 </div>
                 <div>
                   <dt>Posture</dt>

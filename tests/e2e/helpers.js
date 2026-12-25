@@ -10,6 +10,7 @@ const englishRoutes = [
   '/about',
   '/contact',
   '/privacy',
+  '/pocket-note',
 ];
 
 export const publicRoutes = [...englishRoutes, ...englishRoutes.map((route) => `/nl${route === '/' ? '' : route}`)];

@@ -9,6 +9,24 @@ import {translateTree, useLanguage} from './Language';
 const endpoint = 'https://hekswerk-intake.levi-020.workers.dev/';
 const whatsappUrl = 'https://wa.me/31633003077';
 
+function ReviewFields() {
+  const locale = useLanguage();
+  return translateTree(
+    <fieldset className="conditional-fields">
+      <legend>About what you made</legend>
+      <p className="field-note">
+        Plain language is fine, and a link helps if you have one. Leave out passwords and customer data. The review is
+        free.
+      </p>
+      <label>
+        What did you make, who uses it, and what’s the one promise it has to keep?
+        <textarea name="message" rows="5" required />
+      </label>
+    </fieldset>,
+    locale,
+  );
+}
+
 function TechHelpFields() {
   const locale = useLanguage();
   return translateTree(
@@ -205,6 +223,7 @@ export default function ContactForm() {
         </select>
       </label>
 
+      {topic === 'review' && <ReviewFields />}
       {topic === 'tech-help' && <TechHelpFields />}
       {topic === 'automation' && <AutomationFields />}
       {topic === 'relocation' && <RelocationFields />}

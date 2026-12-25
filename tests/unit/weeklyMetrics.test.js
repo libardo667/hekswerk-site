@@ -12,7 +12,7 @@ describe('weekly metrics report', () => {
 
   it('queries every active and legacy conversion event with sampling-aware counts', () => {
     const query = weeklyQuery(7);
-    for (const event of ['tech_help_view', 'work_view', 'relocation_view', 'contact_cta_click']) {
+    for (const event of ['review_view', 'tech_help_view', 'work_view', 'relocation_view', 'contact_cta_click']) {
       expect(query).toContain(`blob1 = '${event}'`);
     }
     expect(query).toContain("blob1 IN ('inquiry_form_started', 'automation_form_started')");
@@ -23,11 +23,12 @@ describe('weekly metrics report', () => {
     expect(query).toContain('FORMAT JSON');
   });
 
-  it('builds totals, source rows, and directional ratios across all three service offers', () => {
+  it('builds totals, source rows, and directional ratios across the review and the three other services', () => {
     const report = reportTables(
       [
         {
           source: 'outreach.card',
+          review_views: 10,
           tech_help_views: 12,
           work_views: 4,
           relocation_views: 2,
@@ -37,6 +38,7 @@ describe('weekly metrics report', () => {
         },
         {
           source: 'direct',
+          review_views: 12,
           tech_help_views: 0,
           work_views: 2,
           relocation_views: 0,
@@ -49,6 +51,7 @@ describe('weekly metrics report', () => {
     );
     expect(report.totals).toEqual([
       {
+        'Review views': 22,
         'Tech help views': 12,
         'Work views': 6,
         'Relocation views': 2,
@@ -58,7 +61,7 @@ describe('weekly metrics report', () => {
       },
     ]);
     expect(report.rates).toEqual([
-      {'Offer to contact': '50.0%', 'Contact to intake': '50.0%', 'Intake to success': '40.0%'},
+      {'Offer to contact': '23.8%', 'Contact to intake': '50.0%', 'Intake to success': '40.0%'},
     ]);
   });
 

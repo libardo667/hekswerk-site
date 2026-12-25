@@ -12,7 +12,7 @@ test('relocation page shares the unified site navigation and connects directly t
   await expect(page.getByRole('heading', {level: 1})).toHaveText('Bring the pieces of your move together.');
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://www.hekswerk.com/relocation');
 
-  // Shared navbar lets the visitor move freely to any other part of Hekswerk without hitting Back
+  // The shared menu and footer let the visitor move freely to any other part of Hekswerk without hitting Back
   if (testInfo.project.name.startsWith('mobile')) {
     await page.locator('.navbar__toggle').click();
     await expect(page.locator('.navbar-sidebar')).toBeVisible();
@@ -20,7 +20,14 @@ test('relocation page shares the unified site navigation and connects directly t
   const navRoot = testInfo.project.name.startsWith('mobile')
     ? page.locator('.navbar-sidebar')
     : page.locator('.navbar');
-  await expect(navRoot.getByRole('link', {name: 'Tech help', exact: true})).toHaveAttribute('href', '/tech-help');
+  await expect(navRoot.getByRole('link', {name: 'How a review works', exact: true})).toHaveAttribute(
+    'href',
+    '/#how-it-works',
+  );
+  await expect(page.locator('footer').getByRole('link', {name: 'Local tech help', exact: true})).toHaveAttribute(
+    'href',
+    '/tech-help',
+  );
   await expect(navRoot.getByRole('link', {name: 'Contact', exact: true})).toHaveAttribute(
     'href',
     /\/contact\?topic=relocation/,

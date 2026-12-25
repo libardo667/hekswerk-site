@@ -105,6 +105,12 @@ comprehension correction was warranted.
    git push origin contract-work-v1
    ```
 
+### Releases that add a contact topic
+
+Deploy the intake Worker first (`npm run worker:deploy`), then push the site to `main`. A site that offers a topic the
+deployed Worker does not know gets HTTP 400 on every such message. This applies to the `review` topic, which is also the
+form's default. For a site rollback, leave the newer Worker in place: it still accepts every older topic.
+
 ### Website rollback
 
 Use a source rollback when GitHub and the release workflow are healthy:

@@ -46,6 +46,9 @@ Provider evidence:
 - Workers Analytics Engine setup and schema: <https://developers.cloudflare.com/analytics/analytics-engine/get-started/>
 - Workers Analytics Engine retention: <https://developers.cloudflare.com/analytics/analytics-engine/limits/>
 
+The example on `/pocket-note` keeps what a visitor types in the page's memory only. It is not sent, stored or counted,
+and a browser test fails if typing causes any request.
+
 ## Conversion event data flow
 
 ```text

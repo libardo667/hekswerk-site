@@ -37,7 +37,7 @@ serves the built HTML, CSS, JavaScript, images, and locally bundled fonts direct
 
 ## Local tech-help page
 
-`https://www.hekswerk.com/tech-help` is an Astro page served by the existing main-site Worker. The service terms and copy live in `site/pages/tech-help.astro`; the homepage, navigation and footer link to it. Visitors can reach Levi via WhatsApp, direct email (`levi@hekswerk.com`), or `/contact?topic=tech-help` (the default topic on `/contact`). The full site check covers the route, mobile layout, accessibility, pricing boundaries and inquiry paths, including reading and inquiries without JavaScript. Deployment and live page checks are still required before describing a local build as published.
+`https://www.hekswerk.com/tech-help` is an Astro page served by the existing main-site Worker. The service terms and copy live in `site/pages/tech-help.astro`; the homepage and footer link to it. Visitors can reach Levi via WhatsApp, direct email (`levi@hekswerk.com`), or `/contact?topic=tech-help`. The full site check covers the route, mobile layout, accessibility, pricing boundaries and inquiry paths, including reading and inquiries without JavaScript. Deployment and live page checks are still required before describing a local build as published.
 
 ## English and Dutch
 

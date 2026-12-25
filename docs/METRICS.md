@@ -2,7 +2,7 @@
 
 Status: implementation and weekly operating authority for the Hekswerk offer funnel.
 
-Last checked: 2026-12-16.
+Last checked: 2026-12-25.
 
 ## What this measures
 
@@ -15,6 +15,7 @@ The event contract is:
 
 | Event                    | When it is recorded                                                                 | What it answers                                          |
 | ------------------------ | ----------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| `review_view`            | The homepage runs its checked site script                                           | How many measured page views reached the review offer    |
 | `tech_help_view`         | The `/tech-help` page runs its checked site script                                  | How many measured page views reached local tech help     |
 | `work_view`              | The `/work` page runs its checked site script                                       | How many measured page views reached workflow automation |
 | `relocation_view`        | The `/relocation` page runs its checked site script                                 | How many measured page views reached relocation planning |
@@ -38,10 +39,10 @@ Every browser request to `POST /_metrics` contains exactly four strings:
 
 | Field    | Allowed value                                                                                |
 | -------- | -------------------------------------------------------------------------------------------- |
-| `event`  | One of the six event names above (plus legacy `automation_form_*` accepted during retention) |
+| `event`  | One of the seven event names above (plus legacy `automation_form_*` accepted during retention) |
 | `page`   | A fixed public route or the `other` bucket                                                   |
 | `source` | `direct`, `internal`, `outreach.<label>`, `referrer.<hostname>`, or a bounded `other` bucket |
-| `topic`  | `none`, `tech-help`, `automation`, `research`, `general`, or `relocation`                    |
+| `topic`  | `none`, `review`, `tech-help`, `automation`, `research`, `general`, or `relocation`          |
 
 The Worker rejects extra keys, unknown values, cross-origin browser writes, non-JSON bodies, and bodies over 512
 bytes. It writes the dimensions in this order:
@@ -102,6 +103,9 @@ Then run:
 ```bash
 npm run metrics:weekly
 ```
+
+The homepage is the review offer, so its views count as offer views. The "Offer to contact" ratio is lower from the
+release that adds `review_view` onward and cannot be compared with earlier weeks.
 
 The command prints trailing-seven-day totals, a source breakdown, and directional event ratios. To inspect another
 bounded window, use, for example:

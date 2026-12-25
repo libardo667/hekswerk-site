@@ -6,6 +6,44 @@ This ledger controls factual claims on the Hekswerk site. Future public copy may
 
 An entry marked **Hold** must not appear publicly until Levi supplies the named evidence and changes the entry to **Yes**. An entry marked **No** must not appear publicly. `None` in the wording column means that no wording is approved.
 
+## Review offer and front page, December 2026
+
+Levi agreed the direction on 2026-12-25: one front door, for somebody who built something with AI, cannot read the code, and has real people about to rely on it. The exact wording lives in `src/pages/index.jsx` and `src/pages/pocket-note.jsx`, with Dutch in `src/data/nl.js`. Levi reads the drafted pages before anything is deployed. **Until Levi has approved the drafts, every Yes below is a Yes for the branch only.**
+
+Where this section and an older entry disagree about the front page, the primary offer or the menu (HEK-02, HEK-03 and the note under Kenshi Agent Environment among them), this section wins. The older entries still govern `/work` and `/work/brief`.
+
+- **REV-01 (Yes):** The offer: one named promise is tested for free, with a report in plain language. If the promise holds, the report says so. An offer commitment, not a result.
+- **REV-02 (Yes):** The report is published only if the owner says yes, and they may decide after reading it.
+- **REV-03 (Yes):** Reviews use made-up data and AI agents that had no part in building the thing. Levi checks what they find before the owner gets it. An offer commitment.
+- **REV-04 (Yes):** AI tools read the code that is shared, and people are asked to say so first if that is not okay. No passwords or customer data. Only things the person is allowed to have tested. Consistent with METHOD-02.
+- **REV-05 (Yes):** Fixing what a report found comes later, once paid work is possible, and shows the same test failing before and passing after. Say "fixed and retested". Never say "hardened", "secure" or "certified".
+- **REV-06 (Yes):** Nobody else's project has been reviewed yet. **Remove this sentence as soon as it stops being true**, and add no result, quote or name without its own entry.
+- **REV-07 (Yes):** No paid work until Levi is registered as a business in the Netherlands, for the other services too. Give no expected date. Remove it once registered.
+- **REV-08 (Yes):** A review covers one promise. It says nothing about the rest and is not a security certificate.
+- **REV-09 (No):** How many reviews are done a month, waiting lists, limited places, or how often reviews find something.
+
+### Hekswerk Assured
+
+Source: the public [README](https://github.com/libardo667/hekswerk-assured) and [trial records](https://github.com/libardo667/hekswerk-assured/blob/main/showcase/trials/verification.md), checked 2026-12-25.
+
+- **ASR-01 (Yes):** Levi turned an existing way of working into a tool that asks for a check every time. AI agents wrote most of the code. Levi decided what counts as proof. The README names the agent; the site does not (METHOD-01).
+- **ASR-02 (Yes):** It is free and open source (MIT). It can ask for a check but cannot force one. It still misses things, and the misses are published.
+- **ASR-03 (Yes):** In the published 0.1.5 trials, four of six submissions passed both tests, and one with a review on file still had a mistake in it. Never present this as a detection rate.
+- **ASR-04 (Yes):** In Levi's experience, AI agents build straight through to what they think somebody wants, without another view along the way. Labelled as experience, not as a finding.
+- **ASR-05 (No):** That older projects were built on Assured, that it mandates or guarantees a review, or that it can investigate a repository's history. The last one is an idea, not a feature.
+
+### The note that left the pocket
+
+Source: private WorldWeaver history, commits `7f6154e` (the mistake) and `623c519` (the fix), both 2026-12-25, and the private record of the review between them. A visitor cannot inspect these, and the page says so.
+
+- **POC-01 (Yes):** The rule was that an outside AI company would only be sent what anybody in the street could see. What somebody carried in their own pocket was sent too, and a note was described by the words on it. The check at the door looked at the kind of question, not at its contents.
+- **POC-02 (Yes):** An AI agent built it. A second agent, asked for by Assured, reproduced the mistake with a made-up note and a stand-in for the outside company.
+- **POC-03 (Yes):** It was already in a test city with made-up people. It was fixed the same morning, before it was switched on in the city people visit.
+- **POC-04 (Yes):** Now something in a pocket is left out unless it is mentioned, and then only its name goes along. A test puts a note in a pocket and fails if the words get out.
+- **POC-05 (Yes):** Later rounds that day found mistakes that earlier fixes had caused.
+- **POC-06 (Yes):** The example on `/pocket-note` is a small copy made for that page, not the original code. It runs in the browser and sends nothing.
+- **POC-07 (No):** That all tests were passing when the mistake was found, that real people's notes were or were not sent from the test city, or any name, quote or detail from the city or its visitors.
+
 ## Local tech help, December 2026
 
 Levi authorised putting the proposed neighborhood tech-help offer on the Hekswerk website on 2026-12-15. The source of the public service terms is `site/pages/tech-help.astro`. These are offer commitments, not claims about completed IT engagements, customer demand, qualifications, emergency availability or guaranteed repairs. The price is an initial commercial offer, not an asserted market average.

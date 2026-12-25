@@ -13,7 +13,7 @@ const TO_EMAIL = 'levi@hekswerk.com';
 const FROM_EMAIL = 'Hekswerk Intake <intake@mail.hekswerk.com>';
 const RESEND_ENDPOINT = 'https://api.resend.com/emails';
 const MAX_BODY_BYTES = 32_000;
-const FORM_TYPES = new Set(['tech-help', 'automation', 'research', 'general', 'relocation']);
+const FORM_TYPES = new Set(['review', 'tech-help', 'automation', 'research', 'general', 'relocation']);
 const FREQUENCY_OPTIONS = new Set([
   '',
   'Several times a day',
@@ -285,6 +285,15 @@ function buildEmail(kind, submission) {
       subject: `Relocation inquiry from ${subjectValue(submission.name)}`,
       text: emailText('New Hekswerk relocation inquiry', submission, [
         ['What the person would like help with', submission.hardest_part],
+      ]),
+    };
+  }
+
+  if (kind === 'review') {
+    return {
+      subject: `Review request from ${subjectValue(submission.name)}`,
+      text: emailText('New request to review something built with AI', submission, [
+        ['What they made, who uses it and the promise it has to keep', submission.message],
       ]),
     };
   }

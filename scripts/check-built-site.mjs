@@ -9,9 +9,9 @@ const routes = [
   {
     route: '/',
     file: 'index.html',
-    title: 'Local tech help and workflow automation in The Hague | Hekswerk',
+    title: 'Does it really do what it says? | Hekswerk',
     description:
-      'Friendly local tech help for small businesses in The Hague (€95 + VAT), plus bounded workflow automation when a recurring process needs a bigger fix.',
+      'You built something with AI and people are going to rely on it. Name the one promise it has to keep, and I’ll try to prove that it doesn’t. Free, with a report in plain language.',
   },
   {
     route: '/tech-help',
@@ -59,13 +59,20 @@ const routes = [
     file: 'contact.html',
     title: 'Contact | Hekswerk',
     description:
-      'Contact Hekswerk about local tech help in The Hague, workflow automation, relocation planning, or research.',
+      'Tell me about something you built with AI, or ask about local tech help in The Hague, workflow automation, relocation planning or research.',
   },
   {
     route: '/privacy',
     file: 'privacy.html',
     title: 'Privacy | Hekswerk',
     description: 'Plain-language privacy and data-handling information for the Hekswerk website and contact form.',
+  },
+  {
+    route: '/pocket-note',
+    file: 'pocket-note.html',
+    title: 'The note that left the pocket | Hekswerk',
+    description:
+      'How a privacy promise broke in one of my own projects, who caught it, what changed, and a small copy of the mistake that you can try.',
   },
 ];
 
@@ -244,7 +251,7 @@ for (const phrase of [
   'Your data-protection rights',
   'No automated decision about your inquiry',
   'does not by itself establish a client relationship',
-  'six bounded conversion events',
+  'seven bounded conversion events',
   'Workers Analytics Engine for three months',
   'never receives a name, email address',
 ]) {
@@ -265,8 +272,13 @@ for (const phrase of [
 
 const homeText = textFromHtml(homeHtml);
 const workText = textFromHtml(workHtml);
-for (const phrase of ['Local tech help.', 'Like magic.', '€95 + VAT', 'From €5,500']) {
-  expectIncludes(homeText, phrase, `/: offer summary: ${phrase}`);
+for (const phrase of [
+  'Does it really do what it says?',
+  'Why does that matter?',
+  'I haven’t reviewed anybody else’s project yet.',
+  'I can’t take paid work until I’m registered',
+]) {
+  expectIncludes(homeText, phrase, `/: review offer and its limits: ${phrase}`);
 }
 for (const phrase of [
   '€5,500',
@@ -295,12 +307,8 @@ for (const phrase of [
 if ((briefHtml.match(/class="brief-example"/g) || []).length !== 4) {
   fail('/work/brief: expected exactly four recognizable workflow examples');
 }
-for (const [route, html] of [
-  ['/', homeHtml],
-  ['/work', workHtml],
-]) {
-  expectIncludes(html, 'href="/contact?topic=automation"', `${route}: primary automation inquiry route`);
-}
+expectIncludes(homeHtml, 'href="/contact?topic=review"', '/: primary review inquiry route');
+expectIncludes(workHtml, 'href="/contact?topic=automation"', '/work: primary automation inquiry route');
 expectIncludes(
   researchHtml,
   'href="https://github.com/libardo667/worldweaver/blob/43eae31093ac941bc3335d6ab95d3b38409942ea/docs/index.md"',

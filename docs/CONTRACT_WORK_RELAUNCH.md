@@ -1,6 +1,8 @@
 # Contract work relaunch strategy
 
-Status: authoritative for the August 2026 public-site relaunch.
+Status: authoritative for the Operations Automation Sprint on `/work` and `/work/brief`. **Superseded since 2026-12-25 for the homepage, the primary offer, the navigation and the footer.**
+
+On 2026-12-25 Levi chose one front door: a free review of one promise made by something built with AI. The homepage leads with it. The menu holds "How a review works", About and Contact. Workflow automation, local tech help, relocation planning and open research are linked quietly from the bottom of the homepage and from the footer. The "Review offer and front page" section of [`PUBLIC_CLAIMS_LEDGER.md`](./PUBLIC_CLAIMS_LEDGER.md) governs that copy. Wherever this document calls contract work the front door or the primary offer, or lists homepage or navigation contents, read it as history.
 
 This document defines the positioning, offer, route structure, and completion standard for the relaunch. It is the authority for this work. If older site copy, retired pages, or prior positioning conflicts with this document, follow this document. The current Astro source remains authoritative for the site, while each public project repository remains authoritative for its implementation and technical documentation.
 

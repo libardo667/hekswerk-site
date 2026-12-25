@@ -1,4 +1,171 @@
 export default {
+  'Does it really do what it says? | Hekswerk': 'Doet het echt wat het belooft? | Hekswerk',
+  'You built something with AI and people are going to rely on it. Name the one promise it has to keep, and I’ll try to prove that it doesn’t. Free, with a report in plain language.':
+    'Je hebt iets met AI gemaakt en mensen gaan erop vertrouwen. Noem de ene belofte die het moet houden, dan probeer ik te bewijzen dat het niet klopt. Gratis, met een verslag in gewone taal.',
+  "Hekswerk is Levi Banks's one-person practice in The Hague. Levi tests whether things built with AI keep the promises they make, and also offers local tech help, workflow automation and relocation planning.":
+    'Hekswerk is de eenpersoonspraktijk van Levi Banks in Den Haag. Levi test of dingen die met AI zijn gemaakt hun beloftes houden, en biedt ook lokale IT-hulp, procesautomatisering en verhuisplanning.',
+  'How a review works': 'Zo werkt een test',
+  'Does it really do what it says?': 'Doet het echt wat het belooft?',
+  'I’m Levi. You built something with AI, and now real people are going to rely on it. Tell me the one promise it has to keep, and I’ll try to prove that it doesn’t.':
+    'Ik ben Levi. Je hebt iets met AI gemaakt, en nu gaan er echte mensen op vertrouwen. Vertel me welke ene belofte het moet houden, dan probeer ik te bewijzen dat het niet klopt.',
+  'Tell me what you made': 'Vertel wat je hebt gemaakt',
+  'See a promise that broke': 'Bekijk een belofte die brak',
+  'About the review': 'Over de test',
+  'A free review': 'Een gratis test',
+  'One promise at a time': 'Eén belofte per keer',
+  'From one of my own projects': 'Uit een van mijn eigen projecten',
+  'It promised to keep a note private. It didn’t.': 'Het beloofde een briefje geheim te houden. Dat deed het niet.',
+  'I’m building a small made-up city that people can walk around in. You can carry things there, like a folded note in your coat pocket. When you try something unusual, an AI model run by another company helps decide what happens. The promise was that this company would only be sent what anybody in the street could see.':
+    'Ik bouw aan een kleine verzonnen stad waar mensen in rond kunnen lopen. Je kunt er dingen meenemen, zoals een opgevouwen briefje in je jaszak. Probeer je iets ongewoons, dan helpt een AI-model van een ander bedrijf bepalen wat er gebeurt. De belofte was dat dit bedrijf alleen te zien kreeg wat iedereen op straat kon zien.',
+  'One AI agent built that part. Then a second agent, which hadn’t seen the work being made, went looking for mistakes. It put a note in a pocket, tried something, and looked at what would be sent. The words on the note were in there.':
+    'Eén AI-agent bouwde dat deel. Daarna ging een tweede agent, die niet had gezien hoe het was gemaakt, op zoek naar fouten. Die stopte een briefje in een jaszak, probeerde iets en keek wat er verstuurd zou worden. De woorden op het briefje stonden erbij.',
+  'It was fixed before that part was switched on in the city people visit. What’s in your pocket now stays there unless you mention it, and even then the words on the note aren’t sent.':
+    'Het was opgelost voordat dat deel aanging in de stad waar mensen komen. Wat in je zak zit, blijft daar nu, tenzij je het zelf noemt. En ook dan worden de woorden op het briefje niet verstuurd.',
+  'Why does that matter?': 'Waarom maakt dat uit?',
+  'Because you wouldn’t notice. Something can work perfectly well and still send out what it shouldn’t. To find out, you have to put something private in and look at what comes out.':
+    'Omdat je het niet zou merken. Iets kan prima werken en toch versturen wat niet de bedoeling is. Om daarachter te komen, moet je er iets geheims in stoppen en kijken wat eruit komt.',
+  'Here it was a made-up note. In your app it could be a customer’s address, a message to a doctor, or a photo of somebody’s child.':
+    'Hier was het een verzonnen briefje. In jouw app kan het het adres van een klant zijn, een bericht aan een dokter of een foto van iemands kind.',
+  'The people who use your app can’t check this. They have to take your word for it. And if you can’t read the code, you’re taking the AI’s word for it.':
+    'De mensen die je app gebruiken, kunnen dit niet controleren. Ze moeten jou op je woord geloven. En als je zelf geen code kunt lezen, geloof jij de AI op z’n woord.',
+  'So I don’t stop at whether it runs. I take the promise and go looking for the situation where it breaks.':
+    'Daarom stop ik niet zodra iets werkt. Ik neem de belofte en ga op zoek naar de situatie waarin die breekt.',
+  'See how it went wrong, and try it yourself': 'Bekijk hoe het misging en probeer het zelf',
+  'Free, one promise at a time': 'Gratis, één belofte per keer',
+  'You name the promise': 'Jij noemt de belofte',
+  'What does it have to get right? “Only I can see my photos.” “Nobody gets charged twice.” One is enough.':
+    'Wat moet er echt goed gaan? “Alleen ik kan mijn foto’s zien.” “Niemand betaalt dubbel.” Eén is genoeg.',
+  'I try to break it': 'Ik probeer die te breken',
+  'I use made-up data, and AI agents that had no part in building it. I check what they find before it reaches you.':
+    'Ik gebruik verzonnen gegevens, en AI-agenten die niet hebben meegebouwd. Wat ze vinden controleer ik zelf, voordat jij het krijgt.',
+  'You get a plain report': 'Jij krijgt een duidelijk verslag',
+  'What I tried, what happened, and what I couldn’t check. If it holds up, I’ll say so.':
+    'Wat ik heb geprobeerd, wat er gebeurde en wat ik niet kon nagaan. Klopt de belofte, dan zeg ik dat ook.',
+  'I’d like to publish the report, but only if you say yes. You can decide after you’ve read it.':
+    'Ik wil het verslag graag publiceren, maar alleen als jij ja zegt. Dat mag je beslissen nadat je het hebt gelezen.',
+  'AI tools will read the code you share, so tell me first if that isn’t okay. Leave out passwords and customer data. I only test things you’re allowed to let me test.':
+    'AI-tools lezen de code die je deelt, dus laat het me eerst weten als dat niet mag. Laat wachtwoorden en klantgegevens weg. Ik test alleen dingen waarvoor jij toestemming mag geven.',
+  'Later, once I can take paid work, I can also fix what the report found, and show you the same test failing before and passing after.':
+    'Later, als ik betaald werk mag doen, kan ik ook oplossen wat het verslag heeft gevonden. Dan laat ik zien dat dezelfde test eerst mislukt en daarna slaagt.',
+  'How I work': 'Hoe ik werk',
+  'I turned my habits into a tool.': 'Van mijn gewoontes heb ik een tool gemaakt.',
+  'I got tired of careful checking depending on whether an AI remembered to do it. So I turned the way I work into a tool that asks for the check every time. AI agents wrote most of the code. I decided what counts as proof.':
+    'Ik was het zat dat zorgvuldig controleren afhing van de vraag of een AI eraan dacht. Daarom heb ik van mijn manier van werken een tool gemaakt die elke keer om die controle vraagt. AI-agenten schreven de meeste code. Ik bepaalde wat als bewijs telt.',
+  'I like to build the thing I actually want first, right at the root, and then work through whatever breaks. In my experience, AI agents struggle with that second part. They build straight through to what they think you want, and nobody offers another view along the way. So the tool brings one in: build it, let a fresh agent try to break it, fix it, check again.':
+    'Ik bouw het liefst eerst wat ik echt wil hebben, vanaf de basis, en werk daarna alles af wat stukgaat. In mijn ervaring hebben AI-agenten moeite met dat tweede deel. Ze bouwen in één keer door naar wat ze denken dat je wilt, en onderweg kijkt er niemand anders mee. Daar zorgt de tool voor: bouwen, een frisse agent laten proberen het stuk te maken, oplossen, opnieuw controleren.',
+  'That last step isn’t a formality. On the day it caught the note, later rounds found mistakes that earlier fixes had caused.':
+    'Die laatste stap is geen formaliteit. Op de dag dat het briefje werd ontdekt, vonden latere rondes fouten die door eerdere oplossingen waren ontstaan.',
+  'It’s called Hekswerk Assured, and it’s free and open source. It still misses things, and I publish those too. It can ask for a check but can’t force one. In its published trials, four out of six pieces of work passed both tests. One that had been reviewed still had a mistake in it.':
+    'De tool heet Hekswerk Assured en is gratis en open source. Hij mist nog steeds dingen, en die publiceer ik ook. Hij kan om een controle vragen, maar die niet afdwingen. In de gepubliceerde proeven slaagden vier van de zes stukken werk voor beide tests. In een stuk dat wel was gecontroleerd, zat toch nog een fout.',
+  'See the tool on GitHub': 'Bekijk de tool op GitHub',
+  'Read the trials, misses included': 'Lees de proeven, ook wat er is gemist',
+  'To be honest': 'Eerlijk is eerlijk',
+  'What I haven’t done yet': 'Wat ik nog niet heb gedaan',
+  'I haven’t reviewed anybody else’s project yet. Yours could be the first.':
+    'Ik heb nog nooit een project van iemand anders getest. Dat van jou kan het eerste zijn.',
+  'I can’t take paid work until I’m registered as a business in the Netherlands. That goes for the other services on this site too.':
+    'Ik mag pas betaald werk doen als ik in Nederland als bedrijf ben ingeschreven. Dat geldt ook voor de andere diensten op deze site.',
+  'A review looks at one promise. It can’t tell you that everything else is fine, and it isn’t a security certificate.':
+    'Een test gaat over één belofte. Die zegt niet dat al het andere goed is, en het is geen beveiligingscertificaat.',
+  'What I have done: paid AI-evaluation work since April 2024, including debugging and revising AI-generated Python.':
+    'Wat ik wel heb gedaan: sinds april 2024 betaald werk in AI-evaluatie, waaronder het opsporen en verbeteren van fouten in Python-code die door AI is gemaakt.',
+  'More about me': 'Meer over mij',
+  'Your turn': 'Nu jij',
+  'Tell me what you made.': 'Vertel wat je hebt gemaakt.',
+  'One short message is enough: what it is, who uses it, and the one promise it has to keep. Please leave out passwords and customer data.':
+    'Eén kort bericht is genoeg: wat het is, wie het gebruikt en welke ene belofte het moet houden. Laat wachtwoorden en klantgegevens weg.',
+  'Write to me': 'Schrijf me',
+  'Looking for something else? I also offer': 'Zoek je iets anders? Ik bied ook',
+  'local tech help in The Hague': 'lokale IT-hulp in Den Haag',
+  'workflow automation': 'procesautomatisering',
+  'relocation planning': 'verhuisplanning',
+  'The note that left the pocket': 'Het briefje dat uit de jaszak kwam',
+  'Other things I do': 'Wat ik nog meer doe',
+  'Hekswerk is my one-person practice in The Hague, Netherlands. I test whether things built with AI keep the promises they make. I also help local small businesses with everyday tech problems, build bounded workflow automations, and coordinate international relocations.':
+    'Hekswerk is mijn eenpersoonspraktijk in Den Haag. Ik test of dingen die met AI zijn gemaakt hun beloftes houden. Ook help ik lokale kleine bedrijven met dagelijkse IT-problemen, bouw ik afgebakende procesautomatiseringen en coördineer ik internationale verhuizingen.',
+  'Reviews, tech help, automation, relocation': 'Tests, IT-hulp, automatisering, verhuizing',
+  'Tell me about something you built with AI, or ask about local tech help in The Hague, workflow automation, relocation planning or research.':
+    'Vertel me over iets dat je met AI hebt gemaakt, of vraag naar lokale IT-hulp in Den Haag, procesautomatisering, verhuisplanning of onderzoek.',
+  'Tell me what you made, or what you need.': 'Vertel wat je hebt gemaakt, of wat je nodig hebt.',
+  'Something you built with AI': 'Iets dat je met AI hebt gemaakt',
+  'About what you made': 'Over wat je hebt gemaakt',
+  'Plain language is fine, and a link helps if you have one. Leave out passwords and customer data. The review is free.':
+    'Gewone taal is prima, en een link helpt als je die hebt. Laat wachtwoorden en klantgegevens weg. De test is gratis.',
+  'What did you make, who uses it, and what’s the one promise it has to keep?':
+    'Wat heb je gemaakt, wie gebruikt het en welke ene belofte moet het houden?',
+  'Site implementation updated December 25, 2026; provider documentation checked August 18, 2026.':
+    'Uitvoering op de site bijgewerkt op 25 december 2026; documentatie van aanbieders gecontroleerd op 18 augustus 2026.',
+  'The site also sends seven bounded conversion events to its own':
+    'De site verstuurt ook zeven afgebakende conversiegebeurtenissen naar het eigen',
+  "path: views of the home, local tech-help, workflow automation, and relocation pages, contact-link clicks, contact-form opens, and successful inquiry submissions. The site Worker stores the event time and name, a fixed page and topic, and a source bucket in Cloudflare Workers Analytics Engine for three months. A source is direct, internal, a short outreach label, or an external referrer's hostname. It never includes a referrer path or full address.":
+    'adres: weergaven van de homepage en de pagina’s voor lokale IT-hulp, procesautomatisering en verhuisplanning, klikken op contactlinks, het openen van het contactformulier en geslaagde aanvragen. De site-Worker bewaart tijd en naam van de gebeurtenis, een vaste pagina en onderwerp en een broncategorie gedurende drie maanden in Cloudflare Workers Analytics Engine. Een bron is direct, intern, een kort outreachlabel of de hostnaam van een verwijzende website. Die bevat nooit het pad of volledige adres van een verwijzende pagina.',
+  'The example on the': 'Het voorbeeld op de',
+  'pocket note page': 'pagina over het briefje',
+  'runs in your browser. What you type there is not sent or stored.':
+    'werkt in je browser. Wat je daar typt, wordt niet verstuurd of bewaard.',
+  'Every inquiry asks for a name, email address, and topic. If you want something you built reviewed, it asks for one message about what you made, who uses it, and the promise it has to keep. Local tech-help inquiries ask what is not working and when you are available, with an optional business or neighborhood line. Workflow automation inquiries ask for a high-level description of one repeating process, whether it may involve sensitive or regulated information, and optional organization and tools or systems involved. Relocation inquiries ask for one high-level note rather than separate household, address, or document details. Research and general inquiries ask for one message.':
+    'Elke aanvraag vraagt om naam, e-mailadres en onderwerp. Wil je iets laten testen dat je zelf hebt gemaakt, dan vraag ik één bericht over wat je hebt gemaakt, wie het gebruikt en welke belofte het moet houden. Bij lokale IT-hulp vraag ik wat er niet werkt en wanneer je beschikbaar bent, met optioneel je bedrijf of wijk. Bij procesautomatisering vraag ik een korte beschrijving van één terugkerend proces, of er mogelijk gevoelige of gereguleerde informatie bij betrokken is, en optioneel je organisatie en betrokken tools of systemen. Bij verhuisplanning vraag ik één kort bericht op hoofdlijnen zonder aparte adres-, huishoud- of documentgegevens. Onderzoeks- en algemene vragen vragen om één bericht.',
+  'The note that left the pocket | Hekswerk': 'Het briefje dat uit de jaszak kwam | Hekswerk',
+  'How a privacy promise broke in one of my own projects, who caught it, what changed, and a small copy of the mistake that you can try.':
+    'Hoe een privacybelofte brak in een van mijn eigen projecten, wie het ontdekte, wat er is veranderd, en een kleine kopie van de fout die je zelf kunt proberen.',
+  'I made a privacy promise, and it broke. Here’s what happened, with a small copy of the mistake that you can try yourself.':
+    'Ik deed een privacybelofte, en die brak. Hier lees je wat er gebeurde, met een kleine kopie van de fout die je zelf kunt proberen.',
+  'What I promised': 'Wat ik beloofde',
+  'I’m building a small simulated city, part of a project called WorldWeaver. AI residents live there, and people can walk in through a web page. When you try something unusual, an AI model decides whether it works. A larger model, run by another company, could do that better than the small one I run myself.':
+    'Ik bouw aan een kleine gesimuleerde stad, onderdeel van een project dat WorldWeaver heet. Er wonen AI-bewoners, en mensen kunnen er via een webpagina binnenlopen. Probeer je iets ongewoons, dan bepaalt een AI-model of het lukt. Een groter model, van een ander bedrijf, kon dat beter dan het kleine model dat ik zelf draai.',
+  'So I set a rule: that company only gets what anybody in the street could see.':
+    'Daarom stelde ik een regel: dat bedrijf krijgt alleen wat iedereen op straat kan zien.',
+  'What went wrong': 'Wat er misging',
+  'To decide what happens, the model gets a list of what’s around: the place, the people and the things. What you had in your own pocket was on that list too, since you might want to use it. And a note was described by the words written on it.':
+    'Om te bepalen wat er gebeurt, krijgt het model een lijst van alles wat er is: de plek, de mensen en de dingen. Wat je in je eigen zak had, stond ook op die lijst, want misschien wilde je het gebruiken. En een briefje werd omschreven met de woorden die erop stonden.',
+  'There was a check at the door. It looked at which kind of question was being asked. It didn’t look at what was inside the question, so the note went through.':
+    'Er zat een controle bij de deur. Die keek wat voor soort vraag er werd gesteld. Die keek niet wat er in de vraag stond, dus het briefje ging mee.',
+  'Try it': 'Probeer het',
+  'Put a note in your pocket': 'Stop een briefje in je zak',
+  'This is a small copy of the mistake, made for this page. It runs in your browser, and what you type isn’t sent anywhere.':
+    'Dit is een kleine kopie van de fout, gemaakt voor deze pagina. Hij werkt in je browser, en wat je typt wordt nergens naartoe gestuurd.',
+  'Write something on the note': 'Schrijf iets op het briefje',
+  'Then do something': 'Doe daarna iets',
+  'I wave at the tram': 'Ik zwaai naar de tram',
+  'I unfold the note': 'Ik vouw het briefje open',
+  'What the other company would get:': 'Wat het andere bedrijf zou krijgen:',
+  'The first version': 'De eerste versie',
+  Place: 'Plek',
+  'A tram stop in the rain': 'Een tramhalte in de regen',
+  'What you do': 'Wat je doet',
+  'A bench': 'Een bankje',
+  wet: 'nat',
+  'A folded note': 'Een opgevouwen briefje',
+  'Surprise party on Friday. Don’t tell Sam.': 'Vrijdag verrassingsfeest. Niks tegen Sam zeggen.',
+  'Promise broken. The words on the note are in here.': 'Belofte gebroken. De woorden op het briefje staan hierin.',
+  'After the fix': 'Na de oplossing',
+  'Promise kept. The words on the note aren’t in here.':
+    'Belofte gehouden. De woorden op het briefje staan hier niet in.',
+  'Changing the note needs JavaScript. The example above still shows the difference.':
+    'Om het briefje te veranderen is JavaScript nodig. Het voorbeeld hierboven laat het verschil toch zien.',
+  'Who caught it': 'Wie het ontdekte',
+  'An AI agent had built it. My tool, Hekswerk Assured, then asked for a review by a second agent that hadn’t seen the work being made. That agent made up a note, put it in a pocket and read what would be sent. It used a stand-in for the other company, so its test sent nothing out.':
+    'Een AI-agent had het gebouwd. Mijn tool, Hekswerk Assured, vroeg daarna om een controle door een tweede agent, die niet had gezien hoe het was gemaakt. Die verzon een briefje, stopte het in een jaszak en las wat er verstuurd zou worden. Het andere bedrijf werd daarbij nagebootst, dus door die test is niets naar buiten gegaan.',
+  'The mistake was already in a test city with made-up people. It was fixed the same morning, before that part was switched on in the city people visit.':
+    'De fout zat al in een teststad met verzonnen mensen. Dezelfde ochtend was die opgelost, voordat dat deel aanging in de stad waar mensen komen.',
+  'What changed': 'Wat er is veranderd',
+  'What’s in your pocket is no longer on the list unless you mention it. If you do, only its name goes along. The words on it stay behind.':
+    'Wat in je zak zit, staat niet meer op de lijst, tenzij je het zelf noemt. Dan gaat alleen de naam mee. De woorden die erop staan, blijven achter.',
+  'There’s also a test now that puts a note in a pocket, tries things, and fails if the words on it get out.':
+    'Er is nu ook een test die een briefje in een zak stopt, dingen probeert en mislukt als de woorden naar buiten komen.',
+  'What you can’t check': 'Wat je niet kunt nagaan',
+  'The original code is private, so for the story you have to take my word. This is also one promise in one project. It doesn’t show that everything else in there is right. The small copy you can read for yourself.':
+    'De oorspronkelijke code is niet openbaar, dus voor het verhaal moet je me op mijn woord geloven. Dit is ook maar één belofte in één project. Het laat niet zien dat al het andere daar klopt. De kleine kopie kun je zelf lezen.',
+  'Read the code of the small copy': 'Lees de code van de kleine kopie',
+  'Why this matters': 'Waarom dit uitmaakt',
+  'The page may have moved, or the address may be incomplete. You can start again from the homepage, or write to me.':
+    'De pagina is misschien verplaatst of het adres is onvolledig. Je kunt opnieuw beginnen op de homepage, of me schrijven.',
+  'Looking for something else?': 'Zoek je iets anders?',
+  '. You can also go straight to': '. Je kunt ook direct naar',
+  or: 'of',
+  'open research': 'open onderzoek',
+  'nothing about it': 'verder niets',
+
   'If you contact me on WhatsApp': 'Als je contact opneemt via WhatsApp',
   'WhatsApp is an optional contact route. Its links take you to WhatsApp; no WhatsApp widget or tracking script loads on this site. WhatsApp handles its service under its own':
     'Je kunt ervoor kiezen om contact op te nemen via WhatsApp. De links openen WhatsApp; deze site laadt geen WhatsApp-widget of trackingscript. Voor de dienst van WhatsApp geldt het eigen',
