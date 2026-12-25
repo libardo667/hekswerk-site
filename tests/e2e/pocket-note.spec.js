@@ -100,7 +100,7 @@ test('the story lists what the fix does not cover, in both languages', async ({p
       '/pocket-note',
       'What the fix doesn’t cover',
       [
-        'your words can still be in there',
+        'those words are sent at that moment, because they’re part of what you try. If it was out of the ordinary, a description of it can go along again with something that’s tried later, and your words can still be in there.',
         'what’s in the name gets out. If you made the note by trying, an AI makes up that name, and your words can end up in it.',
         'can sometimes find out that it’s on there',
         'its name does, but not what else is written on it',
@@ -111,7 +111,7 @@ test('the story lists what the fix does not cover, in both languages', async ({p
       '/nl/pocket-note',
       'Wat de oplossing niet dekt',
       [
-        'daar kunnen jouw woorden nog in staan',
+        'dan worden die woorden op dat moment verstuurd, want ze horen bij wat je probeert. Was het iets ongewoons, dan kan een omschrijving ervan opnieuw meegaan met iets dat later wordt geprobeerd, en daar kunnen jouw woorden nog in staan.',
         'wat in de naam staat, komt naar buiten. Heb je het briefje gemaakt door iets te proberen, dan bedenkt een AI die naam, en daar kunnen jouw woorden in terechtkomen.',
         'er soms achter komen dat het erop staat',
         'de naam wel, maar niet wat er verder op staat',

@@ -90,8 +90,8 @@ export default function PocketNote({children}) {
             </p>
             <p>
               It was fixed the same day. About something in anybody’s hands, the other company now gets its name and a
-              few words from a fixed list, such as “folded” or “lit”. The agent tried again on a temporary copy, with
-              notes made in different ways. What was written on them stayed in, apart from what’s below.
+              few words from a fixed list, such as “folded” or “lit”. The agent that found it tried again on a temporary
+              copy, with notes made in different ways. What was written on them stayed in, apart from what’s below.
             </p>
 
             <h2>What the fix doesn’t cover</h2>
