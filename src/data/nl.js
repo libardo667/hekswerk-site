@@ -28,6 +28,9 @@ export default {
   'Me in a garden with my small brown and white dog, who has both front paws on my knee.':
     'Ik in een tuin met mijn kleine bruin-witte hond, die met beide voorpoten op mijn knie staat.',
   'Pinto and me.': 'Pinto en ik.',
+  'Close-up of a green crocheted sweater with a pattern of white crosses and a braided cord at the neck.':
+    'Close-up van een groene gehaakte trui met een patroon van witte kruisjes en een gevlochten koord bij de hals.',
+  'A sweater I crocheted.': 'Een trui die ik heb gehaakt.',
   'On and off since April 2024, I’ve also done paid work evaluating AI. I checked whether its answers were right, and I found and fixed mistakes in Python it wrote. I can’t say whose AI it was.':
     'Sinds april 2024 heb ik ook, met tussenpozen, betaald werk gedaan waarbij ik AI beoordeelde. Ik controleerde of de antwoorden klopten, en ik zocht en verbeterde fouten in Python-code die de AI had geschreven. Van wie die AI was, kan ik niet zeggen.',
   'I have two degrees from universities in Portland, Oregon. One is in Psychology. The other is in General Studies, with a lot of computer science in it. In 2015 I studied in Granada, Spain, and passed the C1 exam in Spanish there.':

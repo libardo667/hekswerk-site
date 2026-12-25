@@ -584,6 +584,10 @@ h3 {
   margin: 0;
 }
 
+.plain-copy .about-figure {
+  margin-top: 2rem;
+}
+
 .about-figure figcaption {
   margin-top: 0.75rem;
   color: var(--heks-muted);

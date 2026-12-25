@@ -74,33 +74,36 @@ for (const [path, wording] of [
   });
 }
 
-for (const [path, descriptions, caption] of [
+for (const [path, descriptions, captions] of [
   [
     '/about',
     [
       'Me, smiling, beside a canal with a yellow willow behind me.',
       'Me in a garden with my small brown and white dog, who has both front paws on my knee.',
+      'Close-up of a green crocheted sweater with a pattern of white crosses and a braided cord at the neck.',
     ],
-    'Pinto and me.',
+    ['Pinto and me.', 'A sweater I crocheted.'],
   ],
   [
     '/nl/about',
     [
       'Ik, lachend, bij een gracht met een gele treurwilg achter me.',
       'Ik in een tuin met mijn kleine bruin-witte hond, die met beide voorpoten op mijn knie staat.',
+      'Close-up van een groene gehaakte trui met een patroon van witte kruisjes en een gevlochten koord bij de hals.',
     ],
-    'Pinto en ik.',
+    ['Pinto en ik.', 'Een trui die ik heb gehaakt.'],
   ],
 ]) {
-  test(`${path} shows both photos, described in the language of the page`, async ({page}) => {
+  test(`${path} shows every photo, described in the language of the page`, async ({page}) => {
     await page.goto(path);
     for (const name of descriptions) {
       const photo = page.getByRole('main').getByRole('img', {name, exact: true});
-      await photo.scrollIntoViewIfNeeded();
       await expect(photo).toBeVisible();
+      await photo.scrollIntoViewIfNeeded();
       await expect.poll(() => photo.evaluate((image) => image.naturalWidth)).toBeGreaterThan(0);
     }
-    await expect(page.getByRole('figure')).toContainText(caption);
+    for (const caption of captions)
+      await expect(page.getByRole('figure').getByText(caption, {exact: true})).toBeVisible();
   });
 }
 

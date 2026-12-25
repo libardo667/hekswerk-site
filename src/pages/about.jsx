@@ -71,6 +71,17 @@ export default function About() {
                 I also made a private app, with help from AI agents, where a few friends play board games together. When
                 something goes wrong for them, I trace it back to the bug and fix it.
               </p>
+              <figure className="about-figure">
+                <img
+                  className="about-photo"
+                  src="/img/crocheted-sweater.webp"
+                  alt="Close-up of a green crocheted sweater with a pattern of white crosses and a braided cord at the neck."
+                  width="1000"
+                  height="563"
+                  loading="lazy"
+                />
+                <figcaption>A sweater I crocheted.</figcaption>
+              </figure>
             </div>
             <figure className="about-figure">
               <img

@@ -35,6 +35,7 @@ Levi asked on 2026-12-25 for an About page in the same voice as the homepage. Th
 - **BIO-06 (Yes):** “On and off since April 2024” for paid AI evaluation, on `/about` and the homepage. Never a bare “since April 2024”. Describe it as work done, not as work going on now. The page says Levi can't say whose AI it was (AI-04, AI-05).
 - **BIO-07 (Yes):** A private app, made with help from AI agents, where a few friends play board games together. Levi traces what goes wrong for them to the bug and fixes it. Levi approved this on 2026-12-25. Never name the app, the games or the friends, and never quote them.
 - **BIO-08 (Yes):** Knitting, being outside, and enjoying “watching beautiful things develop over time”. Levi's own words, 2026-12-25.
+- **PIC-02 (Yes):** A close crop of a sweater on `/about`, with “A sweater I crocheted.” Levi made it and approved the photo and caption on 2026-12-25. The pattern is somebody else's, so never say Levi designed it.
 - **PIC-01 (Yes):** Two photos of Levi on `/about`: beside a canal, and with Pinto. Levi sent them for this page and approved them on it, 2026-12-25. The numbers on Pinto's tags and the lettering on the sign behind Levi are painted over in the published files. The originals stay out of this repository, and so does any hidden data (`npm run check:site` checks this).
 
 ### Hekswerk Assured
